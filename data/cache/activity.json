@@ -330,12 +330,39 @@
     },
     "YRB19/FREYA": {
       "commits": {
-        "d30": 12,
-        "d7": 11,
-        "d90": 33
+        "d30": 15,
+        "d7": 14,
+        "d90": 36
       },
       "merged_prs": [],
       "recent_commits": [
+        {
+          "changed_files": 4,
+          "date": "2026-11-28T18:00:41Z",
+          "headline": "feat: Planner/executor — review candidates, SUPERSEDED handling, stal…",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "ab818efca021008fc5d99c812fb0c0d6f7f0910e",
+          "url": "https://github.com/YRB19/FREYA/commit/ab818efca021008fc5d99c812fb0c0d6f7f0910e"
+        },
+        {
+          "changed_files": 2,
+          "date": "2026-11-28T18:00:37Z",
+          "headline": "feat: Pipeline — upgrade-aware extraction and graph evidence re-review",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "15da6ed1cb5f4df20ec7939aa584288ca6b31592",
+          "url": "https://github.com/YRB19/FREYA/commit/15da6ed1cb5f4df20ec7939aa584288ca6b31592"
+        },
+        {
+          "changed_files": 5,
+          "date": "2026-11-28T18:00:35Z",
+          "headline": "feat: Extractor v2 — project-subject gating and ambiguous-extraction …",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "a18ed70ada5138ed66c9ca304a1b09ada694d9d2",
+          "url": "https://github.com/YRB19/FREYA/commit/a18ed70ada5138ed66c9ca304a1b09ada694d9d2"
+        },
         {
           "changed_files": 3,
           "date": "2026-11-27T09:41:47Z",
@@ -380,33 +407,6 @@
           "is_merge": false,
           "sha": "32a1aca4213d400453efc39f3cf6a0d9d7f79a5f",
           "url": "https://github.com/YRB19/FREYA/commit/32a1aca4213d400453efc39f3cf6a0d9d7f79a5f"
-        },
-        {
-          "changed_files": 5,
-          "date": "2026-11-26T19:35:08Z",
-          "headline": "feat: deploy isolated releases with serialized file processing",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "3f20e6c9e7fc712ca09f05abe2c62f6acc161b0c",
-          "url": "https://github.com/YRB19/FREYA/commit/3f20e6c9e7fc712ca09f05abe2c62f6acc161b0c"
-        },
-        {
-          "changed_files": 6,
-          "date": "2026-11-26T19:35:08Z",
-          "headline": "feat: connect plan-only runtime to live canonical reads",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "f3e1b6ee3050c881549eaf0afb451d9c360e0753",
-          "url": "https://github.com/YRB19/FREYA/commit/f3e1b6ee3050c881549eaf0afb451d9c360e0753"
-        },
-        {
-          "changed_files": 1,
-          "date": "2026-11-23T09:27:52Z",
-          "headline": "docs: record audit fixes validation and remaining gaps",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "e96814490bd6a09f8eb7bd8fa0f9be4997a870da",
-          "url": "https://github.com/YRB19/FREYA/commit/e96814490bd6a09f8eb7bd8fa0f9be4997a870da"
         }
       ]
     },
@@ -1609,7 +1609,7 @@
     "YRB19/usage-reset-clock": {
       "commits": {
         "d30": 16,
-        "d7": 16,
+        "d7": 12,
         "d90": 16
       },
       "merged_prs": [],
@@ -1689,7 +1689,7 @@
       ]
     }
   },
-  "generated_at": "2026-11-27T21:25:57Z",
+  "generated_at": "2026-11-28T20:15:22Z",
   "ok": true,
   "schema": 1,
   "source": "github-graphql"
