@@ -330,12 +330,21 @@
     },
     "YRB19/FREYA": {
       "commits": {
-        "d30": 15,
-        "d7": 14,
-        "d90": 36
+        "d30": 16,
+        "d7": 15,
+        "d90": 37
       },
       "merged_prs": [],
       "recent_commits": [
+        {
+          "changed_files": 1,
+          "date": "2026-11-29T18:18:56Z",
+          "headline": "Update README.md",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "d44f55bf0739bacc449eebacc20b03bcbae71b80",
+          "url": "https://github.com/YRB19/FREYA/commit/d44f55bf0739bacc449eebacc20b03bcbae71b80"
+        },
         {
           "changed_files": 4,
           "date": "2026-11-28T18:00:41Z",
@@ -398,15 +407,6 @@
           "is_merge": false,
           "sha": "1ec0ac472415c9f6797dd959d235c9b753487b2d",
           "url": "https://github.com/YRB19/FREYA/commit/1ec0ac472415c9f6797dd959d235c9b753487b2d"
-        },
-        {
-          "changed_files": 1,
-          "date": "2026-11-26T19:35:08Z",
-          "headline": "docs: describe isolated deployment and verified recovery outcomes",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "32a1aca4213d400453efc39f3cf6a0d9d7f79a5f",
-          "url": "https://github.com/YRB19/FREYA/commit/32a1aca4213d400453efc39f3cf6a0d9d7f79a5f"
         }
       ]
     },
@@ -1609,7 +1609,7 @@
     "YRB19/usage-reset-clock": {
       "commits": {
         "d30": 16,
-        "d7": 11,
+        "d7": 5,
         "d90": 16
       },
       "merged_prs": [],
@@ -1689,7 +1689,7 @@
       ]
     }
   },
-  "generated_at": "2026-11-29T07:38:47Z",
+  "generated_at": "2026-11-29T20:39:47Z",
   "ok": true,
   "schema": 1,
   "source": "github-graphql"
