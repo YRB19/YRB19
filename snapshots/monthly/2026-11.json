@@ -1,19 +1,18 @@
 {
   "coverage": {
-    "closed_days_covered": 27,
+    "closed_days_covered": 28,
     "complete": false,
     "days_in_month": 30,
     "first_day": "2026-11-01",
-    "last_day": "2026-11-28",
+    "last_day": "2026-11-29",
     "missing_days": [
       "2026-11-11",
-      "2026-11-29",
       "2026-11-30"
     ]
   },
   "kind": "monthly",
   "languages": {
-    "as_of": "2026-11-29",
+    "as_of": "2026-11-30",
     "items": [
       {
         "language": "Python",
@@ -49,7 +48,7 @@
     },
     "commits": {
       "statistic": "sum of closed-day counts over the covered days",
-      "value": 218
+      "value": 219
     },
     "merged_prs": {
       "lower_bound": false,
@@ -74,7 +73,7 @@
       "commits": 0
     },
     "FREYA": {
-      "commits": 15
+      "commits": 16
     },
     "Finwise": {
       "commits": 0

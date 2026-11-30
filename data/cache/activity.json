@@ -330,12 +330,48 @@
     },
     "YRB19/FREYA": {
       "commits": {
-        "d30": 16,
-        "d7": 15,
-        "d90": 37
+        "d30": 20,
+        "d7": 19,
+        "d90": 41
       },
       "merged_prs": [],
       "recent_commits": [
+        {
+          "changed_files": 2,
+          "date": "2026-11-30T08:35:58Z",
+          "headline": "docs: record executor repair results and remaining milestones",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "bce9576a19e919c35360908e19285323b45a4d9d",
+          "url": "https://github.com/YRB19/FREYA/commit/bce9576a19e919c35360908e19285323b45a4d9d"
+        },
+        {
+          "changed_files": 1,
+          "date": "2026-11-30T08:35:45Z",
+          "headline": "fix: report incomplete executor outcomes as CLI failures",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "667be842e278f5b080b188d905b67b7abc1f38c9",
+          "url": "https://github.com/YRB19/FREYA/commit/667be842e278f5b080b188d905b67b7abc1f38c9"
+        },
+        {
+          "changed_files": 5,
+          "date": "2026-11-30T08:34:57Z",
+          "headline": "fix: bind executor authority to immutable plans and validate dependen…",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "b1eac7f7e5e83c7a797aff07e8f50bf632c22b7c",
+          "url": "https://github.com/YRB19/FREYA/commit/b1eac7f7e5e83c7a797aff07e8f50bf632c22b7c"
+        },
+        {
+          "changed_files": 2,
+          "date": "2026-11-30T08:17:12Z",
+          "headline": "docs: record repair priorities and project agent roadmap",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "57a8e3fe6c96c1e27e6373607da5cfd59e6d378e",
+          "url": "https://github.com/YRB19/FREYA/commit/57a8e3fe6c96c1e27e6373607da5cfd59e6d378e"
+        },
         {
           "changed_files": 1,
           "date": "2026-11-29T18:18:56Z",
@@ -371,42 +407,6 @@
           "is_merge": false,
           "sha": "a18ed70ada5138ed66c9ca304a1b09ada694d9d2",
           "url": "https://github.com/YRB19/FREYA/commit/a18ed70ada5138ed66c9ca304a1b09ada694d9d2"
-        },
-        {
-          "changed_files": 3,
-          "date": "2026-11-27T09:41:47Z",
-          "headline": "fix: retry transient launchd bootstrap failures during activation and…",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "b3ca996a8941ac05b653d44ae529ec87caf1a8db",
-          "url": "https://github.com/YRB19/FREYA/commit/b3ca996a8941ac05b653d44ae529ec87caf1a8db"
-        },
-        {
-          "changed_files": 1,
-          "date": "2026-11-27T09:38:45Z",
-          "headline": "docs: record verified recovery outcomes and pending plan quality gaps",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "73a2d681a5bc4fe2aaa60cdfd1c187008f3fa905",
-          "url": "https://github.com/YRB19/FREYA/commit/73a2d681a5bc4fe2aaa60cdfd1c187008f3fa905"
-        },
-        {
-          "changed_files": 2,
-          "date": "2026-11-27T09:38:44Z",
-          "headline": "feat: restore reviewed transactions with preserved recovery evidence",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "cb51a0774af6abdb74c7666465c41ff84b8fce8b",
-          "url": "https://github.com/YRB19/FREYA/commit/cb51a0774af6abdb74c7666465c41ff84b8fce8b"
-        },
-        {
-          "changed_files": 2,
-          "date": "2026-11-27T09:38:34Z",
-          "headline": "fix: distinguish unavailable canonical reads during restart recovery",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "1ec0ac472415c9f6797dd959d235c9b753487b2d",
-          "url": "https://github.com/YRB19/FREYA/commit/1ec0ac472415c9f6797dd959d235c9b753487b2d"
         }
       ]
     },
@@ -1609,7 +1609,7 @@
     "YRB19/usage-reset-clock": {
       "commits": {
         "d30": 16,
-        "d7": 5,
+        "d7": 0,
         "d90": 16
       },
       "merged_prs": [],
@@ -1689,7 +1689,7 @@
       ]
     }
   },
-  "generated_at": "2026-11-29T20:39:47Z",
+  "generated_at": "2026-11-30T08:38:10Z",
   "ok": true,
   "schema": 1,
   "source": "github-graphql"
