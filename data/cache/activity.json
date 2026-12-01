@@ -330,83 +330,83 @@
     },
     "YRB19/FREYA": {
       "commits": {
-        "d30": 20,
-        "d7": 19,
-        "d90": 41
+        "d30": 33,
+        "d7": 28,
+        "d90": 54
       },
       "merged_prs": [],
       "recent_commits": [
         {
-          "changed_files": 2,
-          "date": "2026-11-30T08:35:58Z",
-          "headline": "docs: record executor repair results and remaining milestones",
+          "changed_files": 4,
+          "date": "2026-11-30T14:52:47Z",
+          "headline": "docs: document candidate decisions and remaining agent milestones",
           "is_bot": false,
           "is_merge": false,
-          "sha": "bce9576a19e919c35360908e19285323b45a4d9d",
-          "url": "https://github.com/YRB19/FREYA/commit/bce9576a19e919c35360908e19285323b45a4d9d"
-        },
-        {
-          "changed_files": 1,
-          "date": "2026-11-30T08:35:45Z",
-          "headline": "fix: report incomplete executor outcomes as CLI failures",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "667be842e278f5b080b188d905b67b7abc1f38c9",
-          "url": "https://github.com/YRB19/FREYA/commit/667be842e278f5b080b188d905b67b7abc1f38c9"
+          "sha": "f0da6553b3e542a2e5e0f2876b428245d8094622",
+          "url": "https://github.com/YRB19/FREYA/commit/f0da6553b3e542a2e5e0f2876b428245d8094622"
         },
         {
           "changed_files": 5,
-          "date": "2026-11-30T08:34:57Z",
-          "headline": "fix: bind executor authority to immutable plans and validate dependen…",
+          "date": "2026-11-30T14:52:47Z",
+          "headline": "feat: clarify candidates through separately reviewed derived plans",
           "is_bot": false,
           "is_merge": false,
-          "sha": "b1eac7f7e5e83c7a797aff07e8f50bf632c22b7c",
-          "url": "https://github.com/YRB19/FREYA/commit/b1eac7f7e5e83c7a797aff07e8f50bf632c22b7c"
-        },
-        {
-          "changed_files": 2,
-          "date": "2026-11-30T08:17:12Z",
-          "headline": "docs: record repair priorities and project agent roadmap",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "57a8e3fe6c96c1e27e6373607da5cfd59e6d378e",
-          "url": "https://github.com/YRB19/FREYA/commit/57a8e3fe6c96c1e27e6373607da5cfd59e6d378e"
-        },
-        {
-          "changed_files": 1,
-          "date": "2026-11-29T18:18:56Z",
-          "headline": "Update README.md",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "d44f55bf0739bacc449eebacc20b03bcbae71b80",
-          "url": "https://github.com/YRB19/FREYA/commit/d44f55bf0739bacc449eebacc20b03bcbae71b80"
+          "sha": "f05f0c788a802418d80c4987e6cb58e3ca330550",
+          "url": "https://github.com/YRB19/FREYA/commit/f05f0c788a802418d80c4987e6cb58e3ca330550"
         },
         {
           "changed_files": 4,
-          "date": "2026-11-28T18:00:41Z",
-          "headline": "feat: Planner/executor — review candidates, SUPERSEDED handling, stal…",
+          "date": "2026-11-30T14:25:31Z",
+          "headline": "fix: keep reviewed execution on the selected vault configuration",
           "is_bot": false,
           "is_merge": false,
-          "sha": "ab818efca021008fc5d99c812fb0c0d6f7f0910e",
-          "url": "https://github.com/YRB19/FREYA/commit/ab818efca021008fc5d99c812fb0c0d6f7f0910e"
+          "sha": "724b3e752cbd4089f1c2cf61037dae11c9dd4cea",
+          "url": "https://github.com/YRB19/FREYA/commit/724b3e752cbd4089f1c2cf61037dae11c9dd4cea"
         },
         {
-          "changed_files": 2,
-          "date": "2026-11-28T18:00:37Z",
-          "headline": "feat: Pipeline — upgrade-aware extraction and graph evidence re-review",
+          "changed_files": 3,
+          "date": "2026-11-30T14:10:29Z",
+          "headline": "docs: document operator decisions and remaining review integration",
           "is_bot": false,
           "is_merge": false,
-          "sha": "15da6ed1cb5f4df20ec7939aa584288ca6b31592",
-          "url": "https://github.com/YRB19/FREYA/commit/15da6ed1cb5f4df20ec7939aa584288ca6b31592"
+          "sha": "4a607f6749db918300df1eec64bc800382c7e2fa",
+          "url": "https://github.com/YRB19/FREYA/commit/4a607f6749db918300df1eec64bc800382c7e2fa"
         },
         {
           "changed_files": 5,
-          "date": "2026-11-28T18:00:35Z",
-          "headline": "feat: Extractor v2 — project-subject gating and ambiguous-extraction …",
+          "date": "2026-11-30T14:10:29Z",
+          "headline": "feat: add snapshot-bound operator reviews and require reviewed CLI apply",
           "is_bot": false,
           "is_merge": false,
-          "sha": "a18ed70ada5138ed66c9ca304a1b09ada694d9d2",
-          "url": "https://github.com/YRB19/FREYA/commit/a18ed70ada5138ed66c9ca304a1b09ada694d9d2"
+          "sha": "5ec1863fe3cfff1c7c8896f5aaa110c7495b8a13",
+          "url": "https://github.com/YRB19/FREYA/commit/5ec1863fe3cfff1c7c8896f5aaa110c7495b8a13"
+        },
+        {
+          "changed_files": 1,
+          "date": "2026-11-30T13:40:18Z",
+          "headline": "docs: align README with completed evidence repairs",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "094fe59813804fbe2295f0880b931c3a647ae569",
+          "url": "https://github.com/YRB19/FREYA/commit/094fe59813804fbe2295f0880b931c3a647ae569"
+        },
+        {
+          "changed_files": 1,
+          "date": "2026-11-30T13:27:37Z",
+          "headline": "docs: close confirmed audit repairs and record evidence trial",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "e3950b4c7664949474824ae29d38e83c38315276",
+          "url": "https://github.com/YRB19/FREYA/commit/e3950b4c7664949474824ae29d38e83c38315276"
+        },
+        {
+          "changed_files": 5,
+          "date": "2026-11-30T13:27:02Z",
+          "headline": "fix: enforce evidence authority and deduplicate source observations",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "44a69aac7a2f042e130103d957989e6575fe6400",
+          "url": "https://github.com/YRB19/FREYA/commit/44a69aac7a2f042e130103d957989e6575fe6400"
         }
       ]
     },
@@ -814,12 +814,48 @@
     },
     "YRB19/NetOS": {
       "commits": {
-        "d30": 101,
-        "d7": 12,
-        "d90": 225
+        "d30": 105,
+        "d7": 16,
+        "d90": 229
       },
       "merged_prs": [],
       "recent_commits": [
+        {
+          "changed_files": 6,
+          "date": "2026-11-30T09:56:06Z",
+          "headline": "docs(slice-13): record ADR-32, holdout migration and remediation veri…",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "6eee891a7c3dd51ce2e7282c6c60f60ccef82d8f",
+          "url": "https://github.com/YRB19/NetOS/commit/6eee891a7c3dd51ce2e7282c6c60f60ccef82d8f"
+        },
+        {
+          "changed_files": 1,
+          "date": "2026-11-30T09:55:32Z",
+          "headline": "test(slice-13): cover holdout migration, cross-API reuse and concurre…",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "eb147a3504667970c025ba0193eca40ecbf9d2e4",
+          "url": "https://github.com/YRB19/NetOS/commit/eb147a3504667970c025ba0193eca40ecbf9d2e4"
+        },
+        {
+          "changed_files": 3,
+          "date": "2026-11-30T09:55:23Z",
+          "headline": "fix(slice-13): enforce shared holdout guards in freezes and evaluations",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "0012caabea8ebd5d639eca80ee0e13c710d51159",
+          "url": "https://github.com/YRB19/NetOS/commit/0012caabea8ebd5d639eca80ee0e13c710d51159"
+        },
+        {
+          "changed_files": 2,
+          "date": "2026-11-30T09:55:13Z",
+          "headline": "feat(slice-13): consolidate holdout exposure in a locked atomic store",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "bd16f61c3bb74cdfa6dc3de53a75ed79de0af202",
+          "url": "https://github.com/YRB19/NetOS/commit/bd16f61c3bb74cdfa6dc3de53a75ed79de0af202"
+        },
         {
           "changed_files": 10,
           "date": "2026-11-26T18:29:46Z",
@@ -855,42 +891,6 @@
           "is_merge": false,
           "sha": "fee56df000be35c4678a400a93bf8ac9cbbdcd4b",
           "url": "https://github.com/YRB19/NetOS/commit/fee56df000be35c4678a400a93bf8ac9cbbdcd4b"
-        },
-        {
-          "changed_files": 1,
-          "date": "2026-11-26T18:29:18Z",
-          "headline": "fix(slice-13): F06 — quote readiness ≠ transport liveness: FeedPipeli…",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "e485918256eb04232a88e2430ca26dd0670be5f8",
-          "url": "https://github.com/YRB19/NetOS/commit/e485918256eb04232a88e2430ca26dd0670be5f8"
-        },
-        {
-          "changed_files": 1,
-          "date": "2026-11-26T18:29:12Z",
-          "headline": "fix(slice-13): F05 — QualityEngine revision ordering (CORRECTION_ACCE…",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "2442165b9d30b606e8a9e3a4db2fec12e2f97ee3",
-          "url": "https://github.com/YRB19/NetOS/commit/2442165b9d30b606e8a9e3a4db2fec12e2f97ee3"
-        },
-        {
-          "changed_files": 4,
-          "date": "2026-11-26T18:28:44Z",
-          "headline": "fix(slice-13): F12 — availability-aware replay & identity in both har…",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "999cd3ca388181947a175c7036ad9588a479e6aa",
-          "url": "https://github.com/YRB19/NetOS/commit/999cd3ca388181947a175c7036ad9588a479e6aa"
-        },
-        {
-          "changed_files": 1,
-          "date": "2026-11-26T18:28:37Z",
-          "headline": "feat(slice-13c): research confirmatory protocol — immutable holdouts …",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "787f70991aea51376b057e5334d8d651cee84ca7",
-          "url": "https://github.com/YRB19/NetOS/commit/787f70991aea51376b057e5334d8d651cee84ca7"
         }
       ]
     },
@@ -1689,7 +1689,7 @@
       ]
     }
   },
-  "generated_at": "2026-11-30T08:38:10Z",
+  "generated_at": "2026-12-01T02:28:57Z",
   "ok": true,
   "schema": 1,
   "source": "github-graphql"
