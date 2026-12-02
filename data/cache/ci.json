@@ -2,14 +2,14 @@
   "data": {
     "YRB19/ClipOS": {
       "auth": "github-token",
-      "checked_at": "2026-12-01T02:28:57Z",
+      "checked_at": "2026-12-02T02:55:09Z",
       "reason": "no workflow runs on the default branch",
       "source": "github-actions-api",
       "state": "not_configured"
     },
     "YRB19/CompanionOS": {
       "auth": "github-token",
-      "checked_at": "2026-12-01T02:28:57Z",
+      "checked_at": "2026-12-02T02:55:09Z",
       "conclusion": "failure",
       "run_at": "2026-07-29T11:35:21Z",
       "run_status": "completed",
@@ -21,33 +21,38 @@
     },
     "YRB19/FREYA": {
       "auth": "github-token",
-      "checked_at": "2026-12-01T02:28:57Z",
-      "reason": "no workflow runs on the default branch",
+      "checked_at": "2026-12-02T02:55:09Z",
+      "conclusion": "success",
+      "run_at": "2026-12-01T13:59:26Z",
+      "run_status": "completed",
       "source": "github-actions-api",
-      "state": "not_configured"
+      "state": "passing",
+      "url": "https://github.com/YRB19/FREYA/actions/runs/46661790800",
+      "workflow": "Fresh install and isolated validation",
+      "workflows": 1
     },
     "YRB19/NetOS": {
       "auth": "github-token",
-      "checked_at": "2026-12-01T02:28:57Z",
+      "checked_at": "2026-12-02T02:55:09Z",
       "conclusion": "failure",
-      "run_at": "2026-11-30T14:53:56Z",
+      "run_at": "2026-12-01T08:59:32Z",
       "run_status": "completed",
       "source": "github-actions-api",
       "state": "failing",
-      "url": "https://github.com/YRB19/NetOS/actions/runs/46444024319",
+      "url": "https://github.com/YRB19/NetOS/actions/runs/46612024645",
       "workflow": "CI",
       "workflows": 1
     },
     "YRB19/ResearchOS": {
       "auth": "github-token",
-      "checked_at": "2026-12-01T02:28:57Z",
+      "checked_at": "2026-12-02T02:55:09Z",
       "reason": "no workflow runs on the default branch",
       "source": "github-actions-api",
       "state": "not_configured"
     },
     "YRB19/UsageOS": {
       "auth": "github-token",
-      "checked_at": "2026-12-01T02:28:57Z",
+      "checked_at": "2026-12-02T02:55:09Z",
       "conclusion": "failure",
       "run_at": "2026-11-30T19:06:15Z",
       "run_status": "completed",
@@ -58,7 +63,7 @@
       "workflows": 1
     }
   },
-  "generated_at": "2026-12-01T02:28:57Z",
+  "generated_at": "2026-12-02T02:55:09Z",
   "ok": true,
   "schema": 1,
   "source": "github-actions-api"

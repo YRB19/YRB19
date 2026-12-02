@@ -330,83 +330,83 @@
     },
     "YRB19/FREYA": {
       "commits": {
-        "d30": 33,
-        "d7": 28,
-        "d90": 54
+        "d30": 51,
+        "d7": 46,
+        "d90": 72
       },
       "merged_prs": [],
       "recent_commits": [
         {
-          "changed_files": 4,
-          "date": "2026-11-30T14:52:47Z",
-          "headline": "docs: document candidate decisions and remaining agent milestones",
+          "changed_files": 3,
+          "date": "2026-12-01T13:56:36Z",
+          "headline": "ci: use available macOS Intel runners across the Python matrix",
           "is_bot": false,
           "is_merge": false,
-          "sha": "f0da6553b3e542a2e5e0f2876b428245d8094622",
-          "url": "https://github.com/YRB19/FREYA/commit/f0da6553b3e542a2e5e0f2876b428245d8094622"
-        },
-        {
-          "changed_files": 5,
-          "date": "2026-11-30T14:52:47Z",
-          "headline": "feat: clarify candidates through separately reviewed derived plans",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "f05f0c788a802418d80c4987e6cb58e3ca330550",
-          "url": "https://github.com/YRB19/FREYA/commit/f05f0c788a802418d80c4987e6cb58e3ca330550"
-        },
-        {
-          "changed_files": 4,
-          "date": "2026-11-30T14:25:31Z",
-          "headline": "fix: keep reviewed execution on the selected vault configuration",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "724b3e752cbd4089f1c2cf61037dae11c9dd4cea",
-          "url": "https://github.com/YRB19/FREYA/commit/724b3e752cbd4089f1c2cf61037dae11c9dd4cea"
+          "sha": "35907a14a62e3154922abe179237fbd7e5a3c105",
+          "url": "https://github.com/YRB19/FREYA/commit/35907a14a62e3154922abe179237fbd7e5a3c105"
         },
         {
           "changed_files": 3,
-          "date": "2026-11-30T14:10:29Z",
-          "headline": "docs: document operator decisions and remaining review integration",
+          "date": "2026-12-01T13:39:45Z",
+          "headline": "ci: use macOS Intel for Python 3.14 during ARM capacity shortage",
           "is_bot": false,
           "is_merge": false,
-          "sha": "4a607f6749db918300df1eec64bc800382c7e2fa",
-          "url": "https://github.com/YRB19/FREYA/commit/4a607f6749db918300df1eec64bc800382c7e2fa"
+          "sha": "c151de8e02965171d012139cafa2ca4ca29102be",
+          "url": "https://github.com/YRB19/FREYA/commit/c151de8e02965171d012139cafa2ca4ca29102be"
         },
         {
-          "changed_files": 5,
-          "date": "2026-11-30T14:10:29Z",
-          "headline": "feat: add snapshot-bound operator reviews and require reviewed CLI apply",
+          "changed_files": 13,
+          "date": "2026-12-01T13:17:49Z",
+          "headline": "feat: add verified bounded repository JSON terminal tasks",
           "is_bot": false,
           "is_merge": false,
-          "sha": "5ec1863fe3cfff1c7c8896f5aaa110c7495b8a13",
-          "url": "https://github.com/YRB19/FREYA/commit/5ec1863fe3cfff1c7c8896f5aaa110c7495b8a13"
-        },
-        {
-          "changed_files": 1,
-          "date": "2026-11-30T13:40:18Z",
-          "headline": "docs: align README with completed evidence repairs",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "094fe59813804fbe2295f0880b931c3a647ae569",
-          "url": "https://github.com/YRB19/FREYA/commit/094fe59813804fbe2295f0880b931c3a647ae569"
+          "sha": "3c1b06689c0fff76a234cb1629163338a6e3e2f5",
+          "url": "https://github.com/YRB19/FREYA/commit/3c1b06689c0fff76a234cb1629163338a6e3e2f5"
         },
         {
           "changed_files": 1,
-          "date": "2026-11-30T13:27:37Z",
-          "headline": "docs: close confirmed audit repairs and record evidence trial",
+          "date": "2026-12-01T13:06:59Z",
+          "headline": "docs: plan bounded repository JSON terminal checks",
           "is_bot": false,
           "is_merge": false,
-          "sha": "e3950b4c7664949474824ae29d38e83c38315276",
-          "url": "https://github.com/YRB19/FREYA/commit/e3950b4c7664949474824ae29d38e83c38315276"
+          "sha": "a9654d65375d3fe3aa59db57958bd11a3f6e9fba",
+          "url": "https://github.com/YRB19/FREYA/commit/a9654d65375d3fe3aa59db57958bd11a3f6e9fba"
+        },
+        {
+          "changed_files": 9,
+          "date": "2026-12-01T12:15:49Z",
+          "headline": "feat: add a verified create-only project brief task",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "fd74795240ee7644e813488d9bdaaaff90cc0949",
+          "url": "https://github.com/YRB19/FREYA/commit/fd74795240ee7644e813488d9bdaaaff90cc0949"
+        },
+        {
+          "changed_files": 1,
+          "date": "2026-12-01T11:28:39Z",
+          "headline": "docs: plan the first verified project task",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "c2c9e8e4b9220a338dcee51f0905df5e341ea84f",
+          "url": "https://github.com/YRB19/FREYA/commit/c2c9e8e4b9220a338dcee51f0905df5e341ea84f"
+        },
+        {
+          "changed_files": 7,
+          "date": "2026-12-01T11:13:54Z",
+          "headline": "feat: measure processing and retrieval against pilot budgets",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "ec225e609ba73e2d2c4a0e6bcbee25db14e9a85f",
+          "url": "https://github.com/YRB19/FREYA/commit/ec225e609ba73e2d2c4a0e6bcbee25db14e9a85f"
         },
         {
           "changed_files": 5,
-          "date": "2026-11-30T13:27:02Z",
-          "headline": "fix: enforce evidence authority and deduplicate source observations",
+          "date": "2026-12-01T11:13:32Z",
+          "headline": "fix: bound watcher backlog and reuse completed extraction",
           "is_bot": false,
           "is_merge": false,
-          "sha": "44a69aac7a2f042e130103d957989e6575fe6400",
-          "url": "https://github.com/YRB19/FREYA/commit/44a69aac7a2f042e130103d957989e6575fe6400"
+          "sha": "6d436634b9857af625c81fdf9f52430dae1934b6",
+          "url": "https://github.com/YRB19/FREYA/commit/6d436634b9857af625c81fdf9f52430dae1934b6"
         }
       ]
     },
@@ -814,83 +814,83 @@
     },
     "YRB19/NetOS": {
       "commits": {
-        "d30": 105,
-        "d7": 16,
-        "d90": 229
+        "d30": 119,
+        "d7": 48,
+        "d90": 261
       },
       "merged_prs": [],
       "recent_commits": [
         {
-          "changed_files": 6,
-          "date": "2026-11-30T09:56:06Z",
-          "headline": "docs(slice-13): record ADR-32, holdout migration and remediation veri…",
+          "changed_files": 5,
+          "date": "2026-12-01T08:59:01Z",
+          "headline": "docs(slice-13): F09 implementation log, remediation progress, roadmap…",
           "is_bot": false,
           "is_merge": false,
-          "sha": "6eee891a7c3dd51ce2e7282c6c60f60ccef82d8f",
-          "url": "https://github.com/YRB19/NetOS/commit/6eee891a7c3dd51ce2e7282c6c60f60ccef82d8f"
+          "sha": "3340be0d1ffd4cf8eaac47c2b931ffd8bc355c97",
+          "url": "https://github.com/YRB19/NetOS/commit/3340be0d1ffd4cf8eaac47c2b931ffd8bc355c97"
+        },
+        {
+          "changed_files": 4,
+          "date": "2026-12-01T08:58:55Z",
+          "headline": "docs(slice-13): record ADR-38 order-key binding contract + broker/lif…",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "ba0c1bad89798c4c1658aa002bb2c629aadce510",
+          "url": "https://github.com/YRB19/NetOS/commit/ba0c1bad89798c4c1658aa002bb2c629aadce510"
+        },
+        {
+          "changed_files": 4,
+          "date": "2026-12-01T08:58:51Z",
+          "headline": "test(slice-13): add order idempotency binding tests — changed terms, …",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "884b7eb02c0f3606ea4bd6f3e27935b9136f1ded",
+          "url": "https://github.com/YRB19/NetOS/commit/884b7eb02c0f3606ea4bd6f3e27935b9136f1ded"
         },
         {
           "changed_files": 1,
-          "date": "2026-11-30T09:55:32Z",
-          "headline": "test(slice-13): cover holdout migration, cross-API reuse and concurre…",
+          "date": "2026-12-01T08:58:46Z",
+          "headline": "feat(slice-13): attestation module whitespace cleanup",
           "is_bot": false,
           "is_merge": false,
-          "sha": "eb147a3504667970c025ba0193eca40ecbf9d2e4",
-          "url": "https://github.com/YRB19/NetOS/commit/eb147a3504667970c025ba0193eca40ecbf9d2e4"
-        },
-        {
-          "changed_files": 3,
-          "date": "2026-11-30T09:55:23Z",
-          "headline": "fix(slice-13): enforce shared holdout guards in freezes and evaluations",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "0012caabea8ebd5d639eca80ee0e13c710d51159",
-          "url": "https://github.com/YRB19/NetOS/commit/0012caabea8ebd5d639eca80ee0e13c710d51159"
-        },
-        {
-          "changed_files": 2,
-          "date": "2026-11-30T09:55:13Z",
-          "headline": "feat(slice-13): consolidate holdout exposure in a locked atomic store",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "bd16f61c3bb74cdfa6dc3de53a75ed79de0af202",
-          "url": "https://github.com/YRB19/NetOS/commit/bd16f61c3bb74cdfa6dc3de53a75ed79de0af202"
-        },
-        {
-          "changed_files": 10,
-          "date": "2026-11-26T18:29:46Z",
-          "headline": "docs(slice-13): ADR-30, ADR-31, remediation progress, roadmap audit, …",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "a3a1c3b368e15c59c02300ef68bd76a26f4346eb",
-          "url": "https://github.com/YRB19/NetOS/commit/a3a1c3b368e15c59c02300ef68bd76a26f4346eb"
-        },
-        {
-          "changed_files": 3,
-          "date": "2026-11-26T18:29:33Z",
-          "headline": "test(slice-13c): slice13c tests — internal paper broker lifecycle, ne…",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "54eedff5dfc34808a2a1e0937eae17a31d4c7636",
-          "url": "https://github.com/YRB19/NetOS/commit/54eedff5dfc34808a2a1e0937eae17a31d4c7636"
-        },
-        {
-          "changed_files": 6,
-          "date": "2026-11-26T18:29:27Z",
-          "headline": "test(slice-13): remediation tests — feed readiness, holdout integrity…",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "c4f5d8f0ef7468714c1275e5ee5af5b72fe03fe4",
-          "url": "https://github.com/YRB19/NetOS/commit/c4f5d8f0ef7468714c1275e5ee5af5b72fe03fe4"
+          "sha": "dc689988422123b820860bb6ea7e0cfa488e3f83",
+          "url": "https://github.com/YRB19/NetOS/commit/dc689988422123b820860bb6ea7e0cfa488e3f83"
         },
         {
           "changed_files": 1,
-          "date": "2026-11-26T18:29:23Z",
-          "headline": "feat(slice-13c): simulated broker Fill factory — _make_fill for paper…",
+          "date": "2026-12-01T08:58:40Z",
+          "headline": "feat(slice-13): paper broker version v5 — request binding integration",
           "is_bot": false,
           "is_merge": false,
-          "sha": "fee56df000be35c4678a400a93bf8ac9cbbdcd4b",
-          "url": "https://github.com/YRB19/NetOS/commit/fee56df000be35c4678a400a93bf8ac9cbbdcd4b"
+          "sha": "22014d6c53d11f1c9e7dacdc82c9b832f3aa0fc0",
+          "url": "https://github.com/YRB19/NetOS/commit/22014d6c53d11f1c9e7dacdc82c9b832f3aa0fc0"
+        },
+        {
+          "changed_files": 1,
+          "date": "2026-12-01T08:58:36Z",
+          "headline": "feat(slice-13): bind lifecycle requests to immutable intent — IDEMPOT…",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "95cd84407e79d95a54ad4277e6c68254f5a7c8ef",
+          "url": "https://github.com/YRB19/NetOS/commit/95cd84407e79d95a54ad4277e6c68254f5a7c8ef"
+        },
+        {
+          "changed_files": 1,
+          "date": "2026-12-01T08:58:31Z",
+          "headline": "feat(slice-13): bind simulated broker requests to immutable intent — …",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "a97e2c630e9db6b7f617569a1e9898c8991c436a",
+          "url": "https://github.com/YRB19/NetOS/commit/a97e2c630e9db6b7f617569a1e9898c8991c436a"
+        },
+        {
+          "changed_files": 1,
+          "date": "2026-12-01T08:58:21Z",
+          "headline": "feat(slice-13): add IdempotencyConflict exception — typed BrokerReque…",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "b2a90dab4d2a12204aa40dc8db9b65d551f37141",
+          "url": "https://github.com/YRB19/NetOS/commit/b2a90dab4d2a12204aa40dc8db9b65d551f37141"
         }
       ]
     },
@@ -1689,7 +1689,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-01T02:28:57Z",
+  "generated_at": "2026-12-02T02:55:09Z",
   "ok": true,
   "schema": 1,
   "source": "github-graphql"
