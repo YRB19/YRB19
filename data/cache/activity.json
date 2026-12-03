@@ -85,7 +85,7 @@
     "YRB19/ClipOS": {
       "commits": {
         "d30": 82,
-        "d7": 8,
+        "d7": 0,
         "d90": 82
       },
       "merged_prs": [],
@@ -330,83 +330,83 @@
     },
     "YRB19/FREYA": {
       "commits": {
-        "d30": 51,
-        "d7": 46,
-        "d90": 72
+        "d30": 70,
+        "d7": 65,
+        "d90": 91
       },
       "merged_prs": [],
       "recent_commits": [
         {
-          "changed_files": 3,
-          "date": "2026-12-01T13:56:36Z",
-          "headline": "ci: use available macOS Intel runners across the Python matrix",
+          "changed_files": 12,
+          "date": "2026-12-03T06:41:56Z",
+          "headline": "feat: persist typed presentation preferences separately from evidence",
           "is_bot": false,
           "is_merge": false,
-          "sha": "35907a14a62e3154922abe179237fbd7e5a3c105",
-          "url": "https://github.com/YRB19/FREYA/commit/35907a14a62e3154922abe179237fbd7e5a3c105"
-        },
-        {
-          "changed_files": 3,
-          "date": "2026-12-01T13:39:45Z",
-          "headline": "ci: use macOS Intel for Python 3.14 during ARM capacity shortage",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "c151de8e02965171d012139cafa2ca4ca29102be",
-          "url": "https://github.com/YRB19/FREYA/commit/c151de8e02965171d012139cafa2ca4ca29102be"
-        },
-        {
-          "changed_files": 13,
-          "date": "2026-12-01T13:17:49Z",
-          "headline": "feat: add verified bounded repository JSON terminal tasks",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "3c1b06689c0fff76a234cb1629163338a6e3e2f5",
-          "url": "https://github.com/YRB19/FREYA/commit/3c1b06689c0fff76a234cb1629163338a6e3e2f5"
+          "sha": "e494d5858406afac4965214d67577195cdb0161a",
+          "url": "https://github.com/YRB19/FREYA/commit/e494d5858406afac4965214d67577195cdb0161a"
         },
         {
           "changed_files": 1,
-          "date": "2026-12-01T13:06:59Z",
-          "headline": "docs: plan bounded repository JSON terminal checks",
+          "date": "2026-12-03T06:33:14Z",
+          "headline": "docs: plan durable presentation preferences",
           "is_bot": false,
           "is_merge": false,
-          "sha": "a9654d65375d3fe3aa59db57958bd11a3f6e9fba",
-          "url": "https://github.com/YRB19/FREYA/commit/a9654d65375d3fe3aa59db57958bd11a3f6e9fba"
+          "sha": "44d0e679f437ca6b6e44eaf5006c9274b93653c5",
+          "url": "https://github.com/YRB19/FREYA/commit/44d0e679f437ca6b6e44eaf5006c9274b93653c5"
         },
         {
-          "changed_files": 9,
-          "date": "2026-12-01T12:15:49Z",
-          "headline": "feat: add a verified create-only project brief task",
+          "changed_files": 10,
+          "date": "2026-12-03T06:25:53Z",
+          "headline": "feat: add bounded continuation lineage and restart inspection",
           "is_bot": false,
           "is_merge": false,
-          "sha": "fd74795240ee7644e813488d9bdaaaff90cc0949",
-          "url": "https://github.com/YRB19/FREYA/commit/fd74795240ee7644e813488d9bdaaaff90cc0949"
+          "sha": "fad9ddf98f41fcc2508e3548efbec73d27a8a2e0",
+          "url": "https://github.com/YRB19/FREYA/commit/fad9ddf98f41fcc2508e3548efbec73d27a8a2e0"
         },
         {
           "changed_files": 1,
-          "date": "2026-12-01T11:28:39Z",
-          "headline": "docs: plan the first verified project task",
+          "date": "2026-12-03T06:15:49Z",
+          "headline": "docs: plan bounded repeated continuation and restart inspection",
           "is_bot": false,
           "is_merge": false,
-          "sha": "c2c9e8e4b9220a338dcee51f0905df5e341ea84f",
-          "url": "https://github.com/YRB19/FREYA/commit/c2c9e8e4b9220a338dcee51f0905df5e341ea84f"
+          "sha": "d2ea09f2dfde452914a6e303214726e4bd4cce1e",
+          "url": "https://github.com/YRB19/FREYA/commit/d2ea09f2dfde452914a6e303214726e4bd4cce1e"
         },
         {
-          "changed_files": 7,
-          "date": "2026-12-01T11:13:54Z",
-          "headline": "feat: measure processing and retrieval against pilot budgets",
+          "changed_files": 12,
+          "date": "2026-12-03T06:04:12Z",
+          "headline": "feat: add inspected sequence continuation",
           "is_bot": false,
           "is_merge": false,
-          "sha": "ec225e609ba73e2d2c4a0e6bcbee25db14e9a85f",
-          "url": "https://github.com/YRB19/FREYA/commit/ec225e609ba73e2d2c4a0e6bcbee25db14e9a85f"
+          "sha": "7a60cf3ce8350dce37ad8b26ddeb79f8ca5f7c79",
+          "url": "https://github.com/YRB19/FREYA/commit/7a60cf3ce8350dce37ad8b26ddeb79f8ca5f7c79"
         },
         {
-          "changed_files": 5,
-          "date": "2026-12-01T11:13:32Z",
-          "headline": "fix: bound watcher backlog and reuse completed extraction",
+          "changed_files": 1,
+          "date": "2026-12-03T05:56:07Z",
+          "headline": "docs: plan inspected sequence continuation",
           "is_bot": false,
           "is_merge": false,
-          "sha": "6d436634b9857af625c81fdf9f52430dae1934b6",
-          "url": "https://github.com/YRB19/FREYA/commit/6d436634b9857af625c81fdf9f52430dae1934b6"
+          "sha": "383d4b07c37b4f6e78c032a019d994c5f04599f1",
+          "url": "https://github.com/YRB19/FREYA/commit/383d4b07c37b4f6e78c032a019d994c5f04599f1"
+        },
+        {
+          "changed_files": 11,
+          "date": "2026-12-02T21:39:30Z",
+          "headline": "feat: add cooperative sequence cancellation",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "8c98ae9773fd75d14f4970a8d2b0b4ed7a18b9f4",
+          "url": "https://github.com/YRB19/FREYA/commit/8c98ae9773fd75d14f4970a8d2b0b4ed7a18b9f4"
+        },
+        {
+          "changed_files": 1,
+          "date": "2026-12-02T21:35:01Z",
+          "headline": "docs: plan cooperative sequence cancellation",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "80dd238f918b540f778c4ecccf474ed2149ed35f",
+          "url": "https://github.com/YRB19/FREYA/commit/80dd238f918b540f778c4ecccf474ed2149ed35f"
         }
       ]
     },
@@ -1115,12 +1115,37 @@
     },
     "YRB19/UsageOS": {
       "commits": {
-        "d30": 7,
-        "d7": 0,
-        "d90": 19
+        "d30": 9,
+        "d7": 2,
+        "d90": 21
       },
-      "merged_prs": [],
+      "merged_prs": [
+        {
+          "merged_at": "2026-12-02T17:19:03Z",
+          "number": 6,
+          "title": "Extension: rebuild from upstream v6.3.0",
+          "url": "https://github.com/YRB19/UsageOS/pull/6"
+        }
+      ],
       "recent_commits": [
+        {
+          "changed_files": 117,
+          "date": "2026-12-02T17:19:02Z",
+          "headline": "Merge pull request #6 from YRB19/sync/upstream",
+          "is_bot": false,
+          "is_merge": true,
+          "sha": "d58c7f2a357fd47f9276c9704eb7c5f7a371805a",
+          "url": "https://github.com/YRB19/UsageOS/commit/d58c7f2a357fd47f9276c9704eb7c5f7a371805a"
+        },
+        {
+          "changed_files": 117,
+          "date": "2026-11-30T19:06:10Z",
+          "headline": "chore(extension): rebuild from upstream v6.3.0",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "491325f15392d135976e4bcf7dec7ce52f22dc0e",
+          "url": "https://github.com/YRB19/UsageOS/commit/491325f15392d135976e4bcf7dec7ce52f22dc0e"
+        },
         {
           "changed_files": 70,
           "date": "2026-11-20T09:35:29Z",
@@ -1174,24 +1199,6 @@
           "is_merge": false,
           "sha": "3320bf98124de74f1553193557acf9de2cbb4b5c",
           "url": "https://github.com/YRB19/UsageOS/commit/3320bf98124de74f1553193557acf9de2cbb4b5c"
-        },
-        {
-          "changed_files": 3,
-          "date": "2026-11-14T18:22:37Z",
-          "headline": "chore: add security audit docs and seed script",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "c99fd939e9b09c018dc498be147ecc0d0f8f1111",
-          "url": "https://github.com/YRB19/UsageOS/commit/c99fd939e9b09c018dc498be147ecc0d0f8f1111"
-        },
-        {
-          "changed_files": 1,
-          "date": "2026-10-27T17:56:48Z",
-          "headline": "Revise README for clarity and structure",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "32f1121870f79855732ef0316d998f799b2555cb",
-          "url": "https://github.com/YRB19/UsageOS/commit/32f1121870f79855732ef0316d998f799b2555cb"
         }
       ]
     },
@@ -1689,7 +1696,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-02T02:55:09Z",
+  "generated_at": "2026-12-03T07:42:54Z",
   "ok": true,
   "schema": 1,
   "source": "github-graphql"

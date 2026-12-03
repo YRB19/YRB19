@@ -1,12 +1,11 @@
 {
   "coverage": {
-    "closed_days_covered": 1,
+    "closed_days_covered": 2,
     "complete": false,
     "days_in_month": 31,
     "first_day": "2026-12-01",
-    "last_day": "2026-12-01",
+    "last_day": "2026-12-02",
     "missing_days": [
-      "2026-12-02",
       "2026-12-03",
       "2026-12-04",
       "2026-12-05",
@@ -40,31 +39,27 @@
   },
   "kind": "monthly",
   "languages": {
-    "as_of": "2026-12-02",
+    "as_of": "2026-12-03",
     "items": [
       {
         "language": "Python",
-        "pct": 53.2
+        "pct": 50.6
       },
       {
         "language": "TypeScript",
-        "pct": 24.8
+        "pct": 22.0
       },
       {
         "language": "JavaScript",
-        "pct": 14.0
+        "pct": 20.4
       },
       {
         "language": "CSS",
-        "pct": 4.7
-      },
-      {
-        "language": "HTML",
-        "pct": 2.1
+        "pct": 4.2
       },
       {
         "language": "Other",
-        "pct": 1.1
+        "pct": 2.8
       }
     ],
     "statistic": "month-end reading: the last daily snapshot whose closed day is in the month"
@@ -72,16 +67,16 @@
   "metrics": {
     "active_repos": {
       "statistic": "unique repositories with at least one commit on a covered day",
-      "value": 2
+      "value": 3
     },
     "commits": {
       "statistic": "sum of closed-day counts over the covered days",
-      "value": 36
+      "value": 50
     },
     "merged_prs": {
       "lower_bound": false,
       "statistic": "sum of closed-day counts over the covered days",
-      "value": 0
+      "value": 1
     },
     "releases": {
       "lower_bound": false,
@@ -101,7 +96,7 @@
       "commits": 0
     },
     "FREYA": {
-      "commits": 18
+      "commits": 31
     },
     "Finwise": {
       "commits": 0
@@ -119,7 +114,7 @@
       "commits": 0
     },
     "UsageOS": {
-      "commits": 0
+      "commits": 1
     }
   },
   "repos_included_at_month_end": 18,
