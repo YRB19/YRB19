@@ -330,83 +330,83 @@
     },
     "YRB19/FREYA": {
       "commits": {
-        "d30": 78,
-        "d7": 70,
-        "d90": 99
+        "d30": 86,
+        "d7": 74,
+        "d90": 107
       },
       "merged_prs": [],
       "recent_commits": [
         {
-          "changed_files": 14,
-          "date": "2026-12-03T21:32:30Z",
-          "headline": "feat: continue safely stopped replacement chains with pinned lineage",
+          "changed_files": 17,
+          "date": "2026-12-04T20:51:29Z",
+          "headline": "feat: claim original and legacy continuation successors for restart c…",
           "is_bot": false,
           "is_merge": false,
-          "sha": "994f1ca09c653dbc399db5be2304bbb707575ced",
-          "url": "https://github.com/YRB19/FREYA/commit/994f1ca09c653dbc399db5be2304bbb707575ced"
+          "sha": "23bed10275541cc63dabb7c133fc8d9e6ef4ced4",
+          "url": "https://github.com/YRB19/FREYA/commit/23bed10275541cc63dabb7c133fc8d9e6ef4ced4"
         },
         {
           "changed_files": 1,
-          "date": "2026-12-03T21:06:01Z",
-          "headline": "docs: plan inspected continuation for replacement chains",
+          "date": "2026-12-04T20:37:54Z",
+          "headline": "docs: plan claimed continuation for original and legacy restart chains",
           "is_bot": false,
           "is_merge": false,
-          "sha": "004d26f16795f493d77b5069f107da64c60b0ec9",
-          "url": "https://github.com/YRB19/FREYA/commit/004d26f16795f493d77b5069f107da64c60b0ec9"
+          "sha": "92c661f81eb1a80237dae3eeae89ca8138a7a3e3",
+          "url": "https://github.com/YRB19/FREYA/commit/92c661f81eb1a80237dae3eeae89ca8138a7a3e3"
+        },
+        {
+          "changed_files": 9,
+          "date": "2026-12-04T20:25:34Z",
+          "headline": "feat: coordinate bounded crash-safe continuation preview publication",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "c1ad04fba4d2dac70ecba343041a37d29c584d9c",
+          "url": "https://github.com/YRB19/FREYA/commit/c1ad04fba4d2dac70ecba343041a37d29c584d9c"
+        },
+        {
+          "changed_files": 1,
+          "date": "2026-12-04T20:14:31Z",
+          "headline": "docs: plan bounded crash-safe restart preview coordination",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "3cdf5b84623ffe61d998178ff5f5ae40aea88cf6",
+          "url": "https://github.com/YRB19/FREYA/commit/3cdf5b84623ffe61d998178ff5f5ae40aea88cf6"
         },
         {
           "changed_files": 13,
-          "date": "2026-12-03T09:43:18Z",
-          "headline": "feat: add bounded repeated local replacement lineage",
+          "date": "2026-12-04T19:18:26Z",
+          "headline": "feat: continue stopped v10 work within the shared source limit",
           "is_bot": false,
           "is_merge": false,
-          "sha": "45c9d6bc6855b3ac366255162e45e889eb68e2f4",
-          "url": "https://github.com/YRB19/FREYA/commit/45c9d6bc6855b3ac366255162e45e889eb68e2f4"
+          "sha": "e7e5d68ace4dba20be0c62e503d9887a837741a2",
+          "url": "https://github.com/YRB19/FREYA/commit/e7e5d68ace4dba20be0c62e503d9887a837741a2"
         },
         {
           "changed_files": 1,
-          "date": "2026-12-03T09:35:52Z",
-          "headline": "docs: plan bounded repeated local child replacement",
+          "date": "2026-12-04T19:09:48Z",
+          "headline": "docs: plan safe continuation after continued replacement",
           "is_bot": false,
           "is_merge": false,
-          "sha": "f3f8c16478f11b8557d3a35b6990c0b24dc43c3d",
-          "url": "https://github.com/YRB19/FREYA/commit/f3f8c16478f11b8557d3a35b6990c0b24dc43c3d"
+          "sha": "a7469f79106a0cf62fb0aa3173b622e43138d48e",
+          "url": "https://github.com/YRB19/FREYA/commit/a7469f79106a0cf62fb0aa3173b622e43138d48e"
         },
         {
           "changed_files": 12,
-          "date": "2026-12-03T08:37:14Z",
-          "headline": "feat: add inspected local child replacement for stopped sequences",
+          "date": "2026-12-04T09:10:17Z",
+          "headline": "feat: allow remaining replacement after inspected continuation failure",
           "is_bot": false,
           "is_merge": false,
-          "sha": "4ac80b82498f2cdecea73aecb0c1fb2282f94e9f",
-          "url": "https://github.com/YRB19/FREYA/commit/4ac80b82498f2cdecea73aecb0c1fb2282f94e9f"
+          "sha": "32fc8664f305e7869e8f80e01f05b89c899ff9f2",
+          "url": "https://github.com/YRB19/FREYA/commit/32fc8664f305e7869e8f80e01f05b89c899ff9f2"
         },
         {
           "changed_files": 1,
-          "date": "2026-12-03T08:25:51Z",
-          "headline": "docs: plan inspected local sequence child replacement",
+          "date": "2026-12-04T09:00:45Z",
+          "headline": "docs: plan bounded replacement after continuation failure",
           "is_bot": false,
           "is_merge": false,
-          "sha": "600977230fd301d3816157a62b7e0aab4cefe693",
-          "url": "https://github.com/YRB19/FREYA/commit/600977230fd301d3816157a62b7e0aab4cefe693"
-        },
-        {
-          "changed_files": 12,
-          "date": "2026-12-03T08:12:02Z",
-          "headline": "feat: add inspected GitHub retries with single-successor bounds",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "505e3f9935e2b98b15aabd8bc041052726962971",
-          "url": "https://github.com/YRB19/FREYA/commit/505e3f9935e2b98b15aabd8bc041052726962971"
-        },
-        {
-          "changed_files": 1,
-          "date": "2026-12-03T06:51:31Z",
-          "headline": "docs: plan explicit bounded GitHub check retries",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "883e4557dd3c402d91790d9dc684864a9d152b7f",
-          "url": "https://github.com/YRB19/FREYA/commit/883e4557dd3c402d91790d9dc684864a9d152b7f"
+          "sha": "5a62d040e02af36a329a18997454b02efbca7fb5",
+          "url": "https://github.com/YRB19/FREYA/commit/5a62d040e02af36a329a18997454b02efbca7fb5"
         }
       ]
     },
@@ -814,12 +814,21 @@
     },
     "YRB19/NetOS": {
       "commits": {
-        "d30": 145,
-        "d7": 62,
-        "d90": 287
+        "d30": 146,
+        "d7": 63,
+        "d90": 288
       },
       "merged_prs": [],
       "recent_commits": [
+        {
+          "changed_files": 49,
+          "date": "2026-12-04T09:54:25Z",
+          "headline": "Update paper session logic and docs",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "b310e8e907169320b2d552d60a0e51d01bdb8586",
+          "url": "https://github.com/YRB19/NetOS/commit/b310e8e907169320b2d552d60a0e51d01bdb8586"
+        },
         {
           "changed_files": 6,
           "date": "2026-12-03T21:04:33Z",
@@ -882,15 +891,6 @@
           "is_merge": false,
           "sha": "8eda085a488a114ea2614873aa045b6f8c72fecb",
           "url": "https://github.com/YRB19/NetOS/commit/8eda085a488a114ea2614873aa045b6f8c72fecb"
-        },
-        {
-          "changed_files": 5,
-          "date": "2026-12-03T11:14:32Z",
-          "headline": "docs(slice-17): update implementation-log, remediation-progress, road…",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "4d3caf73e0ade94fafed3b1e4a75da3afe811676",
-          "url": "https://github.com/YRB19/NetOS/commit/4d3caf73e0ade94fafed3b1e4a75da3afe811676"
         }
       ]
     },
@@ -1115,11 +1115,17 @@
     },
     "YRB19/UsageOS": {
       "commits": {
-        "d30": 9,
-        "d7": 2,
-        "d90": 21
+        "d30": 15,
+        "d7": 8,
+        "d90": 27
       },
       "merged_prs": [
+        {
+          "merged_at": "2026-12-04T09:25:25Z",
+          "number": 7,
+          "title": "Extension: rebuild from upstream v6.4.3",
+          "url": "https://github.com/YRB19/UsageOS/pull/7"
+        },
         {
           "merged_at": "2026-12-02T17:19:03Z",
           "number": 6,
@@ -1128,6 +1134,60 @@
         }
       ],
       "recent_commits": [
+        {
+          "changed_files": 112,
+          "date": "2026-12-04T09:55:52Z",
+          "headline": "refactor(extension): rebuild extension with donation-free overlay",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "efee3ecd0a099b3ed10c5eee3762016fb50f9231",
+          "url": "https://github.com/YRB19/UsageOS/commit/efee3ecd0a099b3ed10c5eee3762016fb50f9231"
+        },
+        {
+          "changed_files": 2,
+          "date": "2026-12-04T09:53:02Z",
+          "headline": "feat(extension-overlay): remove Donate button from fork-owned popup",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "513327ab0f6312a5e9b935f3477d09f752eaa5cc",
+          "url": "https://github.com/YRB19/UsageOS/commit/513327ab0f6312a5e9b935f3477d09f752eaa5cc"
+        },
+        {
+          "changed_files": 2,
+          "date": "2026-12-04T09:52:59Z",
+          "headline": "feat(extension-overlay): add donation-removal hooks and overlay docs",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "c7f3faf4ecd82aa76151ff6bb2edb48cf8e752fd",
+          "url": "https://github.com/YRB19/UsageOS/commit/c7f3faf4ecd82aa76151ff6bb2edb48cf8e752fd"
+        },
+        {
+          "changed_files": 1,
+          "date": "2026-12-04T09:52:55Z",
+          "headline": "fix: allow sync_extension.py to rebuild with same tag",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "91d55239983ce6cc06611cbcc1fff1e98afcbfae",
+          "url": "https://github.com/YRB19/UsageOS/commit/91d55239983ce6cc06611cbcc1fff1e98afcbfae"
+        },
+        {
+          "changed_files": 67,
+          "date": "2026-12-04T09:25:25Z",
+          "headline": "Merge pull request #7 from YRB19/sync/upstream",
+          "is_bot": false,
+          "is_merge": true,
+          "sha": "bf1512efda3ebc73aec91bcc8995067edf828708",
+          "url": "https://github.com/YRB19/UsageOS/commit/bf1512efda3ebc73aec91bcc8995067edf828708"
+        },
+        {
+          "changed_files": 67,
+          "date": "2026-12-04T09:24:31Z",
+          "headline": "chore(extension): rebuild from upstream v6.4.3",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "ba47f6865dbe63fb2185b8e2de62afdec18e13be",
+          "url": "https://github.com/YRB19/UsageOS/commit/ba47f6865dbe63fb2185b8e2de62afdec18e13be"
+        },
         {
           "changed_files": 117,
           "date": "2026-12-02T17:19:02Z",
@@ -1145,60 +1205,6 @@
           "is_merge": false,
           "sha": "491325f15392d135976e4bcf7dec7ce52f22dc0e",
           "url": "https://github.com/YRB19/UsageOS/commit/491325f15392d135976e4bcf7dec7ce52f22dc0e"
-        },
-        {
-          "changed_files": 70,
-          "date": "2026-11-20T09:35:29Z",
-          "headline": "refactor(extension): rebuild from upstream v6.1.5 with restored commo…",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "df124ef4d339b9b0b33cf16053d1d742ca9ebdd5",
-          "url": "https://github.com/YRB19/UsageOS/commit/df124ef4d339b9b0b33cf16053d1d742ca9ebdd5"
-        },
-        {
-          "changed_files": 23,
-          "date": "2026-11-20T09:35:16Z",
-          "headline": "feat: add extension sync system from upstream + overlay",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "884d62a9c69ba34cbc29ad49197dba0f16f93961",
-          "url": "https://github.com/YRB19/UsageOS/commit/884d62a9c69ba34cbc29ad49197dba0f16f93961"
-        },
-        {
-          "changed_files": 9,
-          "date": "2026-11-20T09:35:11Z",
-          "headline": "docs: contribution guide, launch plan, and API key rename",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "93ad67fa10482f2c6e501b18971761e1e30534ab",
-          "url": "https://github.com/YRB19/UsageOS/commit/93ad67fa10482f2c6e501b18971761e1e30534ab"
-        },
-        {
-          "changed_files": 1,
-          "date": "2026-11-14T18:46:54Z",
-          "headline": "chore : finishing readme",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "aae7da97cd69786aeb90d25fbabf07fa0a476c49",
-          "url": "https://github.com/YRB19/UsageOS/commit/aae7da97cd69786aeb90d25fbabf07fa0a476c49"
-        },
-        {
-          "changed_files": 14,
-          "date": "2026-11-14T18:41:10Z",
-          "headline": "rename: atlas -> server across entire codebase (database, env vars, e…",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "94fd73a4a7ac45391e39d3463427e6fd0bb606e9",
-          "url": "https://github.com/YRB19/UsageOS/commit/94fd73a4a7ac45391e39d3463427e6fd0bb606e9"
-        },
-        {
-          "changed_files": 34,
-          "date": "2026-11-14T18:32:04Z",
-          "headline": "chore: finalize open-source release files and manifests",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "3320bf98124de74f1553193557acf9de2cbb4b5c",
-          "url": "https://github.com/YRB19/UsageOS/commit/3320bf98124de74f1553193557acf9de2cbb4b5c"
         }
       ]
     },
@@ -1696,7 +1702,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-04T08:00:35Z",
+  "generated_at": "2026-12-04T20:57:25Z",
   "ok": true,
   "schema": 1,
   "source": "github-graphql"
