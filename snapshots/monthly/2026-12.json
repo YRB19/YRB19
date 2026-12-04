@@ -1,12 +1,11 @@
 {
   "coverage": {
-    "closed_days_covered": 2,
+    "closed_days_covered": 3,
     "complete": false,
     "days_in_month": 31,
     "first_day": "2026-12-01",
-    "last_day": "2026-12-02",
+    "last_day": "2026-12-03",
     "missing_days": [
-      "2026-12-03",
       "2026-12-04",
       "2026-12-05",
       "2026-12-06",
@@ -39,27 +38,27 @@
   },
   "kind": "monthly",
   "languages": {
-    "as_of": "2026-12-03",
+    "as_of": "2026-12-04",
     "items": [
       {
         "language": "Python",
-        "pct": 50.6
+        "pct": 55.2
       },
       {
         "language": "TypeScript",
-        "pct": 22.0
+        "pct": 20.0
       },
       {
         "language": "JavaScript",
-        "pct": 20.4
+        "pct": 18.5
       },
       {
         "language": "CSS",
-        "pct": 4.2
+        "pct": 3.8
       },
       {
         "language": "Other",
-        "pct": 2.8
+        "pct": 2.5
       }
     ],
     "statistic": "month-end reading: the last daily snapshot whose closed day is in the month"
@@ -71,7 +70,7 @@
     },
     "commits": {
       "statistic": "sum of closed-day counts over the covered days",
-      "value": 50
+      "value": 90
     },
     "merged_prs": {
       "lower_bound": false,
@@ -96,7 +95,7 @@
       "commits": 0
     },
     "FREYA": {
-      "commits": 31
+      "commits": 45
     },
     "Finwise": {
       "commits": 0
@@ -105,7 +104,7 @@
       "commits": 0
     },
     "NetOS": {
-      "commits": 18
+      "commits": 44
     },
     "RepoHealth": {
       "commits": 0

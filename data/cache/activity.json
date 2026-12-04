@@ -330,83 +330,83 @@
     },
     "YRB19/FREYA": {
       "commits": {
-        "d30": 70,
-        "d7": 65,
-        "d90": 91
+        "d30": 78,
+        "d7": 70,
+        "d90": 99
       },
       "merged_prs": [],
       "recent_commits": [
         {
+          "changed_files": 14,
+          "date": "2026-12-03T21:32:30Z",
+          "headline": "feat: continue safely stopped replacement chains with pinned lineage",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "994f1ca09c653dbc399db5be2304bbb707575ced",
+          "url": "https://github.com/YRB19/FREYA/commit/994f1ca09c653dbc399db5be2304bbb707575ced"
+        },
+        {
+          "changed_files": 1,
+          "date": "2026-12-03T21:06:01Z",
+          "headline": "docs: plan inspected continuation for replacement chains",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "004d26f16795f493d77b5069f107da64c60b0ec9",
+          "url": "https://github.com/YRB19/FREYA/commit/004d26f16795f493d77b5069f107da64c60b0ec9"
+        },
+        {
+          "changed_files": 13,
+          "date": "2026-12-03T09:43:18Z",
+          "headline": "feat: add bounded repeated local replacement lineage",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "45c9d6bc6855b3ac366255162e45e889eb68e2f4",
+          "url": "https://github.com/YRB19/FREYA/commit/45c9d6bc6855b3ac366255162e45e889eb68e2f4"
+        },
+        {
+          "changed_files": 1,
+          "date": "2026-12-03T09:35:52Z",
+          "headline": "docs: plan bounded repeated local child replacement",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "f3f8c16478f11b8557d3a35b6990c0b24dc43c3d",
+          "url": "https://github.com/YRB19/FREYA/commit/f3f8c16478f11b8557d3a35b6990c0b24dc43c3d"
+        },
+        {
           "changed_files": 12,
-          "date": "2026-12-03T06:41:56Z",
-          "headline": "feat: persist typed presentation preferences separately from evidence",
+          "date": "2026-12-03T08:37:14Z",
+          "headline": "feat: add inspected local child replacement for stopped sequences",
           "is_bot": false,
           "is_merge": false,
-          "sha": "e494d5858406afac4965214d67577195cdb0161a",
-          "url": "https://github.com/YRB19/FREYA/commit/e494d5858406afac4965214d67577195cdb0161a"
+          "sha": "4ac80b82498f2cdecea73aecb0c1fb2282f94e9f",
+          "url": "https://github.com/YRB19/FREYA/commit/4ac80b82498f2cdecea73aecb0c1fb2282f94e9f"
         },
         {
           "changed_files": 1,
-          "date": "2026-12-03T06:33:14Z",
-          "headline": "docs: plan durable presentation preferences",
+          "date": "2026-12-03T08:25:51Z",
+          "headline": "docs: plan inspected local sequence child replacement",
           "is_bot": false,
           "is_merge": false,
-          "sha": "44d0e679f437ca6b6e44eaf5006c9274b93653c5",
-          "url": "https://github.com/YRB19/FREYA/commit/44d0e679f437ca6b6e44eaf5006c9274b93653c5"
-        },
-        {
-          "changed_files": 10,
-          "date": "2026-12-03T06:25:53Z",
-          "headline": "feat: add bounded continuation lineage and restart inspection",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "fad9ddf98f41fcc2508e3548efbec73d27a8a2e0",
-          "url": "https://github.com/YRB19/FREYA/commit/fad9ddf98f41fcc2508e3548efbec73d27a8a2e0"
-        },
-        {
-          "changed_files": 1,
-          "date": "2026-12-03T06:15:49Z",
-          "headline": "docs: plan bounded repeated continuation and restart inspection",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "d2ea09f2dfde452914a6e303214726e4bd4cce1e",
-          "url": "https://github.com/YRB19/FREYA/commit/d2ea09f2dfde452914a6e303214726e4bd4cce1e"
+          "sha": "600977230fd301d3816157a62b7e0aab4cefe693",
+          "url": "https://github.com/YRB19/FREYA/commit/600977230fd301d3816157a62b7e0aab4cefe693"
         },
         {
           "changed_files": 12,
-          "date": "2026-12-03T06:04:12Z",
-          "headline": "feat: add inspected sequence continuation",
+          "date": "2026-12-03T08:12:02Z",
+          "headline": "feat: add inspected GitHub retries with single-successor bounds",
           "is_bot": false,
           "is_merge": false,
-          "sha": "7a60cf3ce8350dce37ad8b26ddeb79f8ca5f7c79",
-          "url": "https://github.com/YRB19/FREYA/commit/7a60cf3ce8350dce37ad8b26ddeb79f8ca5f7c79"
+          "sha": "505e3f9935e2b98b15aabd8bc041052726962971",
+          "url": "https://github.com/YRB19/FREYA/commit/505e3f9935e2b98b15aabd8bc041052726962971"
         },
         {
           "changed_files": 1,
-          "date": "2026-12-03T05:56:07Z",
-          "headline": "docs: plan inspected sequence continuation",
+          "date": "2026-12-03T06:51:31Z",
+          "headline": "docs: plan explicit bounded GitHub check retries",
           "is_bot": false,
           "is_merge": false,
-          "sha": "383d4b07c37b4f6e78c032a019d994c5f04599f1",
-          "url": "https://github.com/YRB19/FREYA/commit/383d4b07c37b4f6e78c032a019d994c5f04599f1"
-        },
-        {
-          "changed_files": 11,
-          "date": "2026-12-02T21:39:30Z",
-          "headline": "feat: add cooperative sequence cancellation",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "8c98ae9773fd75d14f4970a8d2b0b4ed7a18b9f4",
-          "url": "https://github.com/YRB19/FREYA/commit/8c98ae9773fd75d14f4970a8d2b0b4ed7a18b9f4"
-        },
-        {
-          "changed_files": 1,
-          "date": "2026-12-02T21:35:01Z",
-          "headline": "docs: plan cooperative sequence cancellation",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "80dd238f918b540f778c4ecccf474ed2149ed35f",
-          "url": "https://github.com/YRB19/FREYA/commit/80dd238f918b540f778c4ecccf474ed2149ed35f"
+          "sha": "883e4557dd3c402d91790d9dc684864a9d152b7f",
+          "url": "https://github.com/YRB19/FREYA/commit/883e4557dd3c402d91790d9dc684864a9d152b7f"
         }
       ]
     },
@@ -814,83 +814,83 @@
     },
     "YRB19/NetOS": {
       "commits": {
-        "d30": 119,
-        "d7": 48,
-        "d90": 261
+        "d30": 145,
+        "d7": 62,
+        "d90": 287
       },
       "merged_prs": [],
       "recent_commits": [
         {
+          "changed_files": 6,
+          "date": "2026-12-03T21:04:33Z",
+          "headline": "docs(slice-18): ADR-53 deny-only supervision, ADR-54 capacity qualifi…",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "749edd578f98a769a086ab1e832395432c4e80c7",
+          "url": "https://github.com/YRB19/NetOS/commit/749edd578f98a769a086ab1e832395432c4e80c7"
+        },
+        {
+          "changed_files": 4,
+          "date": "2026-12-03T21:04:24Z",
+          "headline": "docs(slice-18): add ADR-53 deny-only supervision, ADR-54 bounded capa…",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "01a7c0dd6dec22581de451a07f12fbdfd76205ef",
+          "url": "https://github.com/YRB19/NetOS/commit/01a7c0dd6dec22581de451a07f12fbdfd76205ef"
+        },
+        {
           "changed_files": 5,
-          "date": "2026-12-01T08:59:01Z",
-          "headline": "docs(slice-13): F09 implementation log, remediation progress, roadmap…",
+          "date": "2026-12-03T21:04:18Z",
+          "headline": "test(slice-18): add capacity soak, deny supervisor, storage capacity,…",
           "is_bot": false,
           "is_merge": false,
-          "sha": "3340be0d1ffd4cf8eaac47c2b931ffd8bc355c97",
-          "url": "https://github.com/YRB19/NetOS/commit/3340be0d1ffd4cf8eaac47c2b931ffd8bc355c97"
+          "sha": "318a0511f5a7a4f1ab925d6c0ad11b369dcc0467",
+          "url": "https://github.com/YRB19/NetOS/commit/318a0511f5a7a4f1ab925d6c0ad11b369dcc0467"
         },
         {
-          "changed_files": 4,
-          "date": "2026-12-01T08:58:55Z",
-          "headline": "docs(slice-13): record ADR-38 order-key binding contract + broker/lif…",
+          "changed_files": 2,
+          "date": "2026-12-03T21:04:09Z",
+          "headline": "feat(slice-18): paper_risk_memory v3 dispatch receipt validation + pa…",
           "is_bot": false,
           "is_merge": false,
-          "sha": "ba0c1bad89798c4c1658aa002bb2c629aadce510",
-          "url": "https://github.com/YRB19/NetOS/commit/ba0c1bad89798c4c1658aa002bb2c629aadce510"
+          "sha": "59e626fa8af744bda6bf128da5c3460a21006a3a",
+          "url": "https://github.com/YRB19/NetOS/commit/59e626fa8af744bda6bf128da5c3460a21006a3a"
         },
         {
-          "changed_files": 4,
-          "date": "2026-12-01T08:58:51Z",
-          "headline": "test(slice-13): add order idempotency binding tests — changed terms, …",
+          "changed_files": 3,
+          "date": "2026-12-03T21:04:02Z",
+          "headline": "feat(slice-18): integrate supervision into FreshPaperSession + dispat…",
           "is_bot": false,
           "is_merge": false,
-          "sha": "884b7eb02c0f3606ea4bd6f3e27935b9136f1ded",
-          "url": "https://github.com/YRB19/NetOS/commit/884b7eb02c0f3606ea4bd6f3e27935b9136f1ded"
+          "sha": "f14951997f3e2e125a69d7bb46d19efcfce9eacd",
+          "url": "https://github.com/YRB19/NetOS/commit/f14951997f3e2e125a69d7bb46d19efcfce9eacd"
         },
         {
-          "changed_files": 1,
-          "date": "2026-12-01T08:58:46Z",
-          "headline": "feat(slice-13): attestation module whitespace cleanup",
+          "changed_files": 2,
+          "date": "2026-12-03T21:03:48Z",
+          "headline": "feat(slice-18): add durable paper broker CANCEL_ALL + startup authori…",
           "is_bot": false,
           "is_merge": false,
-          "sha": "dc689988422123b820860bb6ea7e0cfa488e3f83",
-          "url": "https://github.com/YRB19/NetOS/commit/dc689988422123b820860bb6ea7e0cfa488e3f83"
-        },
-        {
-          "changed_files": 1,
-          "date": "2026-12-01T08:58:40Z",
-          "headline": "feat(slice-13): paper broker version v5 — request binding integration",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "22014d6c53d11f1c9e7dacdc82c9b832f3aa0fc0",
-          "url": "https://github.com/YRB19/NetOS/commit/22014d6c53d11f1c9e7dacdc82c9b832f3aa0fc0"
+          "sha": "87e159ffa30e917bc1e5eb5d58cee257ac01316c",
+          "url": "https://github.com/YRB19/NetOS/commit/87e159ffa30e917bc1e5eb5d58cee257ac01316c"
         },
         {
           "changed_files": 1,
-          "date": "2026-12-01T08:58:36Z",
-          "headline": "feat(slice-13): bind lifecycle requests to immutable intent — IDEMPOT…",
+          "date": "2026-12-03T21:03:41Z",
+          "headline": "feat(slice-18): add paper_supervision module — deny-only monitor with…",
           "is_bot": false,
           "is_merge": false,
-          "sha": "95cd84407e79d95a54ad4277e6c68254f5a7c8ef",
-          "url": "https://github.com/YRB19/NetOS/commit/95cd84407e79d95a54ad4277e6c68254f5a7c8ef"
+          "sha": "8eda085a488a114ea2614873aa045b6f8c72fecb",
+          "url": "https://github.com/YRB19/NetOS/commit/8eda085a488a114ea2614873aa045b6f8c72fecb"
         },
         {
-          "changed_files": 1,
-          "date": "2026-12-01T08:58:31Z",
-          "headline": "feat(slice-13): bind simulated broker requests to immutable intent — …",
+          "changed_files": 5,
+          "date": "2026-12-03T11:14:32Z",
+          "headline": "docs(slice-17): update implementation-log, remediation-progress, road…",
           "is_bot": false,
           "is_merge": false,
-          "sha": "a97e2c630e9db6b7f617569a1e9898c8991c436a",
-          "url": "https://github.com/YRB19/NetOS/commit/a97e2c630e9db6b7f617569a1e9898c8991c436a"
-        },
-        {
-          "changed_files": 1,
-          "date": "2026-12-01T08:58:21Z",
-          "headline": "feat(slice-13): add IdempotencyConflict exception — typed BrokerReque…",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "b2a90dab4d2a12204aa40dc8db9b65d551f37141",
-          "url": "https://github.com/YRB19/NetOS/commit/b2a90dab4d2a12204aa40dc8db9b65d551f37141"
+          "sha": "4d3caf73e0ade94fafed3b1e4a75da3afe811676",
+          "url": "https://github.com/YRB19/NetOS/commit/4d3caf73e0ade94fafed3b1e4a75da3afe811676"
         }
       ]
     },
@@ -1696,7 +1696,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-03T07:42:54Z",
+  "generated_at": "2026-12-04T08:00:35Z",
   "ok": true,
   "schema": 1,
   "source": "github-graphql"
