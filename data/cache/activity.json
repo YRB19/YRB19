@@ -330,12 +330,48 @@
     },
     "YRB19/FREYA": {
       "commits": {
-        "d30": 87,
-        "d7": 73,
-        "d90": 109
+        "d30": 91,
+        "d7": 76,
+        "d90": 113
       },
       "merged_prs": [],
       "recent_commits": [
+        {
+          "changed_files": 10,
+          "date": "2026-12-06T20:06:32Z",
+          "headline": "feat: report historical queue progress across projects",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "53913e289c5e02b8639221015072d69ae2c2a5e3",
+          "url": "https://github.com/YRB19/FREYA/commit/53913e289c5e02b8639221015072d69ae2c2a5e3"
+        },
+        {
+          "changed_files": 1,
+          "date": "2026-12-06T19:57:27Z",
+          "headline": "docs: plan explicit cross-project queue status reporting",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "705a7c4cd4fc9687070e16373fe2e215e2cc3d59",
+          "url": "https://github.com/YRB19/FREYA/commit/705a7c4cd4fc9687070e16373fe2e215e2cc3d59"
+        },
+        {
+          "changed_files": 10,
+          "date": "2026-12-06T17:56:58Z",
+          "headline": "feat: add explicit queue priorities and elapsed admission budgets",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "c4149e2ec3c759cf72b291d0536bc6f4760107af",
+          "url": "https://github.com/YRB19/FREYA/commit/c4149e2ec3c759cf72b291d0536bc6f4760107af"
+        },
+        {
+          "changed_files": 1,
+          "date": "2026-12-06T17:42:04Z",
+          "headline": "docs: plan explicit queue priorities and elapsed admission budgets",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "1e6646cdf2cc5d5b2c7a927e4fa5bf8f32c3add8",
+          "url": "https://github.com/YRB19/FREYA/commit/1e6646cdf2cc5d5b2c7a927e4fa5bf8f32c3add8"
+        },
         {
           "changed_files": 11,
           "date": "2026-12-05T12:54:59Z",
@@ -371,42 +407,6 @@
           "is_merge": false,
           "sha": "92c661f81eb1a80237dae3eeae89ca8138a7a3e3",
           "url": "https://github.com/YRB19/FREYA/commit/92c661f81eb1a80237dae3eeae89ca8138a7a3e3"
-        },
-        {
-          "changed_files": 9,
-          "date": "2026-12-04T20:25:34Z",
-          "headline": "feat: coordinate bounded crash-safe continuation preview publication",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "c1ad04fba4d2dac70ecba343041a37d29c584d9c",
-          "url": "https://github.com/YRB19/FREYA/commit/c1ad04fba4d2dac70ecba343041a37d29c584d9c"
-        },
-        {
-          "changed_files": 1,
-          "date": "2026-12-04T20:14:31Z",
-          "headline": "docs: plan bounded crash-safe restart preview coordination",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "3cdf5b84623ffe61d998178ff5f5ae40aea88cf6",
-          "url": "https://github.com/YRB19/FREYA/commit/3cdf5b84623ffe61d998178ff5f5ae40aea88cf6"
-        },
-        {
-          "changed_files": 13,
-          "date": "2026-12-04T19:18:26Z",
-          "headline": "feat: continue stopped v10 work within the shared source limit",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "e7e5d68ace4dba20be0c62e503d9887a837741a2",
-          "url": "https://github.com/YRB19/FREYA/commit/e7e5d68ace4dba20be0c62e503d9887a837741a2"
-        },
-        {
-          "changed_files": 1,
-          "date": "2026-12-04T19:09:48Z",
-          "headline": "docs: plan safe continuation after continued replacement",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "a7469f79106a0cf62fb0aa3173b622e43138d48e",
-          "url": "https://github.com/YRB19/FREYA/commit/a7469f79106a0cf62fb0aa3173b622e43138d48e"
         }
       ]
     },
@@ -814,12 +814,21 @@
     },
     "YRB19/NetOS": {
       "commits": {
-        "d30": 127,
-        "d7": 63,
-        "d90": 288
+        "d30": 128,
+        "d7": 64,
+        "d90": 289
       },
       "merged_prs": [],
       "recent_commits": [
+        {
+          "changed_files": 40,
+          "date": "2026-12-06T13:23:00Z",
+          "headline": "Add live market observation, intraday execution, and Upstox session e…",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "1b00b9caeb2f26a8c684094d8e2070d5099f9192",
+          "url": "https://github.com/YRB19/NetOS/commit/1b00b9caeb2f26a8c684094d8e2070d5099f9192"
+        },
         {
           "changed_files": 49,
           "date": "2026-12-04T09:54:25Z",
@@ -882,15 +891,6 @@
           "is_merge": false,
           "sha": "87e159ffa30e917bc1e5eb5d58cee257ac01316c",
           "url": "https://github.com/YRB19/NetOS/commit/87e159ffa30e917bc1e5eb5d58cee257ac01316c"
-        },
-        {
-          "changed_files": 1,
-          "date": "2026-12-03T21:03:41Z",
-          "headline": "feat(slice-18): add paper_supervision module — deny-only monitor with…",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "8eda085a488a114ea2614873aa045b6f8c72fecb",
-          "url": "https://github.com/YRB19/NetOS/commit/8eda085a488a114ea2614873aa045b6f8c72fecb"
         }
       ]
     },
@@ -1115,11 +1115,17 @@
     },
     "YRB19/UsageOS": {
       "commits": {
-        "d30": 15,
-        "d7": 8,
-        "d90": 27
+        "d30": 18,
+        "d7": 11,
+        "d90": 30
       },
       "merged_prs": [
+        {
+          "merged_at": "2026-12-06T13:16:43Z",
+          "number": 8,
+          "title": "Extension: rebuild from upstream v6.4.6",
+          "url": "https://github.com/YRB19/UsageOS/pull/8"
+        },
         {
           "merged_at": "2026-12-04T09:25:25Z",
           "number": 7,
@@ -1134,6 +1140,33 @@
         }
       ],
       "recent_commits": [
+        {
+          "changed_files": 115,
+          "date": "2026-12-06T13:16:42Z",
+          "headline": "Merge pull request #8 from YRB19/sync/upstream",
+          "is_bot": false,
+          "is_merge": true,
+          "sha": "ff4a5ee7cc502675e194e7731c4fcaaef788c962",
+          "url": "https://github.com/YRB19/UsageOS/commit/ff4a5ee7cc502675e194e7731c4fcaaef788c962"
+        },
+        {
+          "changed_files": 115,
+          "date": "2026-12-06T12:43:08Z",
+          "headline": "chore(extension): rebuild from upstream v6.4.6",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "3981e012c7edb17ced89cfabd30e0b35b5146ff3",
+          "url": "https://github.com/YRB19/UsageOS/commit/3981e012c7edb17ced89cfabd30e0b35b5146ff3"
+        },
+        {
+          "changed_files": 1,
+          "date": "2026-12-06T12:42:36Z",
+          "headline": "Update sync-upstream.yml",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "86aa5f13880d5c86a5f4d74df6f58376893bee1b",
+          "url": "https://github.com/YRB19/UsageOS/commit/86aa5f13880d5c86a5f4d74df6f58376893bee1b"
+        },
         {
           "changed_files": 112,
           "date": "2026-12-04T09:55:52Z",
@@ -1178,33 +1211,6 @@
           "is_merge": true,
           "sha": "bf1512efda3ebc73aec91bcc8995067edf828708",
           "url": "https://github.com/YRB19/UsageOS/commit/bf1512efda3ebc73aec91bcc8995067edf828708"
-        },
-        {
-          "changed_files": 67,
-          "date": "2026-12-04T09:24:31Z",
-          "headline": "chore(extension): rebuild from upstream v6.4.3",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "ba47f6865dbe63fb2185b8e2de62afdec18e13be",
-          "url": "https://github.com/YRB19/UsageOS/commit/ba47f6865dbe63fb2185b8e2de62afdec18e13be"
-        },
-        {
-          "changed_files": 117,
-          "date": "2026-12-02T17:19:02Z",
-          "headline": "Merge pull request #6 from YRB19/sync/upstream",
-          "is_bot": false,
-          "is_merge": true,
-          "sha": "d58c7f2a357fd47f9276c9704eb7c5f7a371805a",
-          "url": "https://github.com/YRB19/UsageOS/commit/d58c7f2a357fd47f9276c9704eb7c5f7a371805a"
-        },
-        {
-          "changed_files": 117,
-          "date": "2026-11-30T19:06:10Z",
-          "headline": "chore(extension): rebuild from upstream v6.3.0",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "491325f15392d135976e4bcf7dec7ce52f22dc0e",
-          "url": "https://github.com/YRB19/UsageOS/commit/491325f15392d135976e4bcf7dec7ce52f22dc0e"
         }
       ]
     },
@@ -1702,7 +1708,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-06T07:45:01Z",
+  "generated_at": "2026-12-06T20:40:26Z",
   "ok": true,
   "schema": 1,
   "source": "github-graphql"
