@@ -330,12 +330,30 @@
     },
     "YRB19/FREYA": {
       "commits": {
-        "d30": 91,
-        "d7": 59,
-        "d90": 113
+        "d30": 93,
+        "d7": 43,
+        "d90": 115
       },
       "merged_prs": [],
       "recent_commits": [
+        {
+          "changed_files": 8,
+          "date": "2026-12-08T09:15:44Z",
+          "headline": "feat: add repeated three-project controller evaluation",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "40d233b95b8a1fe15e07a7c5bc972d0e52a90cfb",
+          "url": "https://github.com/YRB19/FREYA/commit/40d233b95b8a1fe15e07a7c5bc972d0e52a90cfb"
+        },
+        {
+          "changed_files": 1,
+          "date": "2026-12-08T08:52:30Z",
+          "headline": "docs: plan repeated three-project controller evaluation",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "dfcd65ae7f278267990266b10ee95e0b76d89fe6",
+          "url": "https://github.com/YRB19/FREYA/commit/dfcd65ae7f278267990266b10ee95e0b76d89fe6"
+        },
         {
           "changed_files": 10,
           "date": "2026-12-06T20:06:32Z",
@@ -389,24 +407,6 @@
           "is_merge": false,
           "sha": "2a9760d0e6c93223c662720710e2cf35673fb67d",
           "url": "https://github.com/YRB19/FREYA/commit/2a9760d0e6c93223c662720710e2cf35673fb67d"
-        },
-        {
-          "changed_files": 17,
-          "date": "2026-12-04T20:51:29Z",
-          "headline": "feat: claim original and legacy continuation successors for restart c…",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "23bed10275541cc63dabb7c133fc8d9e6ef4ced4",
-          "url": "https://github.com/YRB19/FREYA/commit/23bed10275541cc63dabb7c133fc8d9e6ef4ced4"
-        },
-        {
-          "changed_files": 1,
-          "date": "2026-12-04T20:37:54Z",
-          "headline": "docs: plan claimed continuation for original and legacy restart chains",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "92c661f81eb1a80237dae3eeae89ca8138a7a3e3",
-          "url": "https://github.com/YRB19/FREYA/commit/92c661f81eb1a80237dae3eeae89ca8138a7a3e3"
         }
       ]
     },
@@ -815,7 +815,7 @@
     "YRB19/NetOS": {
       "commits": {
         "d30": 109,
-        "d7": 46,
+        "d7": 28,
         "d90": 289
       },
       "merged_prs": [],
@@ -1708,7 +1708,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-08T02:14:10Z",
+  "generated_at": "2026-12-08T18:42:09Z",
   "ok": true,
   "schema": 1,
   "source": "github-graphql"
