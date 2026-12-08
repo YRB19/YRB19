@@ -331,7 +331,7 @@
     "YRB19/FREYA": {
       "commits": {
         "d30": 91,
-        "d7": 75,
+        "d7": 59,
         "d90": 113
       },
       "merged_prs": [],
@@ -815,7 +815,7 @@
     "YRB19/NetOS": {
       "commits": {
         "d30": 109,
-        "d7": 64,
+        "d7": 46,
         "d90": 289
       },
       "merged_prs": [],
@@ -1116,7 +1116,7 @@
     "YRB19/UsageOS": {
       "commits": {
         "d30": 18,
-        "d7": 11,
+        "d7": 10,
         "d90": 30
       },
       "merged_prs": [
@@ -1708,7 +1708,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-07T08:29:00Z",
+  "generated_at": "2026-12-08T02:14:10Z",
   "ok": true,
   "schema": 1,
   "source": "github-graphql"
