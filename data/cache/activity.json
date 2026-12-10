@@ -330,12 +330,75 @@
     },
     "YRB19/FREYA": {
       "commits": {
-        "d30": 95,
-        "d7": 32,
-        "d90": 110
+        "d30": 102,
+        "d7": 25,
+        "d90": 117
       },
       "merged_prs": [],
       "recent_commits": [
+        {
+          "changed_files": 7,
+          "date": "2026-12-10T18:44:46Z",
+          "headline": "docs: inspect FREYA and ProfileOS source-association drafts",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "5e2907e796459292572ae15921267cbb8bfe77d1",
+          "url": "https://github.com/YRB19/FREYA/commit/5e2907e796459292572ae15921267cbb8bfe77d1"
+        },
+        {
+          "changed_files": 9,
+          "date": "2026-12-10T18:12:15Z",
+          "headline": "fix: exclude Finder metadata and diagnose unsupported source formats",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "10db50e723aca6fb838fc70a0ff9482c51a944b6",
+          "url": "https://github.com/YRB19/FREYA/commit/10db50e723aca6fb838fc70a0ff9482c51a944b6"
+        },
+        {
+          "changed_files": 4,
+          "date": "2026-12-10T15:54:24Z",
+          "headline": "docs: review uncached source ownership and eligibility",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "3bd557f7d3ce925a0a659f031486cbc948d3d591",
+          "url": "https://github.com/YRB19/FREYA/commit/3bd557f7d3ce925a0a659f031486cbc948d3d591"
+        },
+        {
+          "changed_files": 6,
+          "date": "2026-12-10T09:31:09Z",
+          "headline": "fix: distinguish missing extraction snapshots in source verification",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "910a5a06d9366bdc3431905aca9e69b23b2cc8b4",
+          "url": "https://github.com/YRB19/FREYA/commit/910a5a06d9366bdc3431905aca9e69b23b2cc8b4"
+        },
+        {
+          "changed_files": 1,
+          "date": "2026-12-10T09:07:27Z",
+          "headline": "docs: plan read-only shadow evaluation diagnostics",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "5b11296d5c260619b9c72f893415397e70a824eb",
+          "url": "https://github.com/YRB19/FREYA/commit/5b11296d5c260619b9c72f893415397e70a824eb"
+        },
+        {
+          "changed_files": 8,
+          "date": "2026-12-10T07:57:51Z",
+          "headline": "feat: add reviewed source-document maintenance",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "61fb1dbe13f82e9487f65ee496e9988c48d7833e",
+          "url": "https://github.com/YRB19/FREYA/commit/61fb1dbe13f82e9487f65ee496e9988c48d7833e"
+        },
+        {
+          "changed_files": 1,
+          "date": "2026-12-10T03:19:20Z",
+          "headline": "docs: plan reviewed source-document maintenance",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "2432552975da25c03b8756973b4c6d09a3b146bd",
+          "url": "https://github.com/YRB19/FREYA/commit/2432552975da25c03b8756973b4c6d09a3b146bd"
+        },
         {
           "changed_files": 17,
           "date": "2026-12-09T17:40:45Z",
@@ -344,69 +407,6 @@
           "is_merge": false,
           "sha": "80eded6cea46527803790bc7ebc77bd85ca770cf",
           "url": "https://github.com/YRB19/FREYA/commit/80eded6cea46527803790bc7ebc77bd85ca770cf"
-        },
-        {
-          "changed_files": 1,
-          "date": "2026-12-09T17:24:56Z",
-          "headline": "docs: plan durable shared model reservations",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "cefa57d42608e0c9b11667c0963f06a4666972aa",
-          "url": "https://github.com/YRB19/FREYA/commit/cefa57d42608e0c9b11667c0963f06a4666972aa"
-        },
-        {
-          "changed_files": 8,
-          "date": "2026-12-08T09:15:44Z",
-          "headline": "feat: add repeated three-project controller evaluation",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "40d233b95b8a1fe15e07a7c5bc972d0e52a90cfb",
-          "url": "https://github.com/YRB19/FREYA/commit/40d233b95b8a1fe15e07a7c5bc972d0e52a90cfb"
-        },
-        {
-          "changed_files": 1,
-          "date": "2026-12-08T08:52:30Z",
-          "headline": "docs: plan repeated three-project controller evaluation",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "dfcd65ae7f278267990266b10ee95e0b76d89fe6",
-          "url": "https://github.com/YRB19/FREYA/commit/dfcd65ae7f278267990266b10ee95e0b76d89fe6"
-        },
-        {
-          "changed_files": 10,
-          "date": "2026-12-06T20:06:32Z",
-          "headline": "feat: report historical queue progress across projects",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "53913e289c5e02b8639221015072d69ae2c2a5e3",
-          "url": "https://github.com/YRB19/FREYA/commit/53913e289c5e02b8639221015072d69ae2c2a5e3"
-        },
-        {
-          "changed_files": 1,
-          "date": "2026-12-06T19:57:27Z",
-          "headline": "docs: plan explicit cross-project queue status reporting",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "705a7c4cd4fc9687070e16373fe2e215e2cc3d59",
-          "url": "https://github.com/YRB19/FREYA/commit/705a7c4cd4fc9687070e16373fe2e215e2cc3d59"
-        },
-        {
-          "changed_files": 10,
-          "date": "2026-12-06T17:56:58Z",
-          "headline": "feat: add explicit queue priorities and elapsed admission budgets",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "c4149e2ec3c759cf72b291d0536bc6f4760107af",
-          "url": "https://github.com/YRB19/FREYA/commit/c4149e2ec3c759cf72b291d0536bc6f4760107af"
-        },
-        {
-          "changed_files": 1,
-          "date": "2026-12-06T17:42:04Z",
-          "headline": "docs: plan explicit queue priorities and elapsed admission budgets",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "1e6646cdf2cc5d5b2c7a927e4fa5bf8f32c3add8",
-          "url": "https://github.com/YRB19/FREYA/commit/1e6646cdf2cc5d5b2c7a927e4fa5bf8f32c3add8"
         }
       ]
     },
@@ -814,12 +814,30 @@
     },
     "YRB19/NetOS": {
       "commits": {
-        "d30": 109,
-        "d7": 28,
-        "d90": 289
+        "d30": 105,
+        "d7": 4,
+        "d90": 291
       },
       "merged_prs": [],
       "recent_commits": [
+        {
+          "changed_files": 18,
+          "date": "2026-12-10T19:20:40Z",
+          "headline": "Add feed operator rehearsal and paper readiness checks",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "cf074f936ef21881682c98835290f0191097c6c2",
+          "url": "https://github.com/YRB19/NetOS/commit/cf074f936ef21881682c98835290f0191097c6c2"
+        },
+        {
+          "changed_files": 74,
+          "date": "2026-12-10T18:47:45Z",
+          "headline": "Add governed intraday closeout, ORB15 composition/evaluation, distrib…",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "86cb7f45e220f33bc95fa76a407066fc83aebf0d",
+          "url": "https://github.com/YRB19/NetOS/commit/86cb7f45e220f33bc95fa76a407066fc83aebf0d"
+        },
         {
           "changed_files": 40,
           "date": "2026-12-06T13:23:00Z",
@@ -873,24 +891,6 @@
           "is_merge": false,
           "sha": "59e626fa8af744bda6bf128da5c3460a21006a3a",
           "url": "https://github.com/YRB19/NetOS/commit/59e626fa8af744bda6bf128da5c3460a21006a3a"
-        },
-        {
-          "changed_files": 3,
-          "date": "2026-12-03T21:04:02Z",
-          "headline": "feat(slice-18): integrate supervision into FreshPaperSession + dispat…",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "f14951997f3e2e125a69d7bb46d19efcfce9eacd",
-          "url": "https://github.com/YRB19/NetOS/commit/f14951997f3e2e125a69d7bb46d19efcfce9eacd"
-        },
-        {
-          "changed_files": 2,
-          "date": "2026-12-03T21:03:48Z",
-          "headline": "feat(slice-18): add durable paper broker CANCEL_ALL + startup authori…",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "87e159ffa30e917bc1e5eb5d58cee257ac01316c",
-          "url": "https://github.com/YRB19/NetOS/commit/87e159ffa30e917bc1e5eb5d58cee257ac01316c"
         }
       ]
     },
@@ -1115,11 +1115,17 @@
     },
     "YRB19/UsageOS": {
       "commits": {
-        "d30": 18,
-        "d7": 9,
-        "d90": 30
+        "d30": 20,
+        "d7": 11,
+        "d90": 32
       },
       "merged_prs": [
+        {
+          "merged_at": "2026-12-10T17:43:50Z",
+          "number": 9,
+          "title": "Extension: rebuild from upstream v6.4.7",
+          "url": "https://github.com/YRB19/UsageOS/pull/9"
+        },
         {
           "merged_at": "2026-12-06T13:16:43Z",
           "number": 8,
@@ -1140,6 +1146,24 @@
         }
       ],
       "recent_commits": [
+        {
+          "changed_files": 8,
+          "date": "2026-12-10T17:43:50Z",
+          "headline": "Merge pull request #9 from YRB19/sync/upstream",
+          "is_bot": false,
+          "is_merge": true,
+          "sha": "2cda085ba347a285685ee1c0d51b868f6f5e415b",
+          "url": "https://github.com/YRB19/UsageOS/commit/2cda085ba347a285685ee1c0d51b868f6f5e415b"
+        },
+        {
+          "changed_files": 8,
+          "date": "2026-12-09T10:16:58Z",
+          "headline": "chore(extension): rebuild from upstream v6.4.7",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "c926c6e3a4f3f4178e234de8c3b63794f108ad1e",
+          "url": "https://github.com/YRB19/UsageOS/commit/c926c6e3a4f3f4178e234de8c3b63794f108ad1e"
+        },
         {
           "changed_files": 115,
           "date": "2026-12-06T13:16:42Z",
@@ -1193,24 +1217,6 @@
           "is_merge": false,
           "sha": "c7f3faf4ecd82aa76151ff6bb2edb48cf8e752fd",
           "url": "https://github.com/YRB19/UsageOS/commit/c7f3faf4ecd82aa76151ff6bb2edb48cf8e752fd"
-        },
-        {
-          "changed_files": 1,
-          "date": "2026-12-04T09:52:55Z",
-          "headline": "fix: allow sync_extension.py to rebuild with same tag",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "91d55239983ce6cc06611cbcc1fff1e98afcbfae",
-          "url": "https://github.com/YRB19/UsageOS/commit/91d55239983ce6cc06611cbcc1fff1e98afcbfae"
-        },
-        {
-          "changed_files": 67,
-          "date": "2026-12-04T09:25:25Z",
-          "headline": "Merge pull request #7 from YRB19/sync/upstream",
-          "is_bot": false,
-          "is_merge": true,
-          "sha": "bf1512efda3ebc73aec91bcc8995067edf828708",
-          "url": "https://github.com/YRB19/UsageOS/commit/bf1512efda3ebc73aec91bcc8995067edf828708"
         }
       ]
     },
@@ -1708,7 +1714,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-10T03:16:46Z",
+  "generated_at": "2026-12-10T23:00:08Z",
   "ok": true,
   "schema": 1,
   "source": "github-graphql"
