@@ -330,12 +330,30 @@
     },
     "YRB19/FREYA": {
       "commits": {
-        "d30": 93,
-        "d7": 34,
-        "d90": 108
+        "d30": 95,
+        "d7": 32,
+        "d90": 110
       },
       "merged_prs": [],
       "recent_commits": [
+        {
+          "changed_files": 17,
+          "date": "2026-12-09T17:40:45Z",
+          "headline": "feat: add durable shared planning reservations",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "80eded6cea46527803790bc7ebc77bd85ca770cf",
+          "url": "https://github.com/YRB19/FREYA/commit/80eded6cea46527803790bc7ebc77bd85ca770cf"
+        },
+        {
+          "changed_files": 1,
+          "date": "2026-12-09T17:24:56Z",
+          "headline": "docs: plan durable shared model reservations",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "cefa57d42608e0c9b11667c0963f06a4666972aa",
+          "url": "https://github.com/YRB19/FREYA/commit/cefa57d42608e0c9b11667c0963f06a4666972aa"
+        },
         {
           "changed_files": 8,
           "date": "2026-12-08T09:15:44Z",
@@ -389,24 +407,6 @@
           "is_merge": false,
           "sha": "1e6646cdf2cc5d5b2c7a927e4fa5bf8f32c3add8",
           "url": "https://github.com/YRB19/FREYA/commit/1e6646cdf2cc5d5b2c7a927e4fa5bf8f32c3add8"
-        },
-        {
-          "changed_files": 11,
-          "date": "2026-12-05T12:54:59Z",
-          "headline": "feat: execute bounded inspected successor queues with verified results",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "56af5f0397408c553f74a382e0562d7e7c342e6f",
-          "url": "https://github.com/YRB19/FREYA/commit/56af5f0397408c553f74a382e0562d7e7c342e6f"
-        },
-        {
-          "changed_files": 1,
-          "date": "2026-12-05T12:30:32Z",
-          "headline": "docs: plan bounded execution of inspected successor hashes",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "2a9760d0e6c93223c662720710e2cf35673fb67d",
-          "url": "https://github.com/YRB19/FREYA/commit/2a9760d0e6c93223c662720710e2cf35673fb67d"
         }
       ]
     },
@@ -1116,7 +1116,7 @@
     "YRB19/UsageOS": {
       "commits": {
         "d30": 18,
-        "d7": 10,
+        "d7": 9,
         "d90": 30
       },
       "merged_prs": [
@@ -1708,7 +1708,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-09T11:38:17Z",
+  "generated_at": "2026-12-10T03:16:46Z",
   "ok": true,
   "schema": 1,
   "source": "github-graphql"
