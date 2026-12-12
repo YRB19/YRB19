@@ -330,83 +330,83 @@
     },
     "YRB19/FREYA": {
       "commits": {
-        "d30": 102,
-        "d7": 23,
-        "d90": 117
+        "d30": 110,
+        "d7": 25,
+        "d90": 125
       },
       "merged_prs": [],
       "recent_commits": [
         {
-          "changed_files": 7,
-          "date": "2026-12-10T18:44:46Z",
-          "headline": "docs: inspect FREYA and ProfileOS source-association drafts",
+          "changed_files": 8,
+          "date": "2026-12-12T08:35:59Z",
+          "headline": "fix: distinguish invalid model answers from request failures",
           "is_bot": false,
           "is_merge": false,
-          "sha": "5e2907e796459292572ae15921267cbb8bfe77d1",
-          "url": "https://github.com/YRB19/FREYA/commit/5e2907e796459292572ae15921267cbb8bfe77d1"
-        },
-        {
-          "changed_files": 9,
-          "date": "2026-12-10T18:12:15Z",
-          "headline": "fix: exclude Finder metadata and diagnose unsupported source formats",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "10db50e723aca6fb838fc70a0ff9482c51a944b6",
-          "url": "https://github.com/YRB19/FREYA/commit/10db50e723aca6fb838fc70a0ff9482c51a944b6"
-        },
-        {
-          "changed_files": 4,
-          "date": "2026-12-10T15:54:24Z",
-          "headline": "docs: review uncached source ownership and eligibility",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "3bd557f7d3ce925a0a659f031486cbc948d3d591",
-          "url": "https://github.com/YRB19/FREYA/commit/3bd557f7d3ce925a0a659f031486cbc948d3d591"
-        },
-        {
-          "changed_files": 6,
-          "date": "2026-12-10T09:31:09Z",
-          "headline": "fix: distinguish missing extraction snapshots in source verification",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "910a5a06d9366bdc3431905aca9e69b23b2cc8b4",
-          "url": "https://github.com/YRB19/FREYA/commit/910a5a06d9366bdc3431905aca9e69b23b2cc8b4"
+          "sha": "1e1bdfbf2f988a4d185b9412537b342b2d359b50",
+          "url": "https://github.com/YRB19/FREYA/commit/1e1bdfbf2f988a4d185b9412537b342b2d359b50"
         },
         {
           "changed_files": 1,
-          "date": "2026-12-10T09:07:27Z",
-          "headline": "docs: plan read-only shadow evaluation diagnostics",
+          "date": "2026-12-12T08:24:53Z",
+          "headline": "docs: plan safe model response validation diagnostics",
           "is_bot": false,
           "is_merge": false,
-          "sha": "5b11296d5c260619b9c72f893415397e70a824eb",
-          "url": "https://github.com/YRB19/FREYA/commit/5b11296d5c260619b9c72f893415397e70a824eb"
+          "sha": "3eea9aa7cd7bb271ba0cf1458ab0c786d8d4c520",
+          "url": "https://github.com/YRB19/FREYA/commit/3eea9aa7cd7bb271ba0cf1458ab0c786d8d4c520"
+        },
+        {
+          "changed_files": 2,
+          "date": "2026-12-12T08:10:22Z",
+          "headline": "docs: plan second brain advice and coding-session trial",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "ecafa16567f328fe0ebe53e2eaf0edf0e2e3932b",
+          "url": "https://github.com/YRB19/FREYA/commit/ecafa16567f328fe0ebe53e2eaf0edf0e2e3932b"
         },
         {
           "changed_files": 8,
-          "date": "2026-12-10T07:57:51Z",
-          "headline": "feat: add reviewed source-document maintenance",
+          "date": "2026-12-11T22:45:04Z",
+          "headline": "feat: add bounded project scopes and ranked source excerpts",
           "is_bot": false,
           "is_merge": false,
-          "sha": "61fb1dbe13f82e9487f65ee496e9988c48d7833e",
-          "url": "https://github.com/YRB19/FREYA/commit/61fb1dbe13f82e9487f65ee496e9988c48d7833e"
+          "sha": "88ce397c32fa76e3276efa5c31b6feb5355808fc",
+          "url": "https://github.com/YRB19/FREYA/commit/88ce397c32fa76e3276efa5c31b6feb5355808fc"
         },
         {
           "changed_files": 1,
-          "date": "2026-12-10T03:19:20Z",
-          "headline": "docs: plan reviewed source-document maintenance",
+          "date": "2026-12-11T22:23:03Z",
+          "headline": "docs: plan bounded project scopes and source excerpt repairs",
           "is_bot": false,
           "is_merge": false,
-          "sha": "2432552975da25c03b8756973b4c6d09a3b146bd",
-          "url": "https://github.com/YRB19/FREYA/commit/2432552975da25c03b8756973b4c6d09a3b146bd"
+          "sha": "084dda6b6b445ca570fccd10a756517203901cfb",
+          "url": "https://github.com/YRB19/FREYA/commit/084dda6b6b445ca570fccd10a756517203901cfb"
         },
         {
-          "changed_files": 17,
-          "date": "2026-12-09T17:40:45Z",
-          "headline": "feat: add durable shared planning reservations",
+          "changed_files": 2,
+          "date": "2026-12-11T22:19:42Z",
+          "headline": "docs: record read-only NetOS second brain pilot limits",
           "is_bot": false,
           "is_merge": false,
-          "sha": "80eded6cea46527803790bc7ebc77bd85ca770cf",
-          "url": "https://github.com/YRB19/FREYA/commit/80eded6cea46527803790bc7ebc77bd85ca770cf"
+          "sha": "debcc78571d333b17051900f48c3f052277b4997",
+          "url": "https://github.com/YRB19/FREYA/commit/debcc78571d333b17051900f48c3f052277b4997"
+        },
+        {
+          "changed_files": 8,
+          "date": "2026-12-11T21:01:43Z",
+          "headline": "feat: add private new-project second brain sessions",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "be60ce894761641592d87e49eedf58d4357a5714",
+          "url": "https://github.com/YRB19/FREYA/commit/be60ce894761641592d87e49eedf58d4357a5714"
+        },
+        {
+          "changed_files": 2,
+          "date": "2026-12-10T19:24:27Z",
+          "headline": "docs: prioritize new-project second brain workflow",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "b94d47bdeb67d44bcd7c78fc7dbfc0993620fcca",
+          "url": "https://github.com/YRB19/FREYA/commit/b94d47bdeb67d44bcd7c78fc7dbfc0993620fcca"
         }
       ]
     },
@@ -1714,7 +1714,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-11T15:19:35Z",
+  "generated_at": "2026-12-12T09:43:47Z",
   "ok": true,
   "schema": 1,
   "source": "github-graphql"
