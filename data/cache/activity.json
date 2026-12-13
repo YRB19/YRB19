@@ -330,12 +330,30 @@
     },
     "YRB19/FREYA": {
       "commits": {
-        "d30": 110,
+        "d30": 112,
         "d7": 25,
-        "d90": 125
+        "d90": 127
       },
       "merged_prs": [],
       "recent_commits": [
+        {
+          "changed_files": 12,
+          "date": "2026-12-12T12:26:44Z",
+          "headline": "feat: add versioned retrieval and cited prose documentation",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "adf9b47cfc3468b88006b68e25093a93ec2f5e15",
+          "url": "https://github.com/YRB19/FREYA/commit/adf9b47cfc3468b88006b68e25093a93ec2f5e15"
+        },
+        {
+          "changed_files": 2,
+          "date": "2026-12-12T11:57:31Z",
+          "headline": "docs: plan cited documentation and design context",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "90a39fb8cb02def875e844dfc0bed975a110d8ba",
+          "url": "https://github.com/YRB19/FREYA/commit/90a39fb8cb02def875e844dfc0bed975a110d8ba"
+        },
         {
           "changed_files": 8,
           "date": "2026-12-12T08:35:59Z",
@@ -389,24 +407,6 @@
           "is_merge": false,
           "sha": "debcc78571d333b17051900f48c3f052277b4997",
           "url": "https://github.com/YRB19/FREYA/commit/debcc78571d333b17051900f48c3f052277b4997"
-        },
-        {
-          "changed_files": 8,
-          "date": "2026-12-11T21:01:43Z",
-          "headline": "feat: add private new-project second brain sessions",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "be60ce894761641592d87e49eedf58d4357a5714",
-          "url": "https://github.com/YRB19/FREYA/commit/be60ce894761641592d87e49eedf58d4357a5714"
-        },
-        {
-          "changed_files": 2,
-          "date": "2026-12-10T19:24:27Z",
-          "headline": "docs: prioritize new-project second brain workflow",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "b94d47bdeb67d44bcd7c78fc7dbfc0993620fcca",
-          "url": "https://github.com/YRB19/FREYA/commit/b94d47bdeb67d44bcd7c78fc7dbfc0993620fcca"
         }
       ]
     },
@@ -814,7 +814,7 @@
     },
     "YRB19/NetOS": {
       "commits": {
-        "d30": 105,
+        "d30": 104,
         "d7": 3,
         "d90": 291
       },
@@ -1115,11 +1115,17 @@
     },
     "YRB19/UsageOS": {
       "commits": {
-        "d30": 20,
-        "d7": 5,
-        "d90": 32
+        "d30": 23,
+        "d7": 8,
+        "d90": 35
       },
       "merged_prs": [
+        {
+          "merged_at": "2026-12-12T14:34:49Z",
+          "number": 10,
+          "title": "Extension: rebuild from upstream v6.5.0",
+          "url": "https://github.com/YRB19/UsageOS/pull/10"
+        },
         {
           "merged_at": "2026-12-10T17:43:50Z",
           "number": 9,
@@ -1146,6 +1152,33 @@
         }
       ],
       "recent_commits": [
+        {
+          "changed_files": 2,
+          "date": "2026-12-12T14:41:04Z",
+          "headline": "Delete docs/outreach directory",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "0ff2bec1e60891bd39218e322b81478230a84beb",
+          "url": "https://github.com/YRB19/UsageOS/commit/0ff2bec1e60891bd39218e322b81478230a84beb"
+        },
+        {
+          "changed_files": 63,
+          "date": "2026-12-12T14:34:48Z",
+          "headline": "Merge pull request #10 from YRB19/sync/upstream",
+          "is_bot": false,
+          "is_merge": true,
+          "sha": "16c8699fa332a68dc67b498f5d8053880e8885a7",
+          "url": "https://github.com/YRB19/UsageOS/commit/16c8699fa332a68dc67b498f5d8053880e8885a7"
+        },
+        {
+          "changed_files": 63,
+          "date": "2026-12-12T14:02:27Z",
+          "headline": "chore(extension): rebuild from upstream v6.5.0",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "f5476197ddc8e431b8a1753c3c4a246354b43332",
+          "url": "https://github.com/YRB19/UsageOS/commit/f5476197ddc8e431b8a1753c3c4a246354b43332"
+        },
         {
           "changed_files": 8,
           "date": "2026-12-10T17:43:50Z",
@@ -1190,33 +1223,6 @@
           "is_merge": false,
           "sha": "86aa5f13880d5c86a5f4d74df6f58376893bee1b",
           "url": "https://github.com/YRB19/UsageOS/commit/86aa5f13880d5c86a5f4d74df6f58376893bee1b"
-        },
-        {
-          "changed_files": 112,
-          "date": "2026-12-04T09:55:52Z",
-          "headline": "refactor(extension): rebuild extension with donation-free overlay",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "efee3ecd0a099b3ed10c5eee3762016fb50f9231",
-          "url": "https://github.com/YRB19/UsageOS/commit/efee3ecd0a099b3ed10c5eee3762016fb50f9231"
-        },
-        {
-          "changed_files": 2,
-          "date": "2026-12-04T09:53:02Z",
-          "headline": "feat(extension-overlay): remove Donate button from fork-owned popup",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "513327ab0f6312a5e9b935f3477d09f752eaa5cc",
-          "url": "https://github.com/YRB19/UsageOS/commit/513327ab0f6312a5e9b935f3477d09f752eaa5cc"
-        },
-        {
-          "changed_files": 2,
-          "date": "2026-12-04T09:52:59Z",
-          "headline": "feat(extension-overlay): add donation-removal hooks and overlay docs",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "c7f3faf4ecd82aa76151ff6bb2edb48cf8e752fd",
-          "url": "https://github.com/YRB19/UsageOS/commit/c7f3faf4ecd82aa76151ff6bb2edb48cf8e752fd"
         }
       ]
     },
@@ -1714,7 +1720,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-12T09:43:47Z",
+  "generated_at": "2026-12-13T04:37:04Z",
   "ok": true,
   "schema": 1,
   "source": "github-graphql"
