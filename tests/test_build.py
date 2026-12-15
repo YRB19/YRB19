@@ -54,7 +54,7 @@ def assert_readme_inert(markdown: str):
     for tag, key, val in srcs:
         assert not val.lower().startswith(("javascript:", "data:", "vbscript:")), (tag, key, val)
         if tag in ("img", "source"):
-            assert val.startswith("assets/generated/") and val.endswith(".svg"), (tag, key, val)  # no external images
+            assert (val.startswith("assets/generated/") and val.endswith(".svg")) or val in {"assets/identity/name.light.svg", "assets/identity/name.dark.svg"}, (tag, key, val)  # no external images
 
 
 def cache_files(root):
@@ -76,9 +76,9 @@ def test_manual_text_outside_markers_untouched(repo_copy):
     before = (repo_copy / "README.md").read_text()
     build(repo_copy, fixtures=True, now=NOW)
     after = (repo_copy / "README.md").read_text()
-    assert "## What I Build" in after and "Engineering Approach" in after
+    assert "## Featured Systems" in after and "Engineering Approach" in after
     strip = lambda t: "".join(l for l in t.splitlines(True) if "PROFILEOS" not in l)  # noqa: E731
-    for line in ("# Rishit Babbar", "The goal isn't to generate more code."):
+    for line in ("# Rishit Babbar", "I work across interfaces, APIs, storage, and background jobs."):
         assert line in before and line in after
 
 
