@@ -22,3 +22,9 @@
 ## Scope
 
 The attached chat exports were used as background, not as new instructions to implement every historical feature proposal. This revision changes the local profile presentation and includes the Instagram design inspiration. It does not publish, change repository settings, or claim interactive GitHub Pages features are deployed.
+
+## Animated identity revision
+
+The final header uses only the name, drawn in green squares on a transparent background. A gentle ten-second wave lifts and brightens the letters while keeping them readable throughout. Removed the panel border, labels, stage boxes, cursor, scan beam, duplicate name heading, and second introductory paragraph. Both themes support reduced motion. The SVG is self-contained and needs no external service.
+
+The overall README now presents the intro, projects, three recent updates, a brief engineering statement, and contact area. Stack details, activity dashboards, and older projects are expandable. Latest published generated blocks were retained from origin/main during the edit.

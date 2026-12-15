@@ -2,15 +2,12 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/identity/name.dark.svg">
-  <img src="assets/identity/name.light.svg" alt="Rishit Babbar — name drawn with contribution-style squares" width="880">
+  <img src="assets/identity/name.light.svg" alt="Rishit Babbar — animated contribution-square identity, Systems Builder" width="880">
 </picture>
 
-# Rishit Babbar
 ### CS + AI Student · Systems Builder
 
 I build research agents, video pipelines, developer tools, and self-hosted systems.
-
-From browser extensions to APIs, background workers, and desktop apps — I enjoy connecting the pieces into useful software.
 
 **[Explore my projects](#featured-systems)** · **[Email me](mailto:yrb1907@gmail.com)**
 
@@ -53,14 +50,18 @@ From browser extensions to APIs, background workers, and desktop apps — I enjo
 `12/14` **FREYA** — [feat: add reviewed second brain document edits](https://github.com/YRB19/FREYA/commit/cd67e3a549dc90512a5d653105119a91ed4824ba)  
 `12/14` **FREYA** — [feat: add bounded native review decisions](https://github.com/YRB19/FREYA/commit/6933076847d0c94bfd8376f2b825556dc309e10d)  
 `12/12` **UsageOS** — [Extension: rebuild from upstream v6.5.0](https://github.com/YRB19/UsageOS/pull/10)  
-`12/10` **NetOS** — [Add feed operator rehearsal and paper readiness checks](https://github.com/YRB19/NetOS/commit/cf074f936ef21881682c98835290f0191097c6c2)  
-`12/10` **NetOS** — [Add governed intraday closeout, ORB15 composition/evaluation, distrib…](https://github.com/YRB19/NetOS/commit/86cb7f45e220f33bc95fa76a407066fc83aebf0d)  
-`12/10` **UsageOS** — [Extension: rebuild from upstream v6.4.7](https://github.com/YRB19/UsageOS/pull/9)
 <!-- PROFILEOS:END:BUILDING -->
 
 ---
 
-## Stack
+## Engineering Approach
+
+I work across interfaces, APIs, storage, and background jobs.
+I use AI for research, implementation, and debugging, and own the design, trade-offs, tests, and final code.
+
+<details>
+<summary>Tech stack</summary>
+
 <!-- PROFILEOS:START:STACK -->
 **Languages** · Python · TypeScript · JavaScript · Rust · SQL  
 **Frontend** · React · Next.js · Vite · Tailwind CSS  
@@ -71,15 +72,10 @@ From browser extensions to APIs, background workers, and desktop apps — I enjo
 **Testing** · pytest · Vitest · Playwright
 <!-- PROFILEOS:END:STACK -->
 
----
+</details>
 
-## Engineering Approach
-
-I work across interfaces, APIs, storage, and background jobs. My projects explore multi-agent research, media processing, usage analytics, and trading-system research.
-
-I use AI for research, implementation, and debugging, and take responsibility for the design, trade-offs, tests, and final code. I aim for clear architecture, reproducible setup, and useful documentation.
-
----
+<details>
+<summary>Activity & systems</summary>
 
 ## Profile Signal
 <!-- PROFILEOS:START:SIGNAL -->
@@ -95,9 +91,6 @@ I use AI for research, implementation, and debugging, and take responsibility fo
 
 </div>
 <!-- PROFILEOS:END:SIGNAL -->
-
-<details>
-<summary><strong>Explore systems, languages, and contribution history</strong></summary>
 
 <!-- PROFILEOS:START:PROJECT_MAP -->
 ## Systems & Activity
@@ -133,17 +126,14 @@ I use AI for research, implementation, and debugging, and take responsibility fo
 
 </details>
 
----
+<details>
+<summary>Earlier projects & timeline</summary>
 
-## Earlier Builds
 <!-- PROFILEOS:START:EARLIER_BUILDS -->
 [RepoHealth](https://github.com/YRB19/repohealth) · [Finwise](https://github.com/YRB19/Finwise) · [Cosmic Explorer](https://github.com/YRB19/Cosmic-Explorer) · [N8N-YT](https://github.com/YRB19/N8N-YT)
 
 Also: Smart House (Arduino + RFID) · Rainwater Harvester · LEGO Mindstorms · Trex Game · Bank Statement Analyzer · Mock IPL Auction platform · ShikshaSahayak · PersonaOS · IDEMI Data Science \& Business Analytics
 <!-- PROFILEOS:END:EARLIER_BUILDS -->
-
-<details>
-<summary>Project timeline</summary>
 
 <!-- PROFILEOS:START:TIMELINE -->
 ### Project timeline

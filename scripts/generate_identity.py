@@ -14,9 +14,9 @@ GLYPHS = {
 }
 
 def render(mode):
+    """A single typographic gesture; readable throughout a quiet repeating wave."""
     dark = mode == 'dark'
-    bg, muted = ('#0d1117', '#161b22') if dark else ('#ffffff', '#ebedf0')
-    palette = ['#0e4429', '#006d32', '#26a641', '#39d353'] if dark else ['#9be9a8', '#40c463', '#30a14e', '#216e39']
+    ink = '#78e8b0' if dark else '#147d56'
     cells = set()
     x = 0
     for char in 'RISHIT BABBAR':
@@ -25,18 +25,20 @@ def render(mode):
             continue
         rows = GLYPHS[char]
         for y, row in enumerate(rows):
-            cells.update((x + col, y) for col, v in enumerate(row) if v == '1')
+            cells.update((x + col, y) for col, value in enumerate(row) if value == '1')
         x += len(rows[0]) + 1
-    width = (x + 3) * 12
-    out = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} 132" role="img" aria-labelledby="title desc">',
-           '<title id="title">Rishit Babbar</title>',
-           '<desc id="desc">Decorative contribution-style squares spell Rishit Babbar. This is a name graphic, not contribution data.</desc>',
-           f'<rect width="{width}" height="132" rx="12" fill="{bg}"/>']
-    for col in range(x + 1):
-        for row in range(9):
-            active = (col - 1, row - 1) in cells
-            fill = palette[(col // 5 + row // 3) % len(palette)] if active else muted
-            out.append(f'<rect x="{12 + col * 12}" y="{12 + row * 12}" width="9" height="9" rx="2" fill="{fill}"/>')
+    pitch = 10.5
+    left = (880 - ((x - 2) * pitch + 8)) / 2
+    out = ['''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 160" role="img" aria-labelledby="title desc">
+<title id="title">Rishit Babbar — Systems Builder</title>
+<desc id="desc">Rishit Babbar drawn in green squares with a gentle repeating light wave. Decorative lettering, not contribution data.</desc>
+<style>
+.pixel { animation: assemble 10s ease-in-out infinite; animation-delay:var(--delay); transform-box:fill-box; transform-origin:center; }
+@keyframes assemble { 0%,72%,100% { opacity:.8; transform:translateY(0); } 80% { opacity:1; transform:translateY(-2px); } 88% { opacity:.8; transform:translateY(0); } }
+@media (prefers-reduced-motion: reduce) { .pixel { animation:none; } }
+</style>''']
+    for col, row in sorted(cells):
+        out.append(f'<rect class="pixel" x="{left + col * pitch:.2f}" y="{45 + row * pitch:.2f}" width="8" height="8" rx="1.5" fill="{ink}" style="--delay:{col * .025:.3f}s"/>')
     return '\n'.join(out + ['</svg>', ''])
 
 if __name__ == '__main__':

@@ -101,7 +101,7 @@ def test_picture_uses_light_and_dark_sources_for_every_asset(built):
 def test_manual_prose_outside_markers_is_untouched(built):
     root, _ = built
     before, after = (ROOT / "README.md").read_text(), readme(root)
-    for line in ("# Rishit Babbar", "### CS + AI Student · Systems Builder", "## Featured Systems", "## Engineering Approach",
+    for line in ("I build research agents, video pipelines, developer tools, and self-hosted systems.", "### CS + AI Student · Systems Builder", "## Featured Systems", "## Engineering Approach",
                  "I work across interfaces, APIs, storage, and background jobs.", "I use AI for research, implementation, and debugging"):
         assert line in before and line in after
 

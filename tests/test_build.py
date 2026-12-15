@@ -78,7 +78,7 @@ def test_manual_text_outside_markers_untouched(repo_copy):
     after = (repo_copy / "README.md").read_text()
     assert "## Featured Systems" in after and "Engineering Approach" in after
     strip = lambda t: "".join(l for l in t.splitlines(True) if "PROFILEOS" not in l)  # noqa: E731
-    for line in ("# Rishit Babbar", "I work across interfaces, APIs, storage, and background jobs."):
+    for line in ("I build research agents, video pipelines, developer tools, and self-hosted systems.", "I work across interfaces, APIs, storage, and background jobs."):
         assert line in before and line in after
 
 

@@ -24,7 +24,7 @@ display:
   show_freshness_stamp: true
   show_zero_stars: false
   max_currently_building: 5
-  max_recently_shipped: 6
+  max_recently_shipped: 3
 
 collaboration:        # closing section text; makes no promise of availability. Links come only from links.yml
   headline: "Have an interesting problem or idea? Let's build something useful."
