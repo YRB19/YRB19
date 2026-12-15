@@ -28,3 +28,9 @@ The attached chat exports were used as background, not as new instructions to im
 The final header uses only the name, drawn in green squares on a transparent background. A gentle ten-second wave lifts and brightens the letters while keeping them readable throughout. Removed the panel border, labels, stage boxes, cursor, scan beam, duplicate name heading, and second introductory paragraph. Both themes support reduced motion. The SVG is self-contained and needs no external service.
 
 The overall README now presents the intro, projects, three recent updates, a brief engineering statement, and contact area. Stack details, activity dashboards, and older projects are expandable. Latest published generated blocks were retained from origin/main during the edit.
+
+## SVG motion throughout the profile
+
+Intro, current interests, engineering approach, and the evidence-backed stack now render as self-contained animated SVG cards. Project cards have a moving accent trace; commit bars, the weekday chart, and contribution city use repeating opacity highlights without changing measured geometry. Existing map, language, pet, signal, and contact animations remain. All generated visual widgets include repeating CSS animation, descriptive alt text, both themes, and reduced-motion overrides. Clickable project, commit, email, and navigation links remain native Markdown.
+
+New prose cards share the existing renderer and safety gate. Their content comes from `data/profile.yml` and evidence-backed stack entries. The engineering statement is editable in the new `engineering` field. Rendering used the saved public cache, retaining its dates and values.

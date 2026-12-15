@@ -153,9 +153,6 @@ def building(ctx: Context) -> str:
     head = []
     if m["building"]:
         head.append("**Building** · " + " · ".join(f"[{md(b['title'])}]({safe_url(b['url'])})" if b["url"] and safe_url(b["url"]) else md(b["title"]) for b in m["building"]))
-    for label, key in (("Exploring", "exploring"), ("Learning", "learning")):
-        if m[key]:
-            head.append(f"**{label}** · " + " · ".join(md(x) for x in m[key]))
     derived = []
     if m["active_repositories"]:
         derived.append("**Recent activity** · " + " · ".join(f"[{md(a['title'])}]({safe_url(a['url'])})" for a in m["active_repositories"] if safe_url(a["url"]))
@@ -163,7 +160,7 @@ def building(ctx: Context) -> str:
     for nb in m["new_builds"]:
         derived.append(f"**New on GitHub** · [{md(nb['name'])}]({safe_url(nb['url'])}) <sub>first seen {nb['first_seen']}</sub>")
     ships = recently_shipped(ctx)
-    parts = ["  \n".join(head), "  \n".join(derived), ("**Recently shipped**  \n" + ships) if ships else ""]
+    parts = [_centered(_img(ctx, "interests")), "  \n".join(head), "  \n".join(derived), ("**Recently shipped**  \n" + ships) if ships else ""]
     return _titled("Building in Public", _join(parts + [ctx.note("repos", "activity")]))
 
 
@@ -249,12 +246,7 @@ def selected_systems(ctx: Context) -> str:
 
 
 def stack(ctx: Context) -> str:
-    lines = []
-    for group, items in ctx.d["stack"]["groups"].items():
-        names = [md(i["name"]) for i in items if i["evidence"]]
-        if names:
-            lines.append(f"**{md(group)}** · " + " · ".join(names))
-    return "  \n".join(lines)
+    return _centered(_img(ctx, "stack"))
 
 
 def earlier_builds(ctx: Context) -> str:

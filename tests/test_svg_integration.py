@@ -20,7 +20,7 @@ PARTS = {"profile-signal", "project-map", "language-bubbles", "contribution-city
          "activity", "card-usageos", "card-researchos", "card-clipos", "card-companionos"}
 COMPOSITES = {"overview", "systems", "featured"}
 # Published files: each composite in a two-column and a stacked (phone) version, plus the standalone banner.
-EXPECTED = COMPOSITES | {f"{c}-narrow" for c in COMPOSITES} | {"collaboration"}
+EXPECTED = COMPOSITES | {f"{c}-narrow" for c in COMPOSITES} | {"collaboration", "interests", "stack", "intro", "approach"}
 # Retired from the README by the profile-experience enhancement (superseded, never shown alongside their replacement):
 RETIRED = {"pulse", "heatmap", "languages", "os-series"}
 
@@ -81,7 +81,7 @@ def test_every_readme_image_has_alt_text_that_matches_the_asset(built):
     root, res = built
     text = readme(root)
     imgs = re.findall(r'<img alt="([^"]*)" src="(assets/generated/[^"]+)" width="(\d+)">', text)
-    assert len(imgs) == len(COMPOSITES) + 1
+    assert len(imgs) == len(COMPOSITES) + 5
     for alt, src, width in imgs:
         name = Path(src).name.rsplit(".", 2)[0].removesuffix("-narrow")
         assert alt.strip() and width == ("880" if name in COMPOSITES else "432")
@@ -94,14 +94,14 @@ def test_picture_uses_light_and_dark_sources_for_every_asset(built):
     text = readme(root)
     for n in EXPECTED - COMPOSITES:
         assert f'srcset="assets/generated/{n}.dark.svg"' in text and f'srcset="assets/generated/{n}.light.svg"' in text
-    assert text.count('media="(prefers-color-scheme: dark)"') == len(COMPOSITES) + 2       # identity plus one per picture (the phone/standalone source)
+    assert text.count('media="(prefers-color-scheme: dark)"') == len(COMPOSITES) + 6       # identity plus one per picture (the phone/standalone source)
     assert text.count('(prefers-color-scheme: dark) and (min-width: 700px)') == len(COMPOSITES)   # desktop source per composite
 
 
 def test_manual_prose_outside_markers_is_untouched(built):
     root, _ = built
     before, after = (ROOT / "README.md").read_text(), readme(root)
-    for line in ("I build research agents, video pipelines, developer tools, and self-hosted systems.", "### CS + AI Student · Systems Builder", "## Featured Systems", "## Engineering Approach",
+    for line in ("I build research agents, video pipelines, developer tools, and self-hosted systems.", "CS + AI Student · Systems Builder", "## Featured Systems", "## Engineering Approach",
                  "I work across interfaces, APIs, storage, and background jobs.", "I use AI for research, implementation, and debugging"):
         assert line in before and line in after
 
@@ -217,7 +217,7 @@ def test_profile_content_is_exactly_what_was_supplied(built):
     root, _ = built
     text = readme(root)
     bip = block(text, "BUILDING")
-    assert "**Exploring** · Agentic systems · AI infrastructure" in bip and "**Learning** · Systems design · Distributed workflows" in bip
+    assert "Exploring: Agentic systems · AI infrastructure" in bip and "Learning: Systems design · Distributed workflows" in bip
     assert "Planning next" not in bip
     assert "**Building**" not in bip           # nothing is declared in now.building: commit activity is never promoted to intent
     assert "[GitHub](https://github.com/YRB19)" in block(text, "CTA")
@@ -283,7 +283,7 @@ def test_api_outage_with_cache_keeps_assets_and_labels_staleness(built):
 
 def test_outage_with_no_cache_draws_only_what_curated_data_supports(repo_copy):
     res = build(repo_copy, client=Failing(), now=NOW)
-    assert set(res.asset_objects) == {"collaboration"}   # only curated text survives: no fabricated metrics, no empty cards
+    assert set(res.asset_objects) == {"collaboration", "interests", "stack", "intro", "approach"}   # only curated text survives: no fabricated metrics, no empty cards
     for sid in ("SIGNAL", "SELECTED_SYSTEMS", "PROJECT_MAP", "CITY"):
         assert res.blocks[sid] == "", sid
     assert "build something useful" in res.asset_objects["collaboration"].alt
@@ -325,4 +325,4 @@ def test_build_command_reports_asset_counts(repo_copy, capsys):
     from profileos.cli import main
 
     assert main(["--root", str(repo_copy), "build", "--fixtures"]) == 0
-    assert "assets: 14 files" in capsys.readouterr().out
+    assert "assets: 22 files" in capsys.readouterr().out

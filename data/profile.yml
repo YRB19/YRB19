@@ -29,3 +29,5 @@ display:
 collaboration:        # closing section text; makes no promise of availability. Links come only from links.yml
   headline: "Have an interesting problem or idea? Let's build something useful."
   description: "I'm interested in AI systems, developer tools, automation and thoughtful software engineering."
+
+engineering: "I work across interfaces, APIs, storage, and background jobs. I use AI for research, implementation, and debugging, and own the design, trade-offs, tests, and final code."

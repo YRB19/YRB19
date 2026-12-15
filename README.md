@@ -5,9 +5,15 @@
   <img src="assets/identity/name.light.svg" alt="Rishit Babbar — animated contribution-square identity, Systems Builder" width="880">
 </picture>
 
-### CS + AI Student · Systems Builder
+<div align="center">
 
-I build research agents, video pipelines, developer tools, and self-hosted systems.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/generated/intro.dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/generated/intro.light.svg">
+  <img alt="CS + AI Student · Systems Builder: I build research agents, video pipelines, developer tools, and self-hosted systems." src="assets/generated/intro.light.svg" width="432">
+</picture>
+
+</div>
 
 **[Explore my projects](#featured-systems)** · **[Email me](mailto:yrb1907@gmail.com)**
 
@@ -41,8 +47,15 @@ I build research agents, video pipelines, developer tools, and self-hosted syste
 <!-- PROFILEOS:START:BUILDING -->
 ## Building in Public
 
-**Exploring** · Agentic systems · AI infrastructure  
-**Learning** · Systems design · Distributed workflows
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/generated/interests.dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/generated/interests.light.svg">
+  <img alt="Exploring: Agentic systems · AI infrastructure. Learning: Systems design · Distributed workflows" src="assets/generated/interests.light.svg" width="432">
+</picture>
+
+</div>
 
 **Recent activity** · [FREYA](https://github.com/YRB19/FREYA) · [UsageOS](https://github.com/YRB19/UsageOS) · [NetOS](https://github.com/YRB19/NetOS) · [ClipOS](https://github.com/YRB19/ClipOS) <sub>public commits, last 30 days (from GitHub, not a statement of intent)</sub>
 
@@ -56,20 +69,29 @@ I build research agents, video pipelines, developer tools, and self-hosted syste
 
 ## Engineering Approach
 
-I work across interfaces, APIs, storage, and background jobs.
-I use AI for research, implementation, and debugging, and own the design, trade-offs, tests, and final code.
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/generated/approach.dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/generated/approach.light.svg">
+  <img alt="Engineering Approach: I work across interfaces, APIs, storage, and background jobs. I use AI for research, implementation, and debugging, and own the design, trade-offs, tests, and final code." src="assets/generated/approach.light.svg" width="432">
+</picture>
+
+</div>
 
 <details>
 <summary>Tech stack</summary>
 
 <!-- PROFILEOS:START:STACK -->
-**Languages** · Python · TypeScript · JavaScript · Rust · SQL  
-**Frontend** · React · Next.js · Vite · Tailwind CSS  
-**Backend \& Data** · FastAPI · PostgreSQL · SQLite · SQLModel · Redis  
-**AI \& Media** · LLMs · AI Agents · Whisper · NVIDIA NIM · OpenCV · ffmpeg  
-**Systems \& Infrastructure** · Docker · Tauri · Git · GitHub Actions · Vercel  
-**Automation \& Integrations** · n8n · Telegram Bot API · Google Gemini API  
-**Testing** · pytest · Vitest · Playwright
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/generated/stack.dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/generated/stack.light.svg">
+  <img alt="Languages: Python · TypeScript · JavaScript · Rust · SQL. Frontend: React · Next.js · Vite · Tailwind CSS. Backend &amp; Data: FastAPI · PostgreSQL · SQLite · SQLModel · Redis. AI &amp; Media: LLMs · AI Agents · Whisper · NVIDIA NIM · OpenCV · ffmpeg. Systems &amp; Infrastructure: Docker · Tauri · Git · GitHub Actions · Vercel. Automation &amp; Integrations: n8n · Telegram Bot API · Google Gemini API. Testing: pytest · Vitest · Playwright" src="assets/generated/stack.light.svg" width="432">
+</picture>
+
+</div>
 <!-- PROFILEOS:END:STACK -->
 
 </details>
@@ -86,10 +108,12 @@ I use AI for research, implementation, and debugging, and own the design, trade-
   <source media="(prefers-color-scheme: light) and (min-width: 700px)" srcset="assets/generated/overview.light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/generated/overview-narrow.dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/generated/overview-narrow.light.svg">
-  <img alt="Profile signal, as of 2026-12-15: 9 stars (published projects), 1,749 contributions (last 12 months), 25 repositories (public on GitHub), 2 followers (on GitHub). Sum of stars across public, non-fork repositories published on this profile (profile repository and unpublished projects excluded). GitHub contribution calendar: all activity, including repositories not featured here, 2025-12-15 to 2026-12-15. The GitHub account&#x27;s public repository count (not the number of featured projects). The account&#x27;s current follower count (no history is recorded). Snapshot of the latest update. Activity indicators. Commits by project, last 30 days: UsageOS 19, ClipOS 82, NetOS 92, FREYA 119. Projects shown on this profile, default-branch commits. An activity signal. Code Pet, snapshot as of 2026-12-15: mood Thriving, food Well fed, growth Veteran, current streak 62 days, 97 contributions in the last 7 days. A playful snapshot of GitHub contributions. Activity rhythm, 2025-12-15 to 2026-12-15: contributions by weekday: Monday 341 (20%), Tuesday 291 (17%), Wednesday 178 (10%), Thursday 264 (15%), Friday 217 (12%), Saturday 223 (13%), Sunday 235 (13%). GitHub contribution calendar: all activity, including repositories not featured here. Contributions by calendar weekday over the last 12 months." src="assets/generated/overview-narrow.light.svg" width="880">
+  <img alt="Profile signal, as of 2026-11-23: 9 stars (published projects), 1,749 contributions (last 12 months), 25 repositories (public on GitHub), 2 followers (on GitHub). Sum of stars across public, non-fork repositories published on this profile (profile repository and unpublished projects excluded). GitHub contribution calendar: all activity, including repositories not featured here, 2025-12-15 to 2026-12-15. The GitHub account&#x27;s public repository count (not the number of featured projects). The account&#x27;s current follower count (no history is recorded). Snapshot of the latest update. Activity indicators. Commits by project, last 30 days: UsageOS 19, ClipOS 82, NetOS 92, FREYA 119. Projects shown on this profile, default-branch commits. An activity signal. Code Pet, snapshot as of 2026-11-23: mood Thriving, food Well fed, growth Veteran, current streak 62 days, 97 contributions in the last 7 days. A playful snapshot of GitHub contributions. Activity rhythm, 2025-12-15 to 2026-12-15: contributions by weekday: Monday 341 (20%), Tuesday 291 (17%), Wednesday 178 (10%), Thursday 264 (15%), Friday 217 (12%), Saturday 223 (13%), Sunday 235 (13%). GitHub contribution calendar: all activity, including repositories not featured here. Contributions by calendar weekday over the last 12 months." src="assets/generated/overview-narrow.light.svg" width="880">
 </picture>
 
 </div>
+
+<sub>as of 2026-11-23</sub>
 <!-- PROFILEOS:END:SIGNAL -->
 
 <!-- PROFILEOS:START:PROJECT_MAP -->

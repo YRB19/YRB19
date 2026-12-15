@@ -1,5 +1,5 @@
 """Activity bars: commits per project over the window, in curated (not performance) order."""
-from .base import PAD, W, document, fit_text, line, rect, text, text_width, footer
+from .base import PAD, W, css, document, fit_text, g, line, rect, text, text_width, footer
 
 TITLE = "Commits by project"
 ROW = 34
@@ -33,9 +33,11 @@ def render(m: dict, theme, meta: dict) -> str:
         body.append(text(PAD, cy + 5.5, fit_text(r["label"], 16, label_w), 16, theme.text))
         body.append(rect(bar_x, cy - 5, track, 10, fill=theme.mix(theme.surface, theme.border, 0.7), rx=5))
         if r["value"] > 0:
-            body.append(rect(bar_x, cy - 5, max(4.0, track * r["value"] / top), 10, fill=theme.accent, rx=5))
+            body.append(g(f"bar-lit{i}", rect(bar_x, cy - 5, max(4.0, track * r["value"] / top), 10, fill=theme.accent, rx=5)))
         body.append(text(W - PAD, cy + 5.5, f"{r['value']:,}", 16, theme.text, bold=True, anchor="end"))
     foot_y = 72 + (len(rows) - 1) * ROW + 34
     note_svg, height = footer(m["note"], foot_y, theme)
     body.append(note_svg)
-    return document(meta, theme, height, "".join(body))
+    anim = css("@keyframes bar-light{0%,100%{opacity:.65}30%,50%{opacity:1}}" +
+               "".join(f".bar-lit{i}{{animation:bar-light 8s ease-in-out {i * .35:.2f}s infinite}}" for i in range(len(rows))))
+    return document(meta, theme, height, "".join(body), defs=anim)

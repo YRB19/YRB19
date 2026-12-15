@@ -249,7 +249,7 @@ def test_hostile_card_text_is_escaped_and_the_svg_stays_valid(field):
     for svg in a.svg.values():
         assert safety.validate(svg) == [] and "<script" not in svg and "\x00" not in svg and "\x1b" not in svg
         root = ET.fromstring(svg)  # still well-formed XML
-        assert not [e for e in root.iter() if e.tag.rsplit("}", 1)[-1] in ("script", "foreignObject", "style")]
+        assert not [e for e in root.iter() if e.tag.rsplit("}", 1)[-1] in ("script", "foreignObject")]
         # the hostile string survives only as inert text content inside a <text> node
         assert any("<script>alert(1)</script>" in "".join(t.itertext()) for t in root.iter(SVGNS + "text"))
 

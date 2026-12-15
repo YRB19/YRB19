@@ -4,7 +4,7 @@ import re
 from dataclasses import dataclass
 
 from . import features, models
-from .svg import bars, bubbles, cards, city, cta, pet, projectmap, rhythm, safety, signal
+from .svg import bars, bubbles, cards, city, cta, pet, projectmap, prose, rhythm, safety, signal
 from .svg.base import W, esc, num
 from .svg.tokens import DEFAULT_ACCENT, MODES, Theme
 
@@ -122,6 +122,15 @@ def build_assets(ctx) -> dict:
         ("activity", bars, models.activity_model(ctx)),
         ("monthly", bars, models.monthly_model(ctx)),
         ("collaboration", cta, features.collaboration_model(ctx)),
+        ("intro", prose, {"title": "About Rishit", "rows": [(ctx.prof["identity"]["headline"], (ctx.prof["identity"].get("bio") or [""])[0])]}),
+        ("approach", prose, {"title": "Engineering Approach", "rows": [("Engineering Approach", ctx.prof.get("engineering", ""))]} if ctx.prof.get("engineering") else None),
+        ("interests", prose, {"title": "Current interests", "rows": [
+            (label, " · ".join(ctx.prof.get("now", {}).get(key, [])))
+            for label, key in (("Exploring", "exploring"), ("Learning", "learning"))
+            if ctx.prof.get("now", {}).get(key)]} if any(ctx.prof.get("now", {}).get(k) for k in ("exploring", "learning")) else None),
+        ("stack", prose, {"title": "Tech stack", "rows": [
+            (group, " · ".join(i["name"] for i in items if i["evidence"]))
+            for group, items in ctx.d["stack"]["groups"].items() if any(i["evidence"] for i in items)]}),
     ]
     cards_ = models.card_models(ctx)
     for card in cards_:
