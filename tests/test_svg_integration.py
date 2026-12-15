@@ -94,15 +94,15 @@ def test_picture_uses_light_and_dark_sources_for_every_asset(built):
     text = readme(root)
     for n in EXPECTED - COMPOSITES:
         assert f'srcset="assets/generated/{n}.dark.svg"' in text and f'srcset="assets/generated/{n}.light.svg"' in text
-    assert text.count('media="(prefers-color-scheme: dark)"') == len(COMPOSITES) + 1       # one per picture (the phone/standalone source)
+    assert text.count('media="(prefers-color-scheme: dark)"') == len(COMPOSITES) + 2       # identity plus one per picture (the phone/standalone source)
     assert text.count('(prefers-color-scheme: dark) and (min-width: 700px)') == len(COMPOSITES)   # desktop source per composite
 
 
 def test_manual_prose_outside_markers_is_untouched(built):
     root, _ = built
     before, after = (ROOT / "README.md").read_text(), readme(root)
-    for line in ("# Rishit Babbar", "### CS + AI Student · Systems Builder", "## What I Build", "## Engineering Approach",
-                 "The goal isn't to generate more code.", "I use AI throughout the engineering loop"):
+    for line in ("# Rishit Babbar", "### CS + AI Student · Systems Builder", "## Featured Systems", "## Engineering Approach",
+                 "I work across interfaces, APIs, storage, and background jobs.", "I use AI for research, implementation, and debugging"):
         assert line in before and line in after
 
 
