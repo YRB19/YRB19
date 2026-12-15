@@ -181,14 +181,19 @@
       "is_fork": false,
       "is_private": false,
       "languages": {
-        "Python": 1813291
+        "C": 3506,
+        "JavaScript": 251130,
+        "PLpgSQL": 208758,
+        "Python": 4511216,
+        "Shell": 28998,
+        "Swift": 7750994
       },
-      "license": null,
+      "license": "AGPL-3.0",
       "name": "FREYA",
       "open_issues": 0,
       "open_prs": 0,
-      "primary_language": "Python",
-      "pushed_at": "2026-12-12T12:28:26Z",
+      "primary_language": "Swift",
+      "pushed_at": "2026-12-14T18:11:17Z",
       "stars": 1,
       "topics": [],
       "url": "https://github.com/YRB19/FREYA"
@@ -568,7 +573,7 @@
       "url": "https://github.com/YRB19/Wan2.2"
     }
   ],
-  "generated_at": "2026-12-14T14:25:32Z",
+  "generated_at": "2026-12-15T14:05:59Z",
   "ok": true,
   "schema": 1,
   "source": "github-graphql"
