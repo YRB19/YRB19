@@ -3,8 +3,8 @@ identity:
   handle: YRB19
   headline: "CS + AI Student · Systems Builder"
   bio:
-    - "I build AI-powered systems, developer tools, automation pipelines, and full-stack products."
-    - "My projects usually start with a practical problem and grow into systems around it — combining software, data, APIs, automation, and AI."
+    - "I build research agents, video pipelines, developer tools, and self-hosted systems."
+    - "From browser extensions to APIs, background workers, and desktop apps — I enjoy connecting the pieces into useful software."
   tags: [AI Systems, Developer Tools, Automation, Fintech, Systems]
 
 now:
