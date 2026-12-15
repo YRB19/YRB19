@@ -1,10 +1,8 @@
 """Readable narrative cards with a repeating accent; content comes from curated data."""
 from .base import PAD, W, css, document, g, text, wrap_text
 
-ANIM = css('@keyframes prose-light{0%,100%{opacity:.35}50%{opacity:1}}'
-           '.prose-light{animation:prose-light 8s ease-in-out infinite}'
-           '@keyframes prose-copy{0%,100%{opacity:.88}50%{opacity:1}}'
-           '.prose-copy{animation:prose-copy 12s ease-in-out infinite}')
+ANIM = css('@keyframes prose-light{from{stroke-dashoffset:72}to{stroke-dashoffset:-320}}'
+           '.prose-light{animation:prose-light 4.5s linear infinite}')
 
 
 def title(m):
@@ -23,5 +21,5 @@ def render(m, theme, meta):
             y += 23
             body.append(text(PAD, y, ln, 16, theme.text))
         y += 36
-    accent = f'<path class="prose-light" d="M20 12H60" stroke="{theme.accent}" stroke-width="2"/>'
-    return document(meta, theme, y - 12, accent + g('prose-copy', ''.join(body)), defs=ANIM)
+    accent = f'<path class="prose-light" d="M20 12H412" stroke="{theme.accent}" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="72 320"/>'
+    return document(meta, theme, y - 12, accent + ''.join(body), defs=ANIM)

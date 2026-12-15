@@ -33,12 +33,12 @@ def render(mode):
 <title id="title">Rishit Babbar — Systems Builder</title>
 <desc id="desc">Rishit Babbar drawn in green squares with a gentle repeating light wave. Decorative lettering, not contribution data.</desc>
 <style>
-.pixel { animation: assemble 10s ease-in-out infinite; animation-delay:var(--delay); transform-box:fill-box; transform-origin:center; }
-@keyframes assemble { 0%,72%,100% { opacity:.8; transform:translateY(0); } 80% { opacity:1; transform:translateY(-2px); } 88% { opacity:.8; transform:translateY(0); } }
+.pixel { animation: assemble 5.5s ease-in-out infinite; animation-delay:var(--delay); transform-box:fill-box; transform-origin:center; }
+@keyframes assemble { 0%,30%,100% { opacity:.8; transform:translateY(0); } 42% { opacity:.5; transform:translateY(3px); } 55% { opacity:1; transform:translateY(-4px); } 70% { opacity:.8; transform:translateY(0); } }
 @media (prefers-reduced-motion: reduce) { .pixel { animation:none; } }
 </style>''']
     for col, row in sorted(cells):
-        out.append(f'<rect class="pixel" x="{left + col * pitch:.2f}" y="{45 + row * pitch:.2f}" width="8" height="8" rx="1.5" fill="{ink}" style="--delay:{col * .025:.3f}s"/>')
+        out.append(f'<rect class="pixel" x="{left + col * pitch:.2f}" y="{45 + row * pitch:.2f}" width="8" height="8" rx="1.5" fill="{ink}" style="--delay:{col * .014:.3f}s"/>')
     return '\n'.join(out + ['</svg>', ''])
 
 if __name__ == '__main__':

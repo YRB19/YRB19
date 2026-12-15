@@ -4,8 +4,8 @@ from .base import PAD, W, css, document, g, line, num, rect, text, wrap_text
 
 TITLE = "Let's build something"
 ANIM = css("@keyframes cta-dot{0%,80%,100%{opacity:.2}40%{opacity:1}}"
-           "@keyframes cta-bar{0%,100%{opacity:1}50%{opacity:.45}}"
-           ".cta-bar{animation:cta-bar 3s ease-in-out infinite}"
+           "@keyframes cta-bar{0%,100%{opacity:1}50%{opacity:.25}}"
+           ".cta-bar{animation:cta-bar 2.4s ease-in-out infinite}"
            + "".join(f".cta-d{i}{{animation:cta-dot 1.4s ease-in-out {i * 0.2:.1f}s infinite}}" for i in range(3)))
 
 

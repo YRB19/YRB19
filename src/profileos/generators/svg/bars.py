@@ -38,6 +38,6 @@ def render(m: dict, theme, meta: dict) -> str:
     foot_y = 72 + (len(rows) - 1) * ROW + 34
     note_svg, height = footer(m["note"], foot_y, theme)
     body.append(note_svg)
-    anim = css("@keyframes bar-light{0%,100%{opacity:.65}30%,50%{opacity:1}}" +
-               "".join(f".bar-lit{i}{{animation:bar-light 8s ease-in-out {i * .35:.2f}s infinite}}" for i in range(len(rows))))
+    anim = css("@keyframes bar-light{0%,100%{opacity:.4}30%,50%{opacity:1}}" +
+               "".join(f".bar-lit{i}{{animation:bar-light 4.5s ease-in-out {i * .35:.2f}s infinite}}" for i in range(len(rows))))
     return document(meta, theme, height, "".join(body), defs=anim)

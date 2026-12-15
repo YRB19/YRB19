@@ -19,3 +19,12 @@ def test_chart_loops_do_not_change_measured_geometry():
     from profileos.generators.svg import bars, city, rhythm
     assert 'scale' not in city.ANIM and 'translate' not in city.ANIM
     assert 'scale' not in rhythm.ANIM and 'translate' not in rhythm.ANIM
+
+
+def test_noticeable_motion_is_limited_to_accents():
+    from profileos.generators.svg import cards, prose
+    for style in (cards.ANIM, prose.ANIM):
+        assert '4.5s linear infinite' in style
+        assert 'stroke-dashoffset:-320' in style
+        assert 'opacity' not in style  # body copy never fades with the accent
+    assert 'prose-copy' not in prose.ANIM

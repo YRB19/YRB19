@@ -34,3 +34,7 @@ The overall README now presents the intro, projects, three recent updates, a bri
 Intro, current interests, engineering approach, and the evidence-backed stack now render as self-contained animated SVG cards. Project cards have a moving accent trace; commit bars, the weekday chart, and contribution city use repeating opacity highlights without changing measured geometry. Existing map, language, pet, signal, and contact animations remain. All generated visual widgets include repeating CSS animation, descriptive alt text, both themes, and reduced-motion overrides. Clickable project, commit, email, and navigation links remain native Markdown.
 
 New prose cards share the existing renderer and safety gate. Their content comes from `data/profile.yml` and evidence-backed stack entries. The engineering statement is editable in the new `engineering` field. Rendering used the saved public cache, retaining its dates and values.
+
+## Motion visibility tuning
+
+After checking the live profile, shortened the name wave to 5.5 seconds with a clearer vertical ripple. Project and narrative cards now use a 72-unit accent sweep every 4.5 seconds. Body copy remains fully opaque and stationary. Chart highlights repeat sooner with stronger contrast while keeping values and geometry fixed. No extra panels, labels, or visual decorations were added. Reduced-motion overrides remain in place.

@@ -16,8 +16,8 @@ FILL = 0.9                       # footprint inside its tile (leaves thin street
 TOP_Y = 48
 BLACK = "#000000"
 STAGES = 14                      # the skyline rises in a left-to-right wave, one stage per band of diagonals
-ANIM = css("@keyframes city-rise{0%,100%{opacity:.72}30%,55%{opacity:1}}"
-           + "".join(f".city-w{i}{{animation:city-rise 14s ease-in-out {i * 0.09:.2f}s infinite}}" for i in range(STAGES)))
+ANIM = css("@keyframes city-rise{0%,100%{opacity:.5}30%,55%{opacity:1}}"
+           + "".join(f".city-w{i}{{animation:city-rise 8s ease-in-out {i * 0.09:.2f}s infinite}}" for i in range(STAGES)))
 
 
 def alt(m: dict) -> str:

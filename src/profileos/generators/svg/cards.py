@@ -4,8 +4,8 @@ from .badges import badge
 from .base import PAD, W, css, document, fit_text, g, line, num, text, text_width, wrap_text
 
 INNER = W - 2 * PAD
-ANIM = css("@keyframes card-signal{0%,100%{opacity:.2;stroke-dashoffset:0}50%{opacity:.8;stroke-dashoffset:-392}}"
-           ".card-signal{animation:card-signal 12s ease-in-out infinite}")
+ANIM = css("@keyframes card-signal{from{stroke-dashoffset:72}to{stroke-dashoffset:-320}}"
+           ".card-signal{animation:card-signal 4.5s linear infinite}")
 
 
 def title(m: dict) -> str:
@@ -111,5 +111,5 @@ def render(m: dict, theme, meta: dict) -> str:
     if bits:
         cur += 28
         body.append(text(PAD, cur, " · ".join(bits), 16, theme.muted))
-    trace = f'<path class="card-signal" d="M20 12H412" fill="none" stroke="{theme.accent}" stroke-width="2" stroke-dasharray="40 352"/>'
+    trace = f'<path class="card-signal" d="M20 12H412" fill="none" stroke="{theme.accent}" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="72 320"/>'
     return document(meta, theme, cur + 24, trace + "".join(body), defs=ANIM)

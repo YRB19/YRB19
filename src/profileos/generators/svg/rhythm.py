@@ -2,8 +2,8 @@
 from .base import PAD, W, css, document, fit_text, footer, g, line, num, rect, text
 
 TITLE = "Activity rhythm"
-ANIM = css("@keyframes rh-grow{0%,100%{opacity:.65}30%,55%{opacity:1}}"
-           + "".join(f".rh-b{i}{{transform-box:fill-box;transform-origin:50% 100%;animation:rh-grow 9s ease-in-out {i * 0.08:.2f}s infinite}}" for i in range(7)))
+ANIM = css("@keyframes rh-grow{0%,100%{opacity:.5}30%,55%{opacity:1}}"
+           + "".join(f".rh-b{i}{{transform-box:fill-box;transform-origin:50% 100%;animation:rh-grow 6s ease-in-out {i * 0.08:.2f}s infinite}}" for i in range(7)))
 
 
 def alt(m: dict) -> str:
