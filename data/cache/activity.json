@@ -330,12 +330,48 @@
     },
     "YRB19/FREYA": {
       "commits": {
-        "d30": 119,
-        "d7": 26,
-        "d90": 130
+        "d30": 123,
+        "d7": 30,
+        "d90": 134
       },
       "merged_prs": [],
       "recent_commits": [
+        {
+          "changed_files": 11,
+          "date": "2026-12-15T19:08:07Z",
+          "headline": "feat: require exact native review for hosted actions",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "eeae7ecff06e0c1e4d4ff4540340a22f240055e5",
+          "url": "https://github.com/YRB19/FREYA/commit/eeae7ecff06e0c1e4d4ff4540340a22f240055e5"
+        },
+        {
+          "changed_files": 34,
+          "date": "2026-12-15T19:08:07Z",
+          "headline": "feat: integrate native Phase 1 workflows and task status",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "693735358ec6255cc4c00c4defabf17977dc1bfe",
+          "url": "https://github.com/YRB19/FREYA/commit/693735358ec6255cc4c00c4defabf17977dc1bfe"
+        },
+        {
+          "changed_files": 13,
+          "date": "2026-12-15T19:08:07Z",
+          "headline": "feat: expose shared capability and workflow status APIs",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "4b08bc5de30855d70cd7ad6d4fc4f4999caf08cf",
+          "url": "https://github.com/YRB19/FREYA/commit/4b08bc5de30855d70cd7ad6d4fc4f4999caf08cf"
+        },
+        {
+          "changed_files": 14,
+          "date": "2026-12-15T19:08:07Z",
+          "headline": "feat: strengthen Phase 0 evidence and draft revisions",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "85b486603461a413627d6d89f798f529af375d4b",
+          "url": "https://github.com/YRB19/FREYA/commit/85b486603461a413627d6d89f798f529af375d4b"
+        },
         {
           "changed_files": 27,
           "date": "2026-12-14T18:10:54Z",
@@ -371,42 +407,6 @@
           "is_merge": false,
           "sha": "fcf8fa8246657e23dc6dbd35bb52308f68301847",
           "url": "https://github.com/YRB19/FREYA/commit/fcf8fa8246657e23dc6dbd35bb52308f68301847"
-        },
-        {
-          "changed_files": 283,
-          "date": "2026-12-14T18:10:20Z",
-          "headline": "test: add native fixtures and development tools",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "8c7df53aa3efae9f54499c8f52f8301012b8457e",
-          "url": "https://github.com/YRB19/FREYA/commit/8c7df53aa3efae9f54499c8f52f8301012b8457e"
-        },
-        {
-          "changed_files": 84,
-          "date": "2026-12-14T18:10:12Z",
-          "headline": "feat: add hosted inference and runtime services",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "a1804f540fc90bb869c9129283f33324cffbdfec",
-          "url": "https://github.com/YRB19/FREYA/commit/a1804f540fc90bb869c9129283f33324cffbdfec"
-        },
-        {
-          "changed_files": 714,
-          "date": "2026-12-14T18:10:07Z",
-          "headline": "feat: add FREYA native macOS application",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "812cf49246c282a803f97a97c7dc4b784ab54747",
-          "url": "https://github.com/YRB19/FREYA/commit/812cf49246c282a803f97a97c7dc4b784ab54747"
-        },
-        {
-          "changed_files": 12,
-          "date": "2026-12-12T12:26:44Z",
-          "headline": "feat: add versioned retrieval and cited prose documentation",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "adf9b47cfc3468b88006b68e25093a93ec2f5e15",
-          "url": "https://github.com/YRB19/FREYA/commit/adf9b47cfc3468b88006b68e25093a93ec2f5e15"
         }
       ]
     },
@@ -1720,7 +1720,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-15T17:08:05Z",
+  "generated_at": "2026-12-16T08:40:55Z",
   "ok": true,
   "schema": 1,
   "source": "github-graphql"
