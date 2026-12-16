@@ -84,7 +84,7 @@
     },
     "YRB19/ClipOS": {
       "commits": {
-        "d30": 82,
+        "d30": 41,
         "d7": 0,
         "d90": 82
       },
@@ -331,7 +331,7 @@
     "YRB19/FREYA": {
       "commits": {
         "d30": 123,
-        "d7": 30,
+        "d7": 28,
         "d90": 134
       },
       "merged_prs": [],
@@ -814,83 +814,83 @@
     },
     "YRB19/NetOS": {
       "commits": {
-        "d30": 92,
-        "d7": 2,
-        "d90": 291
+        "d30": 110,
+        "d7": 34,
+        "d90": 323
       },
       "merged_prs": [],
       "recent_commits": [
         {
-          "changed_files": 18,
-          "date": "2026-12-10T19:20:40Z",
-          "headline": "Add feed operator rehearsal and paper readiness checks",
+          "changed_files": 1,
+          "date": "2026-12-16T08:51:22Z",
+          "headline": "test: update slice11 smoke script",
           "is_bot": false,
           "is_merge": false,
-          "sha": "cf074f936ef21881682c98835290f0191097c6c2",
-          "url": "https://github.com/YRB19/NetOS/commit/cf074f936ef21881682c98835290f0191097c6c2"
+          "sha": "eed9153f140a40741853c45c25ec9e6de498f7c2",
+          "url": "https://github.com/YRB19/NetOS/commit/eed9153f140a40741853c45c25ec9e6de498f7c2"
         },
         {
-          "changed_files": 74,
-          "date": "2026-12-10T18:47:45Z",
-          "headline": "Add governed intraday closeout, ORB15 composition/evaluation, distrib…",
+          "changed_files": 1,
+          "date": "2026-12-16T08:51:18Z",
+          "headline": "frontend: update package.json",
           "is_bot": false,
           "is_merge": false,
-          "sha": "86cb7f45e220f33bc95fa76a407066fc83aebf0d",
-          "url": "https://github.com/YRB19/NetOS/commit/86cb7f45e220f33bc95fa76a407066fc83aebf0d"
+          "sha": "f8d771d539ad9a17099118a1cb286d9766616be4",
+          "url": "https://github.com/YRB19/NetOS/commit/f8d771d539ad9a17099118a1cb286d9766616be4"
         },
         {
-          "changed_files": 40,
-          "date": "2026-12-06T13:23:00Z",
-          "headline": "Add live market observation, intraday execution, and Upstox session e…",
+          "changed_files": 42,
+          "date": "2026-12-16T08:51:16Z",
+          "headline": "docs: update qualification evidence and roadmap",
           "is_bot": false,
           "is_merge": false,
-          "sha": "1b00b9caeb2f26a8c684094d8e2070d5099f9192",
-          "url": "https://github.com/YRB19/NetOS/commit/1b00b9caeb2f26a8c684094d8e2070d5099f9192"
+          "sha": "3d892299aeed68fb333e252e8a96cd1519bd3211",
+          "url": "https://github.com/YRB19/NetOS/commit/3d892299aeed68fb333e252e8a96cd1519bd3211"
         },
         {
-          "changed_files": 49,
-          "date": "2026-12-04T09:54:25Z",
-          "headline": "Update paper session logic and docs",
+          "changed_files": 7,
+          "date": "2026-12-16T08:51:12Z",
+          "headline": "feat: tooling updates",
           "is_bot": false,
           "is_merge": false,
-          "sha": "b310e8e907169320b2d552d60a0e51d01bdb8586",
-          "url": "https://github.com/YRB19/NetOS/commit/b310e8e907169320b2d552d60a0e51d01bdb8586"
+          "sha": "f753c7dd565d9c1e5f01051360821ea6dd080aae",
+          "url": "https://github.com/YRB19/NetOS/commit/f753c7dd565d9c1e5f01051360821ea6dd080aae"
         },
         {
-          "changed_files": 6,
-          "date": "2026-12-03T21:04:33Z",
-          "headline": "docs(slice-18): ADR-53 deny-only supervision, ADR-54 capacity qualifi…",
+          "changed_files": 54,
+          "date": "2026-12-16T08:51:05Z",
+          "headline": "test: test suite updates",
           "is_bot": false,
           "is_merge": false,
-          "sha": "749edd578f98a769a086ab1e832395432c4e80c7",
-          "url": "https://github.com/YRB19/NetOS/commit/749edd578f98a769a086ab1e832395432c4e80c7"
+          "sha": "00d36b8380a44e9a9038b464dbd99e29c608b0f0",
+          "url": "https://github.com/YRB19/NetOS/commit/00d36b8380a44e9a9038b464dbd99e29c608b0f0"
         },
         {
-          "changed_files": 4,
-          "date": "2026-12-03T21:04:24Z",
-          "headline": "docs(slice-18): add ADR-53 deny-only supervision, ADR-54 bounded capa…",
+          "changed_files": 16,
+          "date": "2026-12-16T08:50:59Z",
+          "headline": "feat: simulation updates",
           "is_bot": false,
           "is_merge": false,
-          "sha": "01a7c0dd6dec22581de451a07f12fbdfd76205ef",
-          "url": "https://github.com/YRB19/NetOS/commit/01a7c0dd6dec22581de451a07f12fbdfd76205ef"
+          "sha": "013ae69e9fa7906a42d6a21a80775d5c7b4f088d",
+          "url": "https://github.com/YRB19/NetOS/commit/013ae69e9fa7906a42d6a21a80775d5c7b4f088d"
         },
         {
-          "changed_files": 5,
-          "date": "2026-12-03T21:04:18Z",
-          "headline": "test(slice-18): add capacity soak, deny supervisor, storage capacity,…",
+          "changed_files": 9,
+          "date": "2026-12-16T08:50:56Z",
+          "headline": "refactor: shared library updates",
           "is_bot": false,
           "is_merge": false,
-          "sha": "318a0511f5a7a4f1ab925d6c0ad11b369dcc0467",
-          "url": "https://github.com/YRB19/NetOS/commit/318a0511f5a7a4f1ab925d6c0ad11b369dcc0467"
+          "sha": "f53aec79bec8535569329f91b05e08b541bdcd30",
+          "url": "https://github.com/YRB19/NetOS/commit/f53aec79bec8535569329f91b05e08b541bdcd30"
         },
         {
-          "changed_files": 2,
-          "date": "2026-12-03T21:04:09Z",
-          "headline": "feat(slice-18): paper_risk_memory v3 dispatch receipt validation + pa…",
+          "changed_files": 17,
+          "date": "2026-12-16T08:50:45Z",
+          "headline": "feat: risk execution updates",
           "is_bot": false,
           "is_merge": false,
-          "sha": "59e626fa8af744bda6bf128da5c3460a21006a3a",
-          "url": "https://github.com/YRB19/NetOS/commit/59e626fa8af744bda6bf128da5c3460a21006a3a"
+          "sha": "d9e254359e795bae03516c7a340334afa94a58fc",
+          "url": "https://github.com/YRB19/NetOS/commit/d9e254359e795bae03516c7a340334afa94a58fc"
         }
       ]
     },
@@ -1116,7 +1116,7 @@
     "YRB19/UsageOS": {
       "commits": {
         "d30": 19,
-        "d7": 5,
+        "d7": 4,
         "d90": 35
       },
       "merged_prs": [
@@ -1720,7 +1720,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-16T08:40:55Z",
+  "generated_at": "2026-12-16T21:11:30Z",
   "ok": true,
   "schema": 1,
   "source": "github-graphql"
