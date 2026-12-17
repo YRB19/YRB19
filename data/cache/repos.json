@@ -353,7 +353,7 @@
       "open_issues": 0,
       "open_prs": 0,
       "primary_language": "Python",
-      "pushed_at": "2026-12-16T08:51:26Z",
+      "pushed_at": "2026-12-17T19:52:53Z",
       "stars": 1,
       "topics": [],
       "url": "https://github.com/YRB19/NetOS"
@@ -533,7 +533,7 @@
         "CSS": 8287,
         "Dockerfile": 845,
         "HTML": 52723,
-        "JavaScript": 1591328,
+        "JavaScript": 1577073,
         "Mako": 659,
         "PowerShell": 1945,
         "Python": 70606,
@@ -542,9 +542,9 @@
       "license": "GPL-3.0",
       "name": "UsageOS",
       "open_issues": 2,
-      "open_prs": 1,
+      "open_prs": 0,
       "primary_language": "JavaScript",
-      "pushed_at": "2026-12-14T13:02:52Z",
+      "pushed_at": "2026-12-17T19:34:48Z",
       "stars": 4,
       "topics": [],
       "url": "https://github.com/YRB19/UsageOS"
@@ -574,7 +574,7 @@
       "url": "https://github.com/YRB19/Wan2.2"
     }
   ],
-  "generated_at": "2026-12-16T21:11:30Z",
+  "generated_at": "2026-12-17T22:13:08Z",
   "ok": true,
   "schema": 1,
   "source": "github-graphql"

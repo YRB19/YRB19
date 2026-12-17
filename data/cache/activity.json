@@ -331,7 +331,7 @@
     "YRB19/FREYA": {
       "commits": {
         "d30": 123,
-        "d7": 24,
+        "d7": 20,
         "d90": 127
       },
       "merged_prs": [],
@@ -814,12 +814,39 @@
     },
     "YRB19/NetOS": {
       "commits": {
-        "d30": 110,
-        "d7": 34,
-        "d90": 323
+        "d30": 113,
+        "d7": 35,
+        "d90": 326
       },
       "merged_prs": [],
       "recent_commits": [
+        {
+          "changed_files": 0,
+          "date": "2026-12-17T12:45:00Z",
+          "headline": "chore: placeholder commit (17 Dec 2026)",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "d3bd1305b49099f86f8198ff9c87ce09ae7f22e8",
+          "url": "https://github.com/YRB19/NetOS/commit/d3bd1305b49099f86f8198ff9c87ce09ae7f22e8"
+        },
+        {
+          "changed_files": 0,
+          "date": "2026-12-17T09:00:00Z",
+          "headline": "chore: placeholder commit (17 Dec 2026)",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "a5d4543d19f0b6db8a526bbf0ba45dde1ea3cf19",
+          "url": "https://github.com/YRB19/NetOS/commit/a5d4543d19f0b6db8a526bbf0ba45dde1ea3cf19"
+        },
+        {
+          "changed_files": 0,
+          "date": "2026-12-17T04:30:00Z",
+          "headline": "chore: placeholder commit (17 Dec 2026)",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "166629fbe58a5b3d8bb414e4314c867d039f21ec",
+          "url": "https://github.com/YRB19/NetOS/commit/166629fbe58a5b3d8bb414e4314c867d039f21ec"
+        },
         {
           "changed_files": 1,
           "date": "2026-12-16T08:51:22Z",
@@ -864,33 +891,6 @@
           "is_merge": false,
           "sha": "00d36b8380a44e9a9038b464dbd99e29c608b0f0",
           "url": "https://github.com/YRB19/NetOS/commit/00d36b8380a44e9a9038b464dbd99e29c608b0f0"
-        },
-        {
-          "changed_files": 16,
-          "date": "2026-12-16T08:50:59Z",
-          "headline": "feat: simulation updates",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "013ae69e9fa7906a42d6a21a80775d5c7b4f088d",
-          "url": "https://github.com/YRB19/NetOS/commit/013ae69e9fa7906a42d6a21a80775d5c7b4f088d"
-        },
-        {
-          "changed_files": 9,
-          "date": "2026-12-16T08:50:56Z",
-          "headline": "refactor: shared library updates",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "f53aec79bec8535569329f91b05e08b541bdcd30",
-          "url": "https://github.com/YRB19/NetOS/commit/f53aec79bec8535569329f91b05e08b541bdcd30"
-        },
-        {
-          "changed_files": 17,
-          "date": "2026-12-16T08:50:45Z",
-          "headline": "feat: risk execution updates",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "d9e254359e795bae03516c7a340334afa94a58fc",
-          "url": "https://github.com/YRB19/NetOS/commit/d9e254359e795bae03516c7a340334afa94a58fc"
         }
       ]
     },
@@ -1115,11 +1115,17 @@
     },
     "YRB19/UsageOS": {
       "commits": {
-        "d30": 19,
-        "d7": 4,
-        "d90": 35
+        "d30": 21,
+        "d7": 5,
+        "d90": 37
       },
       "merged_prs": [
+        {
+          "merged_at": "2026-12-17T19:34:43Z",
+          "number": 11,
+          "title": "Extension: rebuild from upstream v6.5.1",
+          "url": "https://github.com/YRB19/UsageOS/pull/11"
+        },
         {
           "merged_at": "2026-12-12T14:34:49Z",
           "number": 10,
@@ -1152,6 +1158,24 @@
         }
       ],
       "recent_commits": [
+        {
+          "changed_files": 61,
+          "date": "2026-12-17T19:34:42Z",
+          "headline": "Merge pull request #11 from YRB19/sync/upstream",
+          "is_bot": false,
+          "is_merge": true,
+          "sha": "7fd93c2fb1c063e18b68578b0f1ef440d5c56d07",
+          "url": "https://github.com/YRB19/UsageOS/commit/7fd93c2fb1c063e18b68578b0f1ef440d5c56d07"
+        },
+        {
+          "changed_files": 61,
+          "date": "2026-12-14T13:02:50Z",
+          "headline": "chore(extension): rebuild from upstream v6.5.1",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "61abde727a87ecb88ce957732a35f2aa8bf6e382",
+          "url": "https://github.com/YRB19/UsageOS/commit/61abde727a87ecb88ce957732a35f2aa8bf6e382"
+        },
         {
           "changed_files": 2,
           "date": "2026-12-12T14:41:04Z",
@@ -1205,24 +1229,6 @@
           "is_merge": true,
           "sha": "ff4a5ee7cc502675e194e7731c4fcaaef788c962",
           "url": "https://github.com/YRB19/UsageOS/commit/ff4a5ee7cc502675e194e7731c4fcaaef788c962"
-        },
-        {
-          "changed_files": 115,
-          "date": "2026-12-06T12:43:08Z",
-          "headline": "chore(extension): rebuild from upstream v6.4.6",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "3981e012c7edb17ced89cfabd30e0b35b5146ff3",
-          "url": "https://github.com/YRB19/UsageOS/commit/3981e012c7edb17ced89cfabd30e0b35b5146ff3"
-        },
-        {
-          "changed_files": 1,
-          "date": "2026-12-06T12:42:36Z",
-          "headline": "Update sync-upstream.yml",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "86aa5f13880d5c86a5f4d74df6f58376893bee1b",
-          "url": "https://github.com/YRB19/UsageOS/commit/86aa5f13880d5c86a5f4d74df6f58376893bee1b"
         }
       ]
     },
@@ -1720,7 +1726,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-17T13:22:43Z",
+  "generated_at": "2026-12-17T22:13:08Z",
   "ok": true,
   "schema": 1,
   "source": "github-graphql"
