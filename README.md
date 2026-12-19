@@ -57,7 +57,7 @@
 
 </div>
 
-**Recent activity** · [UsageOS](https://github.com/YRB19/UsageOS) · [NetOS](https://github.com/YRB19/NetOS) · [FREYA](https://github.com/YRB19/FREYA) <sub>public commits, last 30 days (from GitHub, not a statement of intent)</sub>
+**Recent activity** · [NetOS](https://github.com/YRB19/NetOS) · [FREYA](https://github.com/YRB19/FREYA) · [UsageOS](https://github.com/YRB19/UsageOS) <sub>public commits, last 30 days (from GitHub, not a statement of intent)</sub>
 
 **Recently shipped**  
 `12/17` **UsageOS** — [Extension: rebuild from upstream v6.5.1](https://github.com/YRB19/UsageOS/pull/11)  
