@@ -542,9 +542,9 @@
       "license": "GPL-3.0",
       "name": "UsageOS",
       "open_issues": 2,
-      "open_prs": 0,
+      "open_prs": 1,
       "primary_language": "JavaScript",
-      "pushed_at": "2026-12-17T19:34:48Z",
+      "pushed_at": "2026-12-19T04:23:51Z",
       "stars": 4,
       "topics": [],
       "url": "https://github.com/YRB19/UsageOS"
@@ -574,7 +574,7 @@
       "url": "https://github.com/YRB19/Wan2.2"
     }
   ],
-  "generated_at": "2026-12-17T22:13:08Z",
+  "generated_at": "2026-12-19T05:24:33Z",
   "ok": true,
   "schema": 1,
   "source": "github-graphql"
