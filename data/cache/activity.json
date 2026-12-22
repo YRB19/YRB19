@@ -331,7 +331,7 @@
     "YRB19/FREYA": {
       "commits": {
         "d30": 123,
-        "d7": 4,
+        "d7": 0,
         "d90": 126
       },
       "merged_prs": [],
@@ -1645,7 +1645,7 @@
     },
     "YRB19/usage-reset-clock": {
       "commits": {
-        "d30": 6,
+        "d30": 3,
         "d7": 0,
         "d90": 16
       },
@@ -1726,7 +1726,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-22T14:16:57Z",
+  "generated_at": "2026-12-22T23:15:02Z",
   "ok": true,
   "schema": 1,
   "source": "github-graphql"
