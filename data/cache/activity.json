@@ -330,83 +330,83 @@
     },
     "YRB19/FREYA": {
       "commits": {
-        "d30": 119,
-        "d7": 0,
-        "d90": 126
+        "d30": 131,
+        "d7": 10,
+        "d90": 137
       },
       "merged_prs": [],
       "recent_commits": [
         {
-          "changed_files": 11,
-          "date": "2026-12-15T19:08:07Z",
-          "headline": "feat: require exact native review for hosted actions",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "eeae7ecff06e0c1e4d4ff4540340a22f240055e5",
-          "url": "https://github.com/YRB19/FREYA/commit/eeae7ecff06e0c1e4d4ff4540340a22f240055e5"
-        },
-        {
-          "changed_files": 34,
-          "date": "2026-12-15T19:08:07Z",
-          "headline": "feat: integrate native Phase 1 workflows and task status",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "693735358ec6255cc4c00c4defabf17977dc1bfe",
-          "url": "https://github.com/YRB19/FREYA/commit/693735358ec6255cc4c00c4defabf17977dc1bfe"
-        },
-        {
-          "changed_files": 13,
-          "date": "2026-12-15T19:08:07Z",
-          "headline": "feat: expose shared capability and workflow status APIs",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "4b08bc5de30855d70cd7ad6d4fc4f4999caf08cf",
-          "url": "https://github.com/YRB19/FREYA/commit/4b08bc5de30855d70cd7ad6d4fc4f4999caf08cf"
-        },
-        {
-          "changed_files": 14,
-          "date": "2026-12-15T19:08:07Z",
-          "headline": "feat: strengthen Phase 0 evidence and draft revisions",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "85b486603461a413627d6d89f798f529af375d4b",
-          "url": "https://github.com/YRB19/FREYA/commit/85b486603461a413627d6d89f798f529af375d4b"
-        },
-        {
-          "changed_files": 27,
-          "date": "2026-12-14T18:10:54Z",
-          "headline": "docs: document FREYA migration and roadmap",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "28b33bdac698713b678ca69b5db4324dc0c925d5",
-          "url": "https://github.com/YRB19/FREYA/commit/28b33bdac698713b678ca69b5db4324dc0c925d5"
-        },
-        {
           "changed_files": 5,
-          "date": "2026-12-14T18:10:47Z",
-          "headline": "feat: add reviewed second brain document edits",
+          "date": "2026-12-24T17:48:56Z",
+          "headline": "chore: add OpenCode agents",
           "is_bot": false,
           "is_merge": false,
-          "sha": "cd67e3a549dc90512a5d653105119a91ed4824ba",
-          "url": "https://github.com/YRB19/FREYA/commit/cd67e3a549dc90512a5d653105119a91ed4824ba"
+          "sha": "5a378970c8fa7dccad1b1c82d7060935ec7cda73",
+          "url": "https://github.com/YRB19/FREYA/commit/5a378970c8fa7dccad1b1c82d7060935ec7cda73"
         },
         {
-          "changed_files": 3,
-          "date": "2026-12-14T18:10:47Z",
-          "headline": "feat: add bounded native review decisions",
+          "changed_files": 4,
+          "date": "2026-12-24T17:47:56Z",
+          "headline": "feat(backend): suggest a project from file content",
           "is_bot": false,
           "is_merge": false,
-          "sha": "6933076847d0c94bfd8376f2b825556dc309e10d",
-          "url": "https://github.com/YRB19/FREYA/commit/6933076847d0c94bfd8376f2b825556dc309e10d"
+          "sha": "c648997bea315beb4c6df5a62ca3a375e6b23223",
+          "url": "https://github.com/YRB19/FREYA/commit/c648997bea315beb4c6df5a62ca3a375e6b23223"
         },
         {
-          "changed_files": 6,
-          "date": "2026-12-14T18:10:37Z",
-          "headline": "feat: improve second brain evidence and handoff",
+          "changed_files": 2,
+          "date": "2026-12-24T17:47:17Z",
+          "headline": "feat(backend): suggest projects for unowned files from folder layout",
           "is_bot": false,
           "is_merge": false,
-          "sha": "fcf8fa8246657e23dc6dbd35bb52308f68301847",
-          "url": "https://github.com/YRB19/FREYA/commit/fcf8fa8246657e23dc6dbd35bb52308f68301847"
+          "sha": "3d2129413cd94cee0ebf03fb4b9dedf1b0fcc88b",
+          "url": "https://github.com/YRB19/FREYA/commit/3d2129413cd94cee0ebf03fb4b9dedf1b0fcc88b"
+        },
+        {
+          "changed_files": 4,
+          "date": "2026-12-24T17:47:14Z",
+          "headline": "fix(backend): stop logging unchanged files on every rescan",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "3ad28cdfbf6f50807e6790e5b308c29aef5f0add",
+          "url": "https://github.com/YRB19/FREYA/commit/3ad28cdfbf6f50807e6790e5b308c29aef5f0add"
+        },
+        {
+          "changed_files": 2,
+          "date": "2026-12-24T17:47:07Z",
+          "headline": "fix(voice): do not send a half-finished spoken request",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "2b95ac911c9d2034618e998d9526a9b216a45789",
+          "url": "https://github.com/YRB19/FREYA/commit/2b95ac911c9d2034618e998d9526a9b216a45789"
+        },
+        {
+          "changed_files": 1,
+          "date": "2026-12-24T17:46:57Z",
+          "headline": "feat(voice): optional echo cancellation for the microphone",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "638981dc7d0543de74ee3e690c6d9b04a0dbe2d4",
+          "url": "https://github.com/YRB19/FREYA/commit/638981dc7d0543de74ee3e690c6d9b04a0dbe2d4"
+        },
+        {
+          "changed_files": 4,
+          "date": "2026-12-24T17:46:54Z",
+          "headline": "feat(voice): transcribe dictation on device",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "e4589c1d2de545a77ed1ccfbcaf0e821bc102919",
+          "url": "https://github.com/YRB19/FREYA/commit/e4589c1d2de545a77ed1ccfbcaf0e821bc102919"
+        },
+        {
+          "changed_files": 4,
+          "date": "2026-12-24T17:46:45Z",
+          "headline": "chore(app): remove invites and email collection",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "a7eda53d27d04730caecddb64fc9f2db4e5fa9dd",
+          "url": "https://github.com/YRB19/FREYA/commit/a7eda53d27d04730caecddb64fc9f2db4e5fa9dd"
         }
       ]
     },
@@ -815,7 +815,7 @@
     "YRB19/NetOS": {
       "commits": {
         "d30": 113,
-        "d7": 2,
+        "d7": 0,
         "d90": 326
       },
       "merged_prs": [],
@@ -1726,7 +1726,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-24T06:19:09Z",
+  "generated_at": "2026-12-24T18:53:31Z",
   "ok": true,
   "schema": 1,
   "source": "github-graphql"
