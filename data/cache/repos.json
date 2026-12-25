@@ -184,9 +184,9 @@
         "C": 3506,
         "JavaScript": 251130,
         "PLpgSQL": 208758,
-        "Python": 4763220,
+        "Python": 4787048,
         "Shell": 28998,
-        "Swift": 7835948
+        "Swift": 7849095
       },
       "license": "AGPL-3.0",
       "name": "FREYA",
@@ -541,10 +541,10 @@
       },
       "license": "GPL-3.0",
       "name": "UsageOS",
-      "open_issues": 2,
-      "open_prs": 1,
+      "open_issues": 0,
+      "open_prs": 2,
       "primary_language": "JavaScript",
-      "pushed_at": "2026-12-24T05:20:57Z",
+      "pushed_at": "2026-12-25T04:51:25Z",
       "stars": 4,
       "topics": [],
       "url": "https://github.com/YRB19/UsageOS"
@@ -574,7 +574,7 @@
       "url": "https://github.com/YRB19/Wan2.2"
     }
   ],
-  "generated_at": "2026-12-24T18:53:31Z",
+  "generated_at": "2026-12-25T06:21:10Z",
   "ok": true,
   "schema": 1,
   "source": "github-graphql"
