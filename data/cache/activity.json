@@ -84,7 +84,7 @@
     },
     "YRB19/ClipOS": {
       "commits": {
-        "d30": 8,
+        "d30": 0,
         "d7": 0,
         "d90": 82
       },
@@ -1115,11 +1115,23 @@
     },
     "YRB19/UsageOS": {
       "commits": {
-        "d30": 18,
-        "d7": 0,
-        "d90": 37
+        "d30": 22,
+        "d7": 4,
+        "d90": 41
       },
       "merged_prs": [
+        {
+          "merged_at": "2026-12-25T07:11:36Z",
+          "number": 13,
+          "title": "fix: restore missing backend modules and dashboard UI",
+          "url": "https://github.com/YRB19/UsageOS/pull/13"
+        },
+        {
+          "merged_at": "2026-12-25T07:11:12Z",
+          "number": 12,
+          "title": "Extension: rebuild from upstream v6.5.6",
+          "url": "https://github.com/YRB19/UsageOS/pull/12"
+        },
         {
           "merged_at": "2026-12-17T19:34:43Z",
           "number": 11,
@@ -1160,6 +1172,42 @@
       "recent_commits": [
         {
           "changed_files": 61,
+          "date": "2026-12-25T07:11:35Z",
+          "headline": "Merge pull request #13 from YRB19/fix/restore-app",
+          "is_bot": false,
+          "is_merge": true,
+          "sha": "ca02498870a179beb1a45d22fd062d636ce284b0",
+          "url": "https://github.com/YRB19/UsageOS/commit/ca02498870a179beb1a45d22fd062d636ce284b0"
+        },
+        {
+          "changed_files": 14,
+          "date": "2026-12-25T07:11:11Z",
+          "headline": "Merge pull request #12 from YRB19/sync/upstream",
+          "is_bot": false,
+          "is_merge": true,
+          "sha": "fd1334e7fd8865cc12bd8f7e0a50300c6c087776",
+          "url": "https://github.com/YRB19/UsageOS/commit/fd1334e7fd8865cc12bd8f7e0a50300c6c087776"
+        },
+        {
+          "changed_files": 61,
+          "date": "2026-12-25T04:51:24Z",
+          "headline": "fix: restore missing backend modules and dashboard UI",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "00762e90c01e254d6af82acf36c7afe8aef0229e",
+          "url": "https://github.com/YRB19/UsageOS/commit/00762e90c01e254d6af82acf36c7afe8aef0229e"
+        },
+        {
+          "changed_files": 14,
+          "date": "2026-12-24T05:20:56Z",
+          "headline": "chore(extension): rebuild from upstream v6.5.6",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "790ebb41d5d61966af589c0a054c48da2799164c",
+          "url": "https://github.com/YRB19/UsageOS/commit/790ebb41d5d61966af589c0a054c48da2799164c"
+        },
+        {
+          "changed_files": 61,
           "date": "2026-12-17T19:34:42Z",
           "headline": "Merge pull request #11 from YRB19/sync/upstream",
           "is_bot": false,
@@ -1193,42 +1241,6 @@
           "is_merge": true,
           "sha": "16c8699fa332a68dc67b498f5d8053880e8885a7",
           "url": "https://github.com/YRB19/UsageOS/commit/16c8699fa332a68dc67b498f5d8053880e8885a7"
-        },
-        {
-          "changed_files": 63,
-          "date": "2026-12-12T14:02:27Z",
-          "headline": "chore(extension): rebuild from upstream v6.5.0",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "f5476197ddc8e431b8a1753c3c4a246354b43332",
-          "url": "https://github.com/YRB19/UsageOS/commit/f5476197ddc8e431b8a1753c3c4a246354b43332"
-        },
-        {
-          "changed_files": 8,
-          "date": "2026-12-10T17:43:50Z",
-          "headline": "Merge pull request #9 from YRB19/sync/upstream",
-          "is_bot": false,
-          "is_merge": true,
-          "sha": "2cda085ba347a285685ee1c0d51b868f6f5e415b",
-          "url": "https://github.com/YRB19/UsageOS/commit/2cda085ba347a285685ee1c0d51b868f6f5e415b"
-        },
-        {
-          "changed_files": 8,
-          "date": "2026-12-09T10:16:58Z",
-          "headline": "chore(extension): rebuild from upstream v6.4.7",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "c926c6e3a4f3f4178e234de8c3b63794f108ad1e",
-          "url": "https://github.com/YRB19/UsageOS/commit/c926c6e3a4f3f4178e234de8c3b63794f108ad1e"
-        },
-        {
-          "changed_files": 115,
-          "date": "2026-12-06T13:16:42Z",
-          "headline": "Merge pull request #8 from YRB19/sync/upstream",
-          "is_bot": false,
-          "is_merge": true,
-          "sha": "ff4a5ee7cc502675e194e7731c4fcaaef788c962",
-          "url": "https://github.com/YRB19/UsageOS/commit/ff4a5ee7cc502675e194e7731c4fcaaef788c962"
         }
       ]
     },
@@ -1726,7 +1738,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-25T06:21:10Z",
+  "generated_at": "2026-12-25T18:47:49Z",
   "ok": true,
   "schema": 1,
   "source": "github-graphql"
