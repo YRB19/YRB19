@@ -1,12 +1,11 @@
 {
   "coverage": {
-    "closed_days_covered": 24,
+    "closed_days_covered": 25,
     "complete": false,
     "days_in_month": 31,
     "first_day": "2026-12-01",
-    "last_day": "2026-12-24",
+    "last_day": "2026-12-25",
     "missing_days": [
-      "2026-12-25",
       "2026-12-26",
       "2026-12-27",
       "2026-12-28",
@@ -17,15 +16,15 @@
   },
   "kind": "monthly",
   "languages": {
-    "as_of": "2026-12-25",
+    "as_of": "2026-12-26",
     "items": [
       {
         "language": "Python",
-        "pct": 41.9
+        "pct": 41.8
       },
       {
         "language": "Swift",
-        "pct": 37.2
+        "pct": 37.1
       },
       {
         "language": "JavaScript",
@@ -33,7 +32,7 @@
       },
       {
         "language": "TypeScript",
-        "pct": 8.1
+        "pct": 8.4
       },
       {
         "language": "Other",
@@ -49,12 +48,12 @@
     },
     "commits": {
       "statistic": "sum of closed-day counts over the covered days",
-      "value": 198
+      "value": 201
     },
     "merged_prs": {
       "lower_bound": false,
       "statistic": "sum of closed-day counts over the covered days",
-      "value": 6
+      "value": 8
     },
     "releases": {
       "lower_bound": false,
@@ -92,7 +91,7 @@
       "commits": 0
     },
     "UsageOS": {
-      "commits": 15
+      "commits": 18
     }
   },
   "repos_included_at_month_end": 18,
