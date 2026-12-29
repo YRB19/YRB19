@@ -330,83 +330,83 @@
     },
     "YRB19/FREYA": {
       "commits": {
-        "d30": 121,
-        "d7": 10,
-        "d90": 137
+        "d30": 137,
+        "d7": 27,
+        "d90": 154
       },
       "merged_prs": [],
       "recent_commits": [
         {
-          "changed_files": 5,
-          "date": "2026-12-24T17:48:56Z",
-          "headline": "chore: add OpenCode agents",
+          "changed_files": 1,
+          "date": "2026-12-29T15:35:34Z",
+          "headline": "chore: fix shell error in 1ndone marker file",
           "is_bot": false,
           "is_merge": false,
-          "sha": "5a378970c8fa7dccad1b1c82d7060935ec7cda73",
-          "url": "https://github.com/YRB19/FREYA/commit/5a378970c8fa7dccad1b1c82d7060935ec7cda73"
-        },
-        {
-          "changed_files": 4,
-          "date": "2026-12-24T17:47:56Z",
-          "headline": "feat(backend): suggest a project from file content",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "c648997bea315beb4c6df5a62ca3a375e6b23223",
-          "url": "https://github.com/YRB19/FREYA/commit/c648997bea315beb4c6df5a62ca3a375e6b23223"
-        },
-        {
-          "changed_files": 2,
-          "date": "2026-12-24T17:47:17Z",
-          "headline": "feat(backend): suggest projects for unowned files from folder layout",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "3d2129413cd94cee0ebf03fb4b9dedf1b0fcc88b",
-          "url": "https://github.com/YRB19/FREYA/commit/3d2129413cd94cee0ebf03fb4b9dedf1b0fcc88b"
-        },
-        {
-          "changed_files": 4,
-          "date": "2026-12-24T17:47:14Z",
-          "headline": "fix(backend): stop logging unchanged files on every rescan",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "3ad28cdfbf6f50807e6790e5b308c29aef5f0add",
-          "url": "https://github.com/YRB19/FREYA/commit/3ad28cdfbf6f50807e6790e5b308c29aef5f0add"
-        },
-        {
-          "changed_files": 2,
-          "date": "2026-12-24T17:47:07Z",
-          "headline": "fix(voice): do not send a half-finished spoken request",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "2b95ac911c9d2034618e998d9526a9b216a45789",
-          "url": "https://github.com/YRB19/FREYA/commit/2b95ac911c9d2034618e998d9526a9b216a45789"
+          "sha": "e273cc1bc0f17b67fbcef07218be9668e4dd5a40",
+          "url": "https://github.com/YRB19/FREYA/commit/e273cc1bc0f17b67fbcef07218be9668e4dd5a40"
         },
         {
           "changed_files": 1,
-          "date": "2026-12-24T17:46:57Z",
-          "headline": "feat(voice): optional echo cancellation for the microphone",
+          "date": "2026-12-29T15:35:04Z",
+          "headline": "test(voice): add ErrorLabel helper for voice conversation tests",
           "is_bot": false,
           "is_merge": false,
-          "sha": "638981dc7d0543de74ee3e690c6d9b04a0dbe2d4",
-          "url": "https://github.com/YRB19/FREYA/commit/638981dc7d0543de74ee3e690c6d9b04a0dbe2d4"
+          "sha": "a10b00a944dac4e3a9625b87c87a822c28323b90",
+          "url": "https://github.com/YRB19/FREYA/commit/a10b00a944dac4e3a9625b87c87a822c28323b90"
+        },
+        {
+          "changed_files": 1,
+          "date": "2026-12-29T15:34:57Z",
+          "headline": "test(freya): update wake listener tests for suspended error handling",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "1b1e7ed69605d440f126440941b316d8d892edc8",
+          "url": "https://github.com/YRB19/FREYA/commit/1b1e7ed69605d440f126440941b316d8d892edc8"
+        },
+        {
+          "changed_files": 1,
+          "date": "2026-12-29T15:34:55Z",
+          "headline": "fix(notch): improve wake listener error suspension and retry logic",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "3130bbd485c09060e637d2bfbe9b89529f42fd37",
+          "url": "https://github.com/YRB19/FREYA/commit/3130bbd485c09060e637d2bfbe9b89529f42fd37"
         },
         {
           "changed_files": 4,
-          "date": "2026-12-24T17:46:54Z",
-          "headline": "feat(voice): transcribe dictation on device",
+          "date": "2026-12-26T10:33:20Z",
+          "headline": "feat(bridge): give chat each discovered project profile and allow 100…",
           "is_bot": false,
           "is_merge": false,
-          "sha": "e4589c1d2de545a77ed1ccfbcaf0e821bc102919",
-          "url": "https://github.com/YRB19/FREYA/commit/e4589c1d2de545a77ed1ccfbcaf0e821bc102919"
+          "sha": "856e7316b5a3d1bfd97fa0606b5865c8431ee5cd",
+          "url": "https://github.com/YRB19/FREYA/commit/856e7316b5a3d1bfd97fa0606b5865c8431ee5cd"
         },
         {
-          "changed_files": 4,
-          "date": "2026-12-24T17:46:45Z",
-          "headline": "chore(app): remove invites and email collection",
+          "changed_files": 5,
+          "date": "2026-12-26T10:33:19Z",
+          "headline": "feat(backend): discover projects by comparing the code folder with th…",
           "is_bot": false,
           "is_merge": false,
-          "sha": "a7eda53d27d04730caecddb64fc9f2db4e5fa9dd",
-          "url": "https://github.com/YRB19/FREYA/commit/a7eda53d27d04730caecddb64fc9f2db4e5fa9dd"
+          "sha": "cb85c187fa5475577c1647449dd1a6b0f14d7737",
+          "url": "https://github.com/YRB19/FREYA/commit/cb85c187fa5475577c1647449dd1a6b0f14d7737"
+        },
+        {
+          "changed_files": 1,
+          "date": "2026-12-25T21:15:42Z",
+          "headline": "fix(agents): let the project agent read the Obsidian vault",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "2c919a3480a9022d847dce3f0dd522329c5a566b",
+          "url": "https://github.com/YRB19/FREYA/commit/2c919a3480a9022d847dce3f0dd522329c5a566b"
+        },
+        {
+          "changed_files": 2,
+          "date": "2026-12-25T20:39:03Z",
+          "headline": "fix(notch): ignore screen taps while typing",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "b50f037cd45fdfea4869721c26faf653126b09f7",
+          "url": "https://github.com/YRB19/FREYA/commit/b50f037cd45fdfea4869721c26faf653126b09f7"
         }
       ]
     },
@@ -814,12 +814,66 @@
     },
     "YRB19/NetOS": {
       "commits": {
-        "d30": 101,
-        "d7": 0,
-        "d90": 262
+        "d30": 107,
+        "d7": 6,
+        "d90": 268
       },
       "merged_prs": [],
       "recent_commits": [
+        {
+          "changed_files": 7,
+          "date": "2026-12-28T17:33:32Z",
+          "headline": "frontend: paper session page, charts, styles, nav",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "94fc53fc4e05fd78ebf08ff5bd56b100849e65f3",
+          "url": "https://github.com/YRB19/NetOS/commit/94fc53fc4e05fd78ebf08ff5bd56b100849e65f3"
+        },
+        {
+          "changed_files": 2,
+          "date": "2026-12-28T17:33:25Z",
+          "headline": "console api: read-only trial session endpoint",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "214c1ac9de6d6d1a60917e98763d7f4d30a480b6",
+          "url": "https://github.com/YRB19/NetOS/commit/214c1ac9de6d6d1a60917e98763d7f4d30a480b6"
+        },
+        {
+          "changed_files": 6,
+          "date": "2026-12-28T17:33:22Z",
+          "headline": "tools: trial paper runner, advisor, candles, research, keychain token",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "bc1e2f2670018727647a17826c087a0f753e3174",
+          "url": "https://github.com/YRB19/NetOS/commit/bc1e2f2670018727647a17826c087a0f753e3174"
+        },
+        {
+          "changed_files": 15,
+          "date": "2026-12-28T17:33:18Z",
+          "headline": "simulation: trial paper engine, book, config, journal, status, advice",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "e53b6bec2ac8148d6bec464512893cbb02102ef2",
+          "url": "https://github.com/YRB19/NetOS/commit/e53b6bec2ac8148d6bec464512893cbb02102ef2"
+        },
+        {
+          "changed_files": 1,
+          "date": "2026-12-28T17:33:13Z",
+          "headline": "data: upstox trial gate for neutral frame validation",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "13ef5801337e2cec983a92d89d20b932af04af53",
+          "url": "https://github.com/YRB19/NetOS/commit/13ef5801337e2cec983a92d89d20b932af04af53"
+        },
+        {
+          "changed_files": 2,
+          "date": "2026-12-28T17:33:10Z",
+          "headline": "broker: trial receipt clock basis; governed lane refuses it",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "ff1deaa09a52e696dce12a7ce46d55dd5765f5d7",
+          "url": "https://github.com/YRB19/NetOS/commit/ff1deaa09a52e696dce12a7ce46d55dd5765f5d7"
+        },
         {
           "changed_files": 0,
           "date": "2026-12-17T12:45:00Z",
@@ -837,60 +891,6 @@
           "is_merge": false,
           "sha": "a5d4543d19f0b6db8a526bbf0ba45dde1ea3cf19",
           "url": "https://github.com/YRB19/NetOS/commit/a5d4543d19f0b6db8a526bbf0ba45dde1ea3cf19"
-        },
-        {
-          "changed_files": 0,
-          "date": "2026-12-17T04:30:00Z",
-          "headline": "chore: placeholder commit (17 Dec 2026)",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "166629fbe58a5b3d8bb414e4314c867d039f21ec",
-          "url": "https://github.com/YRB19/NetOS/commit/166629fbe58a5b3d8bb414e4314c867d039f21ec"
-        },
-        {
-          "changed_files": 1,
-          "date": "2026-12-16T08:51:22Z",
-          "headline": "test: update slice11 smoke script",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "eed9153f140a40741853c45c25ec9e6de498f7c2",
-          "url": "https://github.com/YRB19/NetOS/commit/eed9153f140a40741853c45c25ec9e6de498f7c2"
-        },
-        {
-          "changed_files": 1,
-          "date": "2026-12-16T08:51:18Z",
-          "headline": "frontend: update package.json",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "f8d771d539ad9a17099118a1cb286d9766616be4",
-          "url": "https://github.com/YRB19/NetOS/commit/f8d771d539ad9a17099118a1cb286d9766616be4"
-        },
-        {
-          "changed_files": 42,
-          "date": "2026-12-16T08:51:16Z",
-          "headline": "docs: update qualification evidence and roadmap",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "3d892299aeed68fb333e252e8a96cd1519bd3211",
-          "url": "https://github.com/YRB19/NetOS/commit/3d892299aeed68fb333e252e8a96cd1519bd3211"
-        },
-        {
-          "changed_files": 7,
-          "date": "2026-12-16T08:51:12Z",
-          "headline": "feat: tooling updates",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "f753c7dd565d9c1e5f01051360821ea6dd080aae",
-          "url": "https://github.com/YRB19/NetOS/commit/f753c7dd565d9c1e5f01051360821ea6dd080aae"
-        },
-        {
-          "changed_files": 54,
-          "date": "2026-12-16T08:51:05Z",
-          "headline": "test: test suite updates",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "00d36b8380a44e9a9038b464dbd99e29c608b0f0",
-          "url": "https://github.com/YRB19/NetOS/commit/00d36b8380a44e9a9038b464dbd99e29c608b0f0"
         }
       ]
     },
@@ -946,88 +946,6 @@
           "is_merge": false,
           "sha": "e13b72e71b958707c0967cdc28c780acf78cb3fe",
           "url": "https://github.com/YRB19/Pokmon-card-trading-exchange/commit/e13b72e71b958707c0967cdc28c780acf78cb3fe"
-        }
-      ]
-    },
-    "YRB19/ResearchOS": {
-      "commits": {
-        "d30": 0,
-        "d7": 0,
-        "d90": 0
-      },
-      "merged_prs": [],
-      "recent_commits": [
-        {
-          "changed_files": 1,
-          "date": "2026-08-02T11:42:11Z",
-          "headline": "docs: add comprehensive README with API examples, deploy guide, and n…",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "06b3906f1a1b556c326727eea25d9371569820c8",
-          "url": "https://github.com/YRB19/ResearchOS/commit/06b3906f1a1b556c326727eea25d9371569820c8"
-        },
-        {
-          "changed_files": 4,
-          "date": "2026-08-02T11:36:11Z",
-          "headline": "docs: add migration plan, baseline metrics, and n8n workflow change log",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "a84b5e43af0d870373af992a3ff720dba49c6c5d",
-          "url": "https://github.com/YRB19/ResearchOS/commit/a84b5e43af0d870373af992a3ff720dba49c6c5d"
-        },
-        {
-          "changed_files": 29,
-          "date": "2026-08-02T11:36:04Z",
-          "headline": "chore: archive n8n workflows as read-only reference in reference/",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "fb72ae22439d0b657513810f00b352593c2e0f54",
-          "url": "https://github.com/YRB19/ResearchOS/commit/fb72ae22439d0b657513810f00b352593c2e0f54"
-        },
-        {
-          "changed_files": 6,
-          "date": "2026-08-02T11:36:02Z",
-          "headline": "infra: add Dockerfile, compose snippet, and Python dependencies for c…",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "d419225a27927a1dcb4ac3ce70d4921f6d109332",
-          "url": "https://github.com/YRB19/ResearchOS/commit/d419225a27927a1dcb4ac3ce70d4921f6d109332"
-        },
-        {
-          "changed_files": 5,
-          "date": "2026-08-02T11:35:55Z",
-          "headline": "test: add pytest suite covering search fallbacks, agent fan-out, orch…",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "d0c3cfc015411be8d3a27638c0bccf4ffd2b5ba5",
-          "url": "https://github.com/YRB19/ResearchOS/commit/d0c3cfc015411be8d3a27638c0bccf4ffd2b5ba5"
-        },
-        {
-          "changed_files": 16,
-          "date": "2026-08-02T11:35:51Z",
-          "headline": "feat: add ResearchOS Python orchestrator with FastAPI, Telegram bot, …",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "0b5b7149e2dedb2b03dca36f8083140d670d70e2",
-          "url": "https://github.com/YRB19/ResearchOS/commit/0b5b7149e2dedb2b03dca36f8083140d670d70e2"
-        },
-        {
-          "changed_files": 26,
-          "date": "2026-08-02T11:35:46Z",
-          "headline": "feat: remove legacy n8n workflows and docs; migrate to Python service",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "9f57a33e16946d8cf06c330acc68e72d8e669ef6",
-          "url": "https://github.com/YRB19/ResearchOS/commit/9f57a33e16946d8cf06c330acc68e72d8e669ef6"
-        },
-        {
-          "changed_files": 1,
-          "date": "2026-08-02T11:35:41Z",
-          "headline": "chore: add comprehensive .gitignore for Python, secrets, and tool con…",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "c5e03709b8182b3ecd98023d0082a4c5c1c44b97",
-          "url": "https://github.com/YRB19/ResearchOS/commit/c5e03709b8182b3ecd98023d0082a4c5c1c44b97"
         }
       ]
     },
@@ -1738,7 +1656,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-29T07:19:47Z",
+  "generated_at": "2026-12-29T20:06:19Z",
   "ok": true,
   "schema": 1,
   "source": "github-graphql"
