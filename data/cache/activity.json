@@ -330,7 +330,7 @@
     },
     "YRB19/FREYA": {
       "commits": {
-        "d30": 137,
+        "d30": 120,
         "d7": 27,
         "d90": 154
       },
@@ -814,12 +814,64 @@
     },
     "YRB19/NetOS": {
       "commits": {
-        "d30": 107,
-        "d7": 6,
+        "d30": 94,
+        "d7": 11,
         "d90": 261
       },
-      "merged_prs": [],
+      "merged_prs": [
+        {
+          "merged_at": "2026-12-30T14:58:31Z",
+          "number": 1,
+          "title": "Trial paper candle and fee fixes",
+          "url": "https://github.com/YRB19/NetOS/pull/1"
+        }
+      ],
       "recent_commits": [
+        {
+          "changed_files": 8,
+          "date": "2026-12-30T14:58:31Z",
+          "headline": "Merge pull request #1 from YRB19/trial-paper-candle-and-fee-fixes",
+          "is_bot": false,
+          "is_merge": true,
+          "sha": "dc8313b6bd8bac23c7df96cee3e23b765f0d46bb",
+          "url": "https://github.com/YRB19/NetOS/commit/dc8313b6bd8bac23c7df96cee3e23b765f0d46bb"
+        },
+        {
+          "changed_files": 4,
+          "date": "2026-12-29T15:34:02Z",
+          "headline": "trial paper: wait for each stock's own finished candle",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "c0e7de9843641baafba304e7c9b5df114f387430",
+          "url": "https://github.com/YRB19/NetOS/commit/c0e7de9843641baafba304e7c9b5df114f387430"
+        },
+        {
+          "changed_files": 2,
+          "date": "2026-12-29T15:34:02Z",
+          "headline": "trial paper: accept an opening price outside its own first candle",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "44e85364eaedd8b0b804358b06e27021cd10de77",
+          "url": "https://github.com/YRB19/NetOS/commit/44e85364eaedd8b0b804358b06e27021cd10de77"
+        },
+        {
+          "changed_files": 3,
+          "date": "2026-12-29T15:34:02Z",
+          "headline": "trial paper: charge Upstox's real brokerage and tell Claude the cost",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "0c946ad66122cc012a589e449657c32f0291a5e0",
+          "url": "https://github.com/YRB19/NetOS/commit/0c946ad66122cc012a589e449657c32f0291a5e0"
+        },
+        {
+          "changed_files": 2,
+          "date": "2026-12-29T15:34:02Z",
+          "headline": "costs: add schedule v3 with Upstox's own brokerage",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "96aaadabd6f3b3b784fd5687ea0dd7e570abff44",
+          "url": "https://github.com/YRB19/NetOS/commit/96aaadabd6f3b3b784fd5687ea0dd7e570abff44"
+        },
         {
           "changed_files": 7,
           "date": "2026-12-28T17:33:32Z",
@@ -846,51 +898,6 @@
           "is_merge": false,
           "sha": "bc1e2f2670018727647a17826c087a0f753e3174",
           "url": "https://github.com/YRB19/NetOS/commit/bc1e2f2670018727647a17826c087a0f753e3174"
-        },
-        {
-          "changed_files": 15,
-          "date": "2026-12-28T17:33:18Z",
-          "headline": "simulation: trial paper engine, book, config, journal, status, advice",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "e53b6bec2ac8148d6bec464512893cbb02102ef2",
-          "url": "https://github.com/YRB19/NetOS/commit/e53b6bec2ac8148d6bec464512893cbb02102ef2"
-        },
-        {
-          "changed_files": 1,
-          "date": "2026-12-28T17:33:13Z",
-          "headline": "data: upstox trial gate for neutral frame validation",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "13ef5801337e2cec983a92d89d20b932af04af53",
-          "url": "https://github.com/YRB19/NetOS/commit/13ef5801337e2cec983a92d89d20b932af04af53"
-        },
-        {
-          "changed_files": 2,
-          "date": "2026-12-28T17:33:10Z",
-          "headline": "broker: trial receipt clock basis; governed lane refuses it",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "ff1deaa09a52e696dce12a7ce46d55dd5765f5d7",
-          "url": "https://github.com/YRB19/NetOS/commit/ff1deaa09a52e696dce12a7ce46d55dd5765f5d7"
-        },
-        {
-          "changed_files": 0,
-          "date": "2026-12-17T12:45:00Z",
-          "headline": "chore: placeholder commit (17 Dec 2026)",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "d3bd1305b49099f86f8198ff9c87ce09ae7f22e8",
-          "url": "https://github.com/YRB19/NetOS/commit/d3bd1305b49099f86f8198ff9c87ce09ae7f22e8"
-        },
-        {
-          "changed_files": 0,
-          "date": "2026-12-17T09:00:00Z",
-          "headline": "chore: placeholder commit (17 Dec 2026)",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "a5d4543d19f0b6db8a526bbf0ba45dde1ea3cf19",
-          "url": "https://github.com/YRB19/NetOS/commit/a5d4543d19f0b6db8a526bbf0ba45dde1ea3cf19"
         }
       ]
     },
@@ -1033,7 +1040,7 @@
     },
     "YRB19/UsageOS": {
       "commits": {
-        "d30": 22,
+        "d30": 21,
         "d7": 4,
         "d90": 35
       },
@@ -1656,7 +1663,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-30T06:44:37Z",
+  "generated_at": "2026-12-30T19:41:00Z",
   "ok": true,
   "schema": 1,
   "source": "github-graphql"
