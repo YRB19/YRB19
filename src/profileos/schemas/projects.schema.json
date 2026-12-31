@@ -37,6 +37,7 @@
         "publish": {"type": "boolean"},
         "visibility": {"enum": ["public", "private"]},
         "show_unlinked": {"type": "boolean"},
+        "motif": {"enum": ["meters", "clips", "circuit", "replay", "notes", "evidence", "plain"]},
         "visual": {"type": "object"}
       }
     }

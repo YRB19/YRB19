@@ -4,7 +4,7 @@ import re
 from dataclasses import dataclass
 
 from . import features, models
-from .svg import bars, bubbles, cards, city, cta, pet, projectmap, prose, rhythm, safety, signal
+from .svg import bars, bubbles, cards, city, pet, plate, projectmap, rhythm, safety, signal
 from .svg.base import W, esc, num
 from .svg.tokens import DEFAULT_ACCENT, MODES, Theme
 
@@ -34,23 +34,28 @@ def card_name(slug: str) -> str:
     return f"card-{slugify(slug)}"
 
 
+def plate_name(slug: str) -> str:
+    return f"plate-{slugify(slug)}"
+
+
 def asset_path(name: str, mode: str) -> str:
     return f"{ASSET_DIR}/{name}.{mode}.svg"
 
 
-def _make(name, mod, model, themes, min_height=0, emit=True) -> Asset:
+def _make(name, mod, model, themes, min_height=0, emit=True, wide=False) -> Asset:
     title = mod.title(model) if hasattr(mod, "title") else mod.TITLE
     alt = mod.alt(model)
-    meta = {"name": name, "title": title, "alt": alt, "min_height": min_height}
+    meta = {"name": name, "title": title, "alt": alt, "min_height": min_height, "wide": wide}
     svg = {mode: mod.render(model, themes[mode], meta) for mode in MODES}
     for mode, text in svg.items():
         problems = safety.validate(text, safety.LIMITS.get(name, safety.MAX_BYTES))
         if problems:
             raise AssetError(f"{name}.{mode}.svg failed safety checks: {'; '.join(problems)}")
-    return Asset(name, title, alt, svg, emit=emit)
+    return Asset(name, title, alt, svg, emit=emit, width=plate.WIDE if wide else W)
 
 
 GAP = 16
+LEAD_AT = 1012  # GitHub puts the sidebar beside the README from 768px, so the wide lead plate needs a wider window than that
 WIDE_AT = 700   # px of viewport: at or above this the two-column composite is served, below it the stacked one
 
 # composite name -> (title, rows). A row is a list of columns, a column a list of member cards stacked top to bottom.
@@ -121,16 +126,6 @@ def build_assets(ctx) -> dict:
         ("code-pet", pet, features.pet_model(ctx)),
         ("activity", bars, models.activity_model(ctx)),
         ("monthly", bars, models.monthly_model(ctx)),
-        ("collaboration", cta, features.collaboration_model(ctx)),
-        ("intro", prose, {"title": "About Rishit", "rows": [(ctx.prof["identity"]["headline"], (ctx.prof["identity"].get("bio") or [""])[0])]}),
-        ("approach", prose, {"title": "Engineering Approach", "rows": [("Engineering Approach", ctx.prof.get("engineering", ""))]} if ctx.prof.get("engineering") else None),
-        ("interests", prose, {"title": "Current interests", "rows": [
-            (label, " · ".join(ctx.prof.get("now", {}).get(key, [])))
-            for label, key in (("Exploring", "exploring"), ("Learning", "learning"))
-            if ctx.prof.get("now", {}).get(key)]} if any(ctx.prof.get("now", {}).get(k) for k in ("exploring", "learning")) else None),
-        ("stack", prose, {"title": "Tech stack", "rows": [
-            (group, " · ".join(i["name"] for i in items if i["evidence"]))
-            for group, items in ctx.d["stack"]["groups"].items() if any(i["evidence"] for i in items)]}),
     ]
     cards_ = models.card_models(ctx)
     for card in cards_:
@@ -161,7 +156,19 @@ def build_assets(ctx) -> dict:
         out[gname] = _compose(gname, gtitle, rows, built, themes, 2)
         out[f"{gname}-narrow"] = _compose(f"{gname}-narrow", gtitle, rows, built, themes, 1)
         out[gname] = Asset(**{**out[gname].__dict__, "narrow": f"{gname}-narrow"})
+    # Project plates. An odd count would leave a hole in the two-up grid, so the first project then spans the full width.
+    for i, m in enumerate(models.plate_models(ctx)):
+        name = plate_name(m["slug"])
+        if i == 0 and is_lead_wide(ctx):
+            out[f"{name}-narrow"] = _make(f"{name}-narrow", plate, m, themes)
+            out[name] = Asset(**{**_make(name, plate, m, themes, wide=True).__dict__, "narrow": f"{name}-narrow"})
+        else:
+            out[name] = _make(name, plate, m, themes)
     return out
+
+
+def is_lead_wide(ctx) -> bool:
+    return len(models.plate_models(ctx)) % 2 == 1
 
 
 def files(assets: dict) -> dict:
@@ -169,7 +176,7 @@ def files(assets: dict) -> dict:
     return {asset_path(a.name, mode): svg for a in assets.values() if a.emit for mode, svg in a.svg.items()}
 
 
-def picture(asset: Asset, width: int | None = None, assets: dict | None = None) -> str:
+def picture(asset: Asset, width: int | None = None, wide_at: int = WIDE_AT) -> str:
     """Light/dark <picture>. Alt text carries the key data (accessibility + fallback when images do not load).
     A composite adds viewport-width sources: the two-column version on desktop, the stacked version on a phone."""
     alt = html.escape(asset.alt, quote=True)
@@ -177,11 +184,11 @@ def picture(asset: Asset, width: int | None = None, assets: dict | None = None) 
         n = asset.narrow
         return (
             "<picture>\n"
-            f'  <source media="(prefers-color-scheme: dark) and (min-width: {WIDE_AT}px)" srcset="{asset_path(asset.name, "dark")}">\n'
-            f'  <source media="(prefers-color-scheme: light) and (min-width: {WIDE_AT}px)" srcset="{asset_path(asset.name, "light")}">\n'
+            f'  <source media="(prefers-color-scheme: dark) and (min-width: {wide_at}px)" srcset="{asset_path(asset.name, "dark")}">\n'
+            f'  <source media="(prefers-color-scheme: light) and (min-width: {wide_at}px)" srcset="{asset_path(asset.name, "light")}">\n'
             f'  <source media="(prefers-color-scheme: dark)" srcset="{asset_path(n, "dark")}">\n'
             f'  <source media="(prefers-color-scheme: light)" srcset="{asset_path(n, "light")}">\n'
-            f'  <img alt="{alt}" src="{asset_path(n, "light")}" width="{asset.width}">\n'
+            f'  <img alt="{alt}" src="{asset_path(n, "light")}" width="{width or asset.width}">\n'
             "</picture>"
         )
     return (

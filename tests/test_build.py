@@ -76,7 +76,7 @@ def test_manual_text_outside_markers_untouched(repo_copy):
     before = (repo_copy / "README.md").read_text()
     build(repo_copy, fixtures=True, now=NOW)
     after = (repo_copy / "README.md").read_text()
-    assert "## Featured Systems" in after and "Engineering Approach" in after
+    assert "## Projects" in after and "## How I work" in after
     strip = lambda t: "".join(l for l in t.splitlines(True) if "PROFILEOS" not in l)  # noqa: E731
     for line in ("I build research agents, video pipelines, developer tools, and self-hosted systems.", "I work across interfaces, APIs, storage, and background jobs."):
         assert line in before and line in after
@@ -198,7 +198,7 @@ def test_only_evidence_backed_status_is_displayed(repo_copy):
 def test_manual_override_wins(repo_copy):
     (repo_copy / "data" / "overrides.yml").write_text("focus: {ClipOS: force_active, UsageOS: hide}\n")
     res = build(repo_copy, fixtures=True, dry_run=True, now=NOW)
-    recent = [l for l in res.blocks["BUILDING"].splitlines() if l.startswith("**Recent activity**")][0]
+    recent = [l for l in res.blocks["SIGNAL"].splitlines() if l.startswith("**Recent activity**")][0]
     assert "UsageOS" not in recent
     assert "[ClipOS](https://github.com/YRB19/ClipOS)" in recent
 
@@ -223,5 +223,5 @@ def test_profile_repo_is_excluded_from_activity(repo_copy):
 def test_display_limit_respected(repo_copy):
     (repo_copy / "data" / "profile.yml").write_text((repo_copy / "data" / "profile.yml").read_text().replace("max_currently_building: 5", "max_currently_building: 2"))
     res = build(repo_copy, fixtures=True, dry_run=True, now=NOW)
-    recent = [l for l in res.blocks["BUILDING"].splitlines() if l.startswith("**Recent activity**")][0]
+    recent = [l for l in res.blocks["SIGNAL"].splitlines() if l.startswith("**Recent activity**")][0]
     assert recent.count("](") == 2

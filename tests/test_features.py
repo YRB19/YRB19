@@ -422,7 +422,7 @@ def test_readme_shows_each_distribution_once_and_old_widgets_are_gone(repo_copy)
     for retired in ("pulse", "heatmap", "languages", "os-series"):
         assert retired not in srcs
     # every feature is published inside a composite: signal + pet, map + languages, city + rhythm (+ the cards), and the banner
-    assert {"overview", "overview-narrow", "systems", "systems-narrow", "featured", "collaboration"} <= set(srcs)
+    assert {"overview", "overview-narrow", "systems", "systems-narrow", "featured", "plate-usageos"} <= set(srcs)
     assert not {"profile-signal", "code-pet", "project-map", "language-bubbles", "contribution-city", "activity-rhythm"} & set(srcs)  # never twice
     for old in ("Currently Building", "Development Pulse", "The OS Series"):
         assert old not in text
@@ -430,7 +430,7 @@ def test_readme_shows_each_distribution_once_and_old_widgets_are_gone(repo_copy)
 
 def test_every_new_image_has_alt_light_dark_and_fits_a_360px_screen(repo_copy):
     res = build(repo_copy, fixtures=True, dry_run=True, now=NOW)
-    for name in ("profile-signal", "project-map", "language-bubbles", "contribution-city", "activity-rhythm", "code-pet", "collaboration"):
+    for name in ("profile-signal", "project-map", "language-bubbles", "contribution-city", "activity-rhythm", "code-pet", "plate-usageos"):
         a = res.asset_objects[name]
         assert a.alt.strip() and set(a.svg) == {"light", "dark"}
         for svg in a.svg.values():

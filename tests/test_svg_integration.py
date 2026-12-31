@@ -19,8 +19,9 @@ ASSETS = "assets/generated"
 PARTS = {"profile-signal", "project-map", "language-bubbles", "contribution-city", "activity-rhythm", "code-pet",
          "activity", "card-usageos", "card-researchos", "card-clipos", "card-companionos"}
 COMPOSITES = {"overview", "systems", "featured"}
-# Published files: each composite in a two-column and a stacked (phone) version, plus the standalone banner.
-EXPECTED = COMPOSITES | {f"{c}-narrow" for c in COMPOSITES} | {"collaboration", "interests", "stack", "intro", "approach"}
+PLATES = {"plate-usageos", "plate-researchos", "plate-clipos", "plate-companionos"}   # an even count: no wide lead
+# Published files: each composite in a two-column and a stacked (phone) version, plus one linked plate per featured project.
+EXPECTED = COMPOSITES | {f"{c}-narrow" for c in COMPOSITES} | PLATES
 # Retired from the README by the profile-experience enhancement (superseded, never shown alongside their replacement):
 RETIRED = {"pulse", "heatmap", "languages", "os-series"}
 
@@ -81,10 +82,10 @@ def test_every_readme_image_has_alt_text_that_matches_the_asset(built):
     root, res = built
     text = readme(root)
     imgs = re.findall(r'<img alt="([^"]*)" src="(assets/generated/[^"]+)" width="(\d+)">', text)
-    assert len(imgs) == len(COMPOSITES) + 5
+    assert len(imgs) == len(COMPOSITES) + len(PLATES)
     for alt, src, width in imgs:
         name = Path(src).name.rsplit(".", 2)[0].removesuffix("-narrow")
-        assert alt.strip() and width == ("880" if name in COMPOSITES else "432")
+        assert alt.strip() and width == ("880" if name in COMPOSITES else "412")
         import html as h
         assert h.unescape(alt) == res.asset_objects[name].alt
 
@@ -94,14 +95,14 @@ def test_picture_uses_light_and_dark_sources_for_every_asset(built):
     text = readme(root)
     for n in EXPECTED - COMPOSITES:
         assert f'srcset="assets/generated/{n}.dark.svg"' in text and f'srcset="assets/generated/{n}.light.svg"' in text
-    assert text.count('media="(prefers-color-scheme: dark)"') == len(COMPOSITES) + 6       # identity plus one per picture (the phone/standalone source)
+    assert text.count('media="(prefers-color-scheme: dark)"') == len(COMPOSITES) + len(PLATES) + 1       # identity plus one per picture (the phone/standalone source)
     assert text.count('(prefers-color-scheme: dark) and (min-width: 700px)') == len(COMPOSITES)   # desktop source per composite
 
 
 def test_manual_prose_outside_markers_is_untouched(built):
     root, _ = built
     before, after = (ROOT / "README.md").read_text(), readme(root)
-    for line in ("I build research agents, video pipelines, developer tools, and self-hosted systems.", "CS + AI Student · Systems Builder", "## Featured Systems", "## Engineering Approach",
+    for line in ("I build research agents, video pipelines, developer tools, and self-hosted systems.", "CS + AI student.", "## Projects", "## How I work",
                  "I work across interfaces, APIs, storage, and background jobs.", "I use AI for research, implementation, and debugging"):
         assert line in before and line in after
 
@@ -217,10 +218,11 @@ def test_profile_content_is_exactly_what_was_supplied(built):
     root, _ = built
     text = readme(root)
     bip = block(text, "BUILDING")
-    assert "Exploring: Agentic systems · AI infrastructure" in bip and "Learning: Systems design · Distributed workflows" in bip
+    assert "**Exploring** Agentic systems, AI infrastructure" in bip and "**Learning** Systems design, Distributed workflows" in bip
     assert "Planning next" not in bip
     assert "**Building**" not in bip           # nothing is declared in now.building: commit activity is never promoted to intent
-    assert "[GitHub](https://github.com/YRB19)" in block(text, "CTA")
+    assert "[Email](mailto:" in block(text, "CTA")
+    assert "](https://github.com/YRB19)" not in block(text, "CTA")   # a profile does not link to itself
 
 
 # ---- activity is a signal, never an importance ranking -----------------------------------------------------
@@ -244,8 +246,9 @@ def test_activity_bars_follow_curated_order_not_commit_counts(repo_copy):
 def test_recent_activity_is_labelled_as_derived_and_never_becomes_building(repo_copy):
     res = build(repo_copy, client=Patched(NOW, _boost("ResearchOS", 500)), dry_run=True, now=NOW)
     bip = res.blocks["BUILDING"]
-    recent = [l for l in bip.splitlines() if l.startswith("**Recent activity**")][0]
-    assert "[ResearchOS]" in recent and "not a statement of intent" in recent
+    sig = res.blocks["SIGNAL"]
+    recent = [l for l in sig.splitlines() if l.startswith("**Recent activity**")][0]
+    assert "[ResearchOS]" in recent and "not a statement of intent" in sig
     assert "**Building**" not in bip and "Most active" not in bip
 
 
@@ -259,7 +262,7 @@ def test_declared_building_comes_only_from_profile_metadata(repo_copy):
 def test_flagship_card_order_ignores_activity(repo_copy):
     res = build(repo_copy, client=Patched(NOW, _boost("CompanionOS", 500)), dry_run=True, now=NOW)
     sel = res.blocks["SELECTED_SYSTEMS"]
-    order = [sel.index(f"**[{n}]") for n in ("UsageOS", "ResearchOS", "ClipOS", "CompanionOS")]
+    order = [sel.index(f'<a href="https://github.com/YRB19/{n}">') for n in ("UsageOS", "ResearchOS", "ClipOS", "CompanionOS")]
     assert order == sorted(order)
 
 
@@ -283,10 +286,10 @@ def test_api_outage_with_cache_keeps_assets_and_labels_staleness(built):
 
 def test_outage_with_no_cache_draws_only_what_curated_data_supports(repo_copy):
     res = build(repo_copy, client=Failing(), now=NOW)
-    assert set(res.asset_objects) == {"collaboration", "interests", "stack", "intro", "approach"}   # only curated text survives: no fabricated metrics, no empty cards
+    assert set(res.asset_objects) == set()   # only curated text survives: no fabricated metrics, no empty cards
     for sid in ("SIGNAL", "SELECTED_SYSTEMS", "PROJECT_MAP", "CITY"):
         assert res.blocks[sid] == "", sid
-    assert "build something useful" in res.asset_objects["collaboration"].alt
+    assert "build something useful" in res.blocks["CTA"]
 
 
 # ---- read-only guarantees ------------------------------------------------------------------------------------
@@ -317,7 +320,7 @@ def test_preview_command_writes_review_files_and_never_touches_the_repo(repo_cop
     assert main(["--root", str(repo_copy), "preview", "--fixtures", "--out", str(tmp_path / "pv")]) == 0
     html = (tmp_path / "pv" / "index.html").read_text()
     assert "SYNTHETIC ACTIVITY DATA" in html and "360px" in html
-    assert len(list((tmp_path / "pv" / "assets").glob("*.svg"))) == (len(PARTS) + len(EXPECTED)) * 2
+    assert len(list((tmp_path / "pv" / "assets").glob("*.svg"))) == (len(PARTS | EXPECTED)) * 2
     assert readme(repo_copy) == before and list((repo_copy / ASSETS).glob("*.svg")) == []
 
 
@@ -325,4 +328,32 @@ def test_build_command_reports_asset_counts(repo_copy, capsys):
     from profileos.cli import main
 
     assert main(["--root", str(repo_copy), "build", "--fixtures"]) == 0
-    assert "assets: 22 files" in capsys.readouterr().out
+    assert "assets: 20 files" in capsys.readouterr().out
+
+
+# ---- project plates ----------------------------------------------------------------------------------------------
+def test_an_odd_number_of_plates_gives_the_first_project_the_full_width(repo_copy):
+    edit_yaml(repo_copy, "projects", lambda d: d["NetOS"].update(publish=True))
+    res = build(repo_copy, client=FixtureClient(NOW), now=NOW)
+    sel = res.blocks["SELECTED_SYSTEMS"]
+    assert sel.count("<a href=") == 5 and sel.count('width="828"') == 1 and sel.count('width="412"') == 4
+    assert "plate-usageos-narrow.dark.svg" in sel and "plate-clipos-narrow" not in sel
+    assert 'width="880"' in res.asset_objects["plate-usageos"].svg["dark"]
+    assert_readme_inert(readme(repo_copy))
+
+
+def test_every_motif_is_safe_and_long_text_stays_inside_the_plate():
+    from profileos.generators.svg import lettering, motifs, plate
+    from profileos.generators.svg.base import text_width
+    from profileos.generators.svg.tokens import contrast
+    for name, (ground, ink, _) in motifs.COLOURS.items():
+        assert contrast(ground, ink) >= 4.5, name
+        for wide in (False, True):
+            m = {"title": "Extraordinarily-long-project-name-that-cannot-fit", "tagline": "word " * 40, "motif": name}
+            svg = plate.render(m, None, {"name": "x", "title": "x", "alt": plate.alt(m), "wide": wide})
+            assert safety.validate(svg) == [], (name, wide)
+            for size, s in re.findall(r'<text [^>]*font-size="([\d.]+)"[^>]*>([^<]*)<', svg):
+                assert float(size) >= 16 and text_width(s, float(size)) <= 384
+    s, size = lettering.fit("W" * 80, 42, 384)
+    assert lettering.width(s, size) <= 384
+    assert "<script" not in plate.render({"title": "<script>", "tagline": "<script>", "motif": "nope"}, None, {"name": "x", "title": "<script>", "alt": "<script>"})

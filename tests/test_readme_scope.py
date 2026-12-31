@@ -31,6 +31,13 @@ def test_entries_carry_specific_text():
     assert {i["kind"]: i["text"] for i in items} == {"release": "Release v1.2.0", "merged": "Add retry budget to scheduler", "update": "Parse nested config"}
 
 
+def test_commit_prefixes_are_stripped_and_test_only_commits_skipped():
+    assert _collect([_commit("feat(voice): add wake word retry")])[0]["text"] == "Add wake word retry"
+    assert _collect([_commit("iOS build runs again")])[0]["text"] == "iOS build runs again"
+    for h in ("test(voice): add helper for error labels", "ci: pin the runner image", "refactor: split the parser module"):
+        assert _collect([_commit(h)]) == [], h
+
+
 def test_generic_headlines_are_dropped_not_shown():
     for h in ["update", "Update", "fix", "Initial commit", "Update README.md", "changes", "wip stuff", "x", "Add LICENSE.md", "Create .gitignore"]:
         assert _collect([_commit(h)]) == [], h

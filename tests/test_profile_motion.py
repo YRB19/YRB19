@@ -12,7 +12,7 @@ def test_every_generated_widget_animates_with_reduced_motion(repo_copy):
             assert '@keyframes' in svg and 'infinite' in svg, (name, mode)
             assert 'prefers-reduced-motion: reduce' in svg, (name, mode)
             assert safety.validate(svg, safety.LIMITS['wide']) == [], (name, mode)
-    assert {'intro', 'interests', 'stack', 'approach'} <= result.asset_objects.keys()
+    assert {'plate-usageos', 'plate-clipos'} <= result.asset_objects.keys()
 
 
 def test_chart_loops_do_not_change_measured_geometry():
@@ -22,9 +22,9 @@ def test_chart_loops_do_not_change_measured_geometry():
 
 
 def test_noticeable_motion_is_limited_to_accents():
-    from profileos.generators.svg import cards, prose
-    for style in (cards.ANIM, prose.ANIM):
-        assert '4.5s linear infinite' in style
-        assert 'stroke-dashoffset:-320' in style
-        assert 'opacity' not in style  # body copy never fades with the accent
-    assert 'prose-copy' not in prose.ANIM
+    from profileos.generators.svg import cards, motifs
+    assert '4.5s linear infinite' in cards.ANIM and 'stroke-dashoffset:-320' in cards.ANIM
+    for style in (cards.ANIM, *motifs.RULES.values()):
+        assert 'opacity' not in style  # nothing flashes or fades
+    for name, rules in motifs.RULES.items():
+        assert rules.count('@keyframes') == 1, name  # one movement per plate

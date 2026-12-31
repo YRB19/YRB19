@@ -97,6 +97,10 @@ class Context:
         return out
 
 
+PLATE_WIDTH = 412    # two of these plus a space fill the README column at desktop width
+LEAD_WIDTH = 828
+
+
 def _img(ctx: Context, name: str) -> str:
     a = ctx.assets.get(name)
     return visuals.picture(a) if a else ""
@@ -115,21 +119,6 @@ def _centered(inner: str) -> str:
     return f'<div align="center">\n\n{inner}\n\n</div>' if inner else ""
 
 
-def _card_links(ctx: Context) -> str:
-    """One row of real, clickable links for the featured projects (links inside an image are not clickable)."""
-    links = []
-    for card in [c for c in models.card_models(ctx) if visuals.card_name(c["slug"]) in ctx.assets]:
-        bits = [f"**[{md(card['title'])}]({safe_url(card['url'])})**"]
-        bits += [f"[{label}]({url})" for label, url in (("Demo", card.get("demo")), ("Docs", card.get("docs"))) if url]
-        links.append(" · ".join(bits))
-    return "&nbsp;&nbsp;|&nbsp;&nbsp;".join(links)
-
-
-def _group_img(ctx: Context, group: str, members: list) -> str:
-    """The composite's <picture> (or its members' pictures when only some have data), without the centering wrapper."""
-    return _img(ctx, group) if group in ctx.assets else _join([_img(ctx, m) for m in members])
-
-
 def _group(ctx: Context, group: str, members: list) -> str:
     """The two-column composite for a group of cards (stacked for phones); a lone member is shown on its own."""
     if group in ctx.assets:
@@ -139,29 +128,27 @@ def _group(ctx: Context, group: str, members: list) -> str:
 
 # ---- renderers ---------------------------------------------------------------------------------
 def signal(ctx: Context) -> str:
-    """The dashboard: Profile Signal and commit bars beside the Code Pet and weekly rhythm."""
+    """Behind the fold: status cards (CI, last push, stars), then the activity dashboard."""
+    m = features.building_model(ctx)
+    active = [f"[{md(a['title'])}]({safe_url(a['url'])})" for a in (m or {}).get("active_repositories", []) if safe_url(a["url"])]
+    recent = ("**Recent activity** · " + " · ".join(active) + "  \n<sub>Public commits, last 30 days. From GitHub, not a statement of intent.</sub>") if active else ""
+    cards_ = _group(ctx, "featured", [visuals.card_name(c["slug"]) for c in models.card_models(ctx)])
     body = _group(ctx, "overview", ["profile-signal", "activity", "code-pet", "activity-rhythm"])
-    return _join([body, ctx.note("contributions", "repos", "profile", "activity") if body else ""])
+    return _join([cards_, recent, body, ctx.note("contributions", "repos", "profile", "activity") if body or cards_ else ""])
 
 
 def building(ctx: Context) -> str:
-    """BUILDING IN PUBLIC: declared (Building / Exploring / Learning) and derived (Recent activity, Recently shipped) parts are
-    labelled differently. Commit volume is never presented as what I am working on."""
+    """LATELY: what shipped (derived from GitHub), then what is declared in profile.yml (Building / Exploring / Learning).
+    Commit volume is never presented as what I am working on."""
     m = features.building_model(ctx)
     if not m:
         return ""
-    head = []
+    declared = []
     if m["building"]:
-        head.append("**Building** · " + " · ".join(f"[{md(b['title'])}]({safe_url(b['url'])})" if b["url"] and safe_url(b["url"]) else md(b["title"]) for b in m["building"]))
-    derived = []
-    if m["active_repositories"]:
-        derived.append("**Recent activity** · " + " · ".join(f"[{md(a['title'])}]({safe_url(a['url'])})" for a in m["active_repositories"] if safe_url(a["url"]))
-                       + " <sub>public commits, last 30 days (from GitHub, not a statement of intent)</sub>")
-    for nb in m["new_builds"]:
-        derived.append(f"**New on GitHub** · [{md(nb['name'])}]({safe_url(nb['url'])}) <sub>first seen {nb['first_seen']}</sub>")
-    ships = recently_shipped(ctx)
-    parts = [_centered(_img(ctx, "interests")), "  \n".join(head), "  \n".join(derived), ("**Recently shipped**  \n" + ships) if ships else ""]
-    return _titled("Building in Public", _join(parts + [ctx.note("repos", "activity")]))
+        declared.append("**Building** · " + " · ".join(f"[{md(b['title'])}]({safe_url(b['url'])})" if b["url"] and safe_url(b["url"]) else md(b["title"]) for b in m["building"]))
+    declared += [f"**{label}** {md(', '.join(m[key]))}" for label, key in (("Exploring", "exploring"), ("Learning", "learning")) if m[key]]
+    new = [f"**New on GitHub** · [{md(nb['name'])}]({safe_url(nb['url'])}) <sub>first seen {nb['first_seen']}</sub>" for nb in m["new_builds"]]
+    return _titled("Lately", _join([recently_shipped(ctx), "  \n".join(new), "  \n".join(declared), ctx.note("repos", "activity")]))
 
 
 def recently_shipped(ctx: Context) -> str:
@@ -175,8 +162,8 @@ def recently_shipped(ctx: Context) -> str:
         d = parse_iso(it["date"])
         link = safe_url(it["url"])
         what = f"[{md(it['text'])}]({link})" if link else md(it["text"])
-        lines.append(f"`{d:%m/%d}` **{md(it['repo'])}** — {what}")
-    return "  \n".join(lines)
+        lines.append(f"- **{md(it['repo'])}** {what} <sub>{d.day} {d:%b}</sub>")
+    return "\n".join(lines)
 
 
 def releases(ctx: Context) -> str:
@@ -209,7 +196,7 @@ def timeline(ctx: Context) -> str:
 
 
 def project_map(ctx: Context) -> str:
-    """Project Map beside the contribution city and the language bubbles; the featured-project links sit under the image."""
+    """Project Map beside the contribution city and the language bubbles."""
     members = ["project-map", "contribution-city", "language-bubbles"]
     if not any(m in ctx.assets for m in members):
         return ""
@@ -217,7 +204,7 @@ def project_map(ctx: Context) -> str:
         visual = _img(ctx, "systems")
     else:
         visual = _join([_img(ctx, m) for m in members])
-    body = _join([_centered(_join([visual, _card_links(ctx)])), ctx.note("repos", "contributions")])
+    body = _join([_centered(visual), ctx.note("repos", "contributions")])
     return _titled("Systems & Activity", body)
 
 
@@ -227,31 +214,37 @@ def city(ctx: Context) -> str:
 
 
 def cta(ctx: Context) -> str:
+    """Closing line and contact links. The link back to this very profile is skipped."""
     m = features.collaboration_model(ctx)
-    if not m:  # never leave the visitor without the verified links, even if the banner text is removed
-        return " · ".join(f"[{md(l['label'])}]({l['url']})" for l in ctx.d["links"]["links"])
-    links = [f"[{md(l['label'])}]({l['url']})" for l in m["approved_links"]]
-    if m["pages_url"]:
-        links.append(f"[Interactive project map]({m['pages_url']})")
-    return _centered(_join([_img(ctx, "collaboration"), "**" + "** · **".join(links) + "**"]))
+    links_ = m["approved_links"] if m else ctx.d["links"]["links"]
+    home = f"https://github.com/{ctx.prof['identity']['handle']}".lower()
+    links = [f"**[{md(l['label'])}]({l['url']})**" for l in links_ if l["url"].rstrip("/").lower() != home]
+    if m and m["pages_url"]:
+        links.append(f"**[Interactive project map]({m['pages_url']})**")
+    return _join([_join([md(m["headline"]), md(m["description"] or "", 200)], " ") if m else "", " · ".join(links)])
 
 
 def selected_systems(ctx: Context) -> str:
-    """Featured systems as a two-column grid of cards (stacked on phones) with real links underneath."""
-    cards_ = [c for c in models.card_models(ctx) if visuals.card_name(c["slug"]) in ctx.assets]
-    if not cards_:
+    """One linked poster per featured project. Plates sit inline, so they pair up on desktop and stack on a phone."""
+    plates = [m for m in models.plate_models(ctx) if visuals.plate_name(m["slug"]) in ctx.assets and safe_url(m["url"])]
+    if not plates:
         return ""
-    visual = _group_img(ctx, "featured", [visuals.card_name(c["slug"]) for c in cards_])
-    return _titled("Featured Systems", _join([_centered(_join([visual, _card_links(ctx)])), ctx.note("repos")]))
+    out = []
+    for i, m in enumerate(plates):
+        lead = i == 0 and visuals.is_lead_wide(ctx)
+        pic = visuals.picture(ctx.assets[visuals.plate_name(m["slug"])], LEAD_WIDTH if lead else PLATE_WIDTH, visuals.LEAD_AT)
+        out.append(f'<a href="{html.escape(safe_url(m["url"]), quote=True)}">{pic}</a>')
+    return _titled("Projects", _join(['<p align="center">\n' + "\n".join(out) + "\n</p>", ctx.note("repos")]))
 
 
 def stack(ctx: Context) -> str:
-    return _centered(_img(ctx, "stack"))
+    rows = [(group, [i["name"] for i in items if i["evidence"]]) for group, items in ctx.d["stack"]["groups"].items()]
+    return "  \n".join(f"**{md(group)}** {md(', '.join(names))}" for group, names in rows if names)
 
 
 def earlier_builds(ctx: Context) -> str:
     out = []
-    groups = [ctx.link(s) for s, p in ctx.projects.items()
+    groups = [ctx.link(s) + (f" ([live]({safe_url(p['demo'])}))" if safe_url(p.get("demo")) else "") for s, p in ctx.projects.items()
               if p.get("group") == "earlier" and models.publishable(p) and (s in ctx.resolved or "repos" not in ctx.ds)]
     if groups:
         out.append(" · ".join(groups))

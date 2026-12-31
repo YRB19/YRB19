@@ -4,7 +4,8 @@ import re
 from ..storage.cache import parse_iso
 from .scoring import within
 
-_NOISE = re.compile(r"^(chore|docs|style|wip|merge|bump)", re.I)
+_NOISE = re.compile(r"^(chore|docs|style|wip|merge|bump|(tests?|ci|build|refactor)(\([^)]*\))?!?:)", re.I)
+_PREFIX = re.compile(r"^(feat|fix|perf)(\([^)]*\))?!?:\s*", re.I)   # commit bookkeeping, not part of what shipped
 TIER = {"release": 0, "merged": 1, "update": 2}
 # Headlines that say nothing about what shipped: dropped rather than shown ("update", "fix", "Update README.md" ...).
 _GENERIC = re.compile(
@@ -20,6 +21,9 @@ def is_generic(text: str) -> bool:
 
 def clean(text: str, limit: int = 72) -> str:
     t = " ".join((text or "").split())
+    bare = _PREFIX.sub("", t)
+    if bare != t:                        # only a headline that lost its prefix needs a new capital (never a tag like v1.2.0)
+        t = bare[:1].upper() + bare[1:]
     return t if len(t) <= limit else t[: limit - 1].rstrip() + "…"
 
 

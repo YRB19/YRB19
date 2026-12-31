@@ -283,6 +283,12 @@ def card_models(ctx) -> list[dict]:
     return out
 
 
+def plate_models(ctx) -> list[dict]:
+    """The poster per featured project: name, one line, link and which drawing to use. Status and counts stay on the cards."""
+    return [{"slug": c["slug"], "title": c["title"], "tagline": c["tagline"], "url": c["url"],
+             "motif": ctx.projects[c["slug"]].get("motif")} for c in card_models(ctx)]
+
+
 # ---- OS-series ecosystem -----------------------------------------------------------------------------------
 def os_members(ctx) -> list[str]:
     """Published OS-series projects in curated order. Names are curated facts, so they survive an API outage."""

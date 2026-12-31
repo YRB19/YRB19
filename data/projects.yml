@@ -3,6 +3,7 @@
 UsageOS:
   repo: YRB19/UsageOS
   title: UsageOS
+  motif: meters          # poster drawing on the profile, see src/profileos/generators/svg/motifs.py
   category: developer-tools
   family: os-series
   status: active
@@ -19,6 +20,7 @@ UsageOS:
 ResearchOS:
   repo: YRB19/ResearchOS
   title: ResearchOS
+  motif: evidence
   category: ai
   family: os-series
   status: active
@@ -33,6 +35,7 @@ ResearchOS:
 ClipOS:
   repo: YRB19/ClipOS
   title: ClipOS
+  motif: clips
   category: ai-media
   family: os-series
   status: active
@@ -46,6 +49,7 @@ ClipOS:
 CompanionOS:
   repo: YRB19/CompanionOS
   title: CompanionOS
+  motif: circuit
   category: systems
   family: os-series
   status: active
@@ -62,6 +66,7 @@ CompanionOS:
 NetOS:
   repo: YRB19/NetOS
   title: NetOS
+  motif: replay
   category: systems
   family: os-series
   status: active
@@ -76,6 +81,7 @@ NetOS:
 FREYA:
   repo: YRB19/FREYA
   title: FREYA
+  motif: notes
   category: ai
   family: os-series
   status: active

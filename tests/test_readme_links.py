@@ -17,11 +17,10 @@ def test_no_markdown_shares_a_line_with_an_html_block_tag(repo_copy):
                 assert not re.search(r"\[[^\]]+\]\([^)]+\)|\*\*", line), (sid, line)
 
 
-def test_link_rows_are_markdown_inside_the_centered_div(repo_copy):
+def test_every_plate_links_to_its_own_repository(repo_copy):
     res = build(repo_copy, client=FixtureClient(NOW), now=NOW, dry_run=True)
-    for sid in ("SELECTED_SYSTEMS", "PROJECT_MAP", "CTA"):
-        block = res.blocks[sid]
-        assert re.search(r"</picture>\n\n\*\*\[[^\n]+\n\n</div>", block), sid
+    links = re.findall(r'<a href="(https://github\.com/YRB19/[^"]+)"><picture>.*?</picture></a>', res.blocks["SELECTED_SYSTEMS"], re.S)
+    assert len(links) == 4 and len(set(links)) == 4
     assert "**[Email](mailto:" in res.blocks["CTA"]
 
 
