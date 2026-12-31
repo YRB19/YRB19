@@ -8,7 +8,7 @@ COLOURS = {
     "clips": ("#F4C430", "#1D1A12", "#FFFFFF"),
     "circuit": ("#B80F2E", "#FFFFFF", "#FFD23F"),
     "replay": ("#1F3FB0", "#FFFFFF", "#9FE8FF"),
-    "notes": ("#E6DAF6", "#2C1650", "#7A3FF2"),
+    "assistant": ("#E6DAF6", "#2C1650", "#7A3FF2"),
     "evidence": ("#0A5F69", "#F2FBFA", "#FFC857"),
     "plain": ("#30363D", "#FFFFFF", "#C9D1D9"),
 }
@@ -21,7 +21,7 @@ RULES = {
                + "".join(f".m-car{i}{{animation:m-lap {d}s linear {s}s infinite}}" for i, (d, s) in enumerate(((9, 0), (9.4, -.9), (9.9, -2.1)))),
     "replay": "@keyframes m-replay{from{transform:translateX(0)}to{transform:translateX(384px)}}"
               ".m-replay{animation:m-replay 14s linear infinite}",
-    "notes": "@keyframes m-link{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}"
+    "assistant": "@keyframes m-link{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}"
              ".m-link{animation:m-link 4s linear infinite}",
     "evidence": "@keyframes m-flow{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}"
                 ".m-flow{animation:m-flow 4s linear infinite}",
@@ -120,12 +120,22 @@ def _streams(ends, target, ink, spot, cls):
     return "".join(out)
 
 
-def notes(ink, spot, ground):
-    """Loose notes feeding one canonical page."""
-    left, right = ((62, 46), (120, 100), (54, 150)), ((372, 40), (318, 96), (380, 148))
-    out = [_streams(left + right, (216, 96), ink, spot, "m-link")]
-    out += [_page(x - 17, y - 21, 34, 42, ink, ground, 2) for x, y in left + right]
-    return "".join(out) + _page(170, 28, 92, 136, spot, "#FFFFFF", 4)
+def assistant(ink, spot, ground):
+    """A voice in the middle, working across documents, tasks, calendar, messages, time and the terminal."""
+    spots = ((62, 40), (112, 98), (62, 156), (370, 40), (320, 98), (370, 156))
+    glyphs = (
+        rect(-9, -8, 18, 3, fill=ground) + rect(-9, -1.5, 18, 3, fill=ground) + rect(-9, 5, 11, 3, fill=ground),
+        _path("M-8 0L-2.500 6L8.500 -6", ground, 3.5),
+        rect(-10, -9, 20, 5, fill=ground) + "".join(rect(x, y, 5, 4, fill=ground) for y in (-1, 5) for x in (-10, -2.5, 5)),
+        f'<path d="M-10 -9H10V5H-1L-7 11V5H-10Z" fill="{ground}"/>',
+        _path("M0 -9a9 9 0 1 1 0 18a9 9 0 1 1 0-18ZM0 -4.500V0.500L4 3", ground, 2.8),
+        _path("M-9 -7L-2 0L-9 7M1 7H9", ground, 3.2),
+    )
+    out = [_streams(spots, (216, 98), ink, spot, "m-link")]
+    out += [f'<g transform="translate({x} {y})">{rect(-20, -20, 40, 40, fill=ink, rx=9)}{g}</g>' for (x, y), g in zip(spots, glyphs)]
+    out.append(f'<circle cx="216" cy="98" r="60" fill="{spot}"/>')
+    out += [rect(184.5 + i * 14, 98 - h, 7, 2 * h, fill="#FFFFFF", rx=3.5) for i, h in enumerate((11, 25, 36, 19, 9))]
+    return "".join(out)
 
 
 def evidence(ink, spot, ground):
@@ -142,4 +152,4 @@ def plain(ink, spot, ground):
     return _alpha(_path(d, ink, 14), .25) + _path(d, spot, 14, 'class="m-turn" pathLength="100" stroke-dasharray="28 72"')
 
 
-DRAW = {f.__name__: f for f in (meters, clips, circuit, replay, notes, evidence, plain)}
+DRAW = {f.__name__: f for f in (meters, clips, circuit, replay, assistant, evidence, plain)}

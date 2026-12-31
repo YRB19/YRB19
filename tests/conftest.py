@@ -22,6 +22,7 @@ def repo_copy(tmp_path):
     d = yaml.safe_load(p.read_text(encoding="utf-8"))
     for slug in ("NetOS", "FREYA"):
         d[slug]["publish"] = False
+    d["CompanionOS"]["featured"] = True   # likewise an owner choice: the tests need a fixed set of four
     p.write_text(yaml.safe_dump(d, sort_keys=False, allow_unicode=True), encoding="utf-8")
     shutil.copy(ROOT / "README.md", tmp_path / "README.md")
     return tmp_path

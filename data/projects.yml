@@ -53,7 +53,7 @@ CompanionOS:
   category: systems
   family: os-series
   status: active
-  featured: true
+  featured: false         # not ready to showcase yet (owner, 2026-12-31); set true to bring its poster back
   priority: 94
   tagline: "Live Formula 1 timing and session-tracking desktop app"
   description: "A live Formula 1 timing and session-tracking desktop app, built with Tauri v2, React, and strict TypeScript."
@@ -81,15 +81,15 @@ NetOS:
 FREYA:
   repo: YRB19/FREYA
   title: FREYA
-  motif: notes
+  motif: assistant
   category: ai
   family: os-series
   status: active
   featured: true
   priority: 90
-  tagline: "Background daemon that watches a notes vault and plans canonical knowledge updates"
-  description: "Background daemon that watches a notes vault, extracts knowledge and relationships, plans canonical updates, and applies them only through an Obsidian MCP adapter."
-  stack: [Python, SQLite, watchdog, Obsidian MCP, launchd]
+  tagline: "A personal autonomous AI for the Mac, with voice, desktop tools and a second brain"
+  description: "Personal autonomous AI for macOS. A native app handles voice, desktop tools and connectors; a Python backend supplies source-linked knowledge and verified tasks. The macOS app derives from Sentient OS."
+  stack: [Swift, Python, SQLite, Obsidian MCP, watchdog, launchd]
   verified: true
   publish: true
 

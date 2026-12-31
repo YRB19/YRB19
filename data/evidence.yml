@@ -185,12 +185,13 @@ projects:
   
 
   FREYA:
-    tagline:     { value: "Background daemon that watches a notes vault and plans canonical knowledge updates", confidence: MEDIUM, evidence: ["README.md: background daemon on the Mac; Layer 7 canonical change planner", "freya/watcher.py (watchdog)"] }
-    description: { value: "Background daemon that watches a notes vault, extracts knowledge and relationships, plans canonical updates, and applies them only through an Obsidian MCP adapter.", confidence: MEDIUM, evidence: ["README.md layer descriptions (condensed)", "freya/mcp_adapter.py docstring: the only canonical write mechanism"] }
+    tagline:     { value: "A personal autonomous AI for the Mac, with voice, desktop tools and a second brain", confidence: STATED, evidence: ["owner, 2026-12-31: FREYA is now a personal autonomous AI", "README.md title and introduction: native macOS assistant, voice interaction, desktop tools", "docs/second-brain-workflow.md"] }
+    description: { value: "Personal autonomous AI for macOS. A native app handles voice, desktop tools and connectors; a Python backend supplies source-linked knowledge and verified tasks. The macOS app derives from Sentient OS.", confidence: MEDIUM, evidence: ["README.md introduction and component table (condensed)", "NOTICE.md: upstream attribution"] }
     category:    { value: ai, confidence: STATED, evidence: ["project brief (spec §7.2)"] }
     family:      { value: os-series, confidence: STATED, evidence: ["project brief: OS Series"] }
     status:      { value: active, confidence: LOW, evidence: ["spec draft default", "last commit 2026-10-17 (activity signal only)"] }
     stack:
+      - { value: Swift, confidence: HIGH, evidence: ["FREYA macOS.xcodeproj", "GitHub language data: largest language in the repository, 2026-12-31"] }
       - { value: Python, confidence: HIGH, evidence: ["main.py", "freya/*.py", "requirements.txt"] }
       - { value: SQLite, confidence: HIGH, evidence: ["freya/state_store.py imports sqlite3"] }
       - { value: watchdog, confidence: HIGH, evidence: ["requirements.txt watchdog>=4.0.0", "freya/watcher.py"] }
