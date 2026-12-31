@@ -330,8 +330,8 @@
     },
     "YRB19/FREYA": {
       "commits": {
-        "d30": 110,
-        "d7": 27,
+        "d30": 102,
+        "d7": 17,
         "d90": 154
       },
       "merged_prs": [],
@@ -1663,7 +1663,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-31T10:27:34Z",
+  "generated_at": "2026-12-31T19:57:20Z",
   "ok": true,
   "schema": 1,
   "source": "github-graphql"
