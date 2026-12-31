@@ -4,6 +4,7 @@ Visual blocks (pulse, activity, selected systems, ecosystem) embed the SVG asset
 view-models in `models.py`, so the README and the images can never disagree.
 """
 import html
+import re
 
 from ..analytics import discovery, scoring, shipped
 from ..sanitize import md, url as safe_url
@@ -233,6 +234,7 @@ def selected_systems(ctx: Context) -> str:
     for i, m in enumerate(plates):
         lead = i == 0 and visuals.is_lead_wide(ctx)
         pic = visuals.picture(ctx.assets[visuals.plate_name(m["slug"])], LEAD_WIDTH if lead else PLATE_WIDTH, visuals.LEAD_AT)
+        pic = re.sub(r">\s*\n\s*<", "><", pic)   # GitHub underlines whitespace inside a link, which shows as specks between plates
         out.append(f'<a href="{html.escape(safe_url(m["url"]), quote=True)}">{pic}</a>')
     return _titled("Projects", _join(['<p align="center">\n' + "\n".join(out) + "\n</p>", ctx.note("repos")]))
 

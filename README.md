@@ -13,33 +13,11 @@ CS + AI student. From browser extensions to APIs, background workers, and deskto
 ## Projects
 
 <p align="center">
-<a href="https://github.com/YRB19/UsageOS"><picture>
-  <source media="(prefers-color-scheme: dark) and (min-width: 1012px)" srcset="assets/generated/plate-usageos.dark.svg">
-  <source media="(prefers-color-scheme: light) and (min-width: 1012px)" srcset="assets/generated/plate-usageos.light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/generated/plate-usageos-narrow.dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/generated/plate-usageos-narrow.light.svg">
-  <img alt="UsageOS: Self-hosted multi-account Claude.ai usage tracking platform" src="assets/generated/plate-usageos-narrow.light.svg" width="828">
-</picture></a>
-<a href="https://github.com/YRB19/ClipOS"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/generated/plate-clipos.dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/generated/plate-clipos.light.svg">
-  <img alt="ClipOS: Turns long videos into short, vertical, captioned clips" src="assets/generated/plate-clipos.light.svg" width="412">
-</picture></a>
-<a href="https://github.com/YRB19/CompanionOS"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/generated/plate-companionos.dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/generated/plate-companionos.light.svg">
-  <img alt="CompanionOS: Live Formula 1 timing and session-tracking desktop app" src="assets/generated/plate-companionos.light.svg" width="412">
-</picture></a>
-<a href="https://github.com/YRB19/NetOS"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/generated/plate-netos.dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/generated/plate-netos.light.svg">
-  <img alt="NetOS: Trading-system research harness: offline replay, data ingestion and cost modelling" src="assets/generated/plate-netos.light.svg" width="412">
-</picture></a>
-<a href="https://github.com/YRB19/FREYA"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/generated/plate-freya.dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/generated/plate-freya.light.svg">
-  <img alt="FREYA: Background daemon that watches a notes vault and plans canonical knowledge updates" src="assets/generated/plate-freya.light.svg" width="412">
-</picture></a>
+<a href="https://github.com/YRB19/UsageOS"><picture><source media="(prefers-color-scheme: dark) and (min-width: 1012px)" srcset="assets/generated/plate-usageos.dark.svg"><source media="(prefers-color-scheme: light) and (min-width: 1012px)" srcset="assets/generated/plate-usageos.light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/generated/plate-usageos-narrow.dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/generated/plate-usageos-narrow.light.svg"><img alt="UsageOS: Self-hosted multi-account Claude.ai usage tracking platform" src="assets/generated/plate-usageos-narrow.light.svg" width="828"></picture></a>
+<a href="https://github.com/YRB19/ClipOS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/generated/plate-clipos.dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/generated/plate-clipos.light.svg"><img alt="ClipOS: Turns long videos into short, vertical, captioned clips" src="assets/generated/plate-clipos.light.svg" width="412"></picture></a>
+<a href="https://github.com/YRB19/CompanionOS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/generated/plate-companionos.dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/generated/plate-companionos.light.svg"><img alt="CompanionOS: Live Formula 1 timing and session-tracking desktop app" src="assets/generated/plate-companionos.light.svg" width="412"></picture></a>
+<a href="https://github.com/YRB19/NetOS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/generated/plate-netos.dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/generated/plate-netos.light.svg"><img alt="NetOS: Trading-system research harness: offline replay, data ingestion and cost modelling" src="assets/generated/plate-netos.light.svg" width="412"></picture></a>
+<a href="https://github.com/YRB19/FREYA"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/generated/plate-freya.dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/generated/plate-freya.light.svg"><img alt="FREYA: Background daemon that watches a notes vault and plans canonical knowledge updates" src="assets/generated/plate-freya.light.svg" width="412"></picture></a>
 </p>
 <!-- PROFILEOS:END:SELECTED_SYSTEMS -->
 
@@ -98,10 +76,12 @@ I work across interfaces, APIs, storage, and background jobs. I use AI for resea
   <source media="(prefers-color-scheme: light) and (min-width: 700px)" srcset="assets/generated/overview.light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/generated/overview-narrow.dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/generated/overview-narrow.light.svg">
-  <img alt="Profile signal, as of 2026-12-31: 8 stars (published projects), 1,975 contributions (last 12 months), 24 repositories (public on GitHub), 2 followers (on GitHub). Sum of stars across public, non-fork repositories published on this profile (profile repository and unpublished projects excluded). GitHub contribution calendar: all activity, including repositories not featured here, 2025-12-31 to 2026-12-31. The GitHub account&#x27;s public repository count (not the number of featured projects). The account&#x27;s current follower count (no history is recorded). Snapshot of the latest update. Activity indicators. Commits by project, last 30 days: UsageOS 21, NetOS 76, FREYA 110. Projects shown on this profile, default-branch commits. An activity signal. Code Pet, snapshot as of 2026-12-31: mood Thriving, food Well fed, growth Veteran, current streak 78 days, 112 contributions in the last 7 days. A playful snapshot of GitHub contributions. Activity rhythm, 2025-12-31 to 2026-12-31: contributions by weekday: Monday 365 (18%), Tuesday 302 (15%), Wednesday 241 (12%), Thursday 286 (14%), Friday 283 (14%), Saturday 247 (12%), Sunday 251 (13%). GitHub contribution calendar: all activity, including repositories not featured here. Contributions by calendar weekday over the last 12 months." src="assets/generated/overview-narrow.light.svg" width="880">
+  <img alt="Profile signal, as of 2026-12-29: 8 stars (published projects), 1,975 contributions (last 12 months), 24 repositories (public on GitHub), 2 followers (on GitHub). Sum of stars across public, non-fork repositories published on this profile (profile repository and unpublished projects excluded). GitHub contribution calendar: all activity, including repositories not featured here, 2025-12-31 to 2026-12-31. The GitHub account&#x27;s public repository count (not the number of featured projects). The account&#x27;s current follower count (no history is recorded). Snapshot of the latest update. Activity indicators. Commits by project, last 30 days: UsageOS 21, NetOS 76, FREYA 110. Projects shown on this profile, default-branch commits. An activity signal. Code Pet, snapshot as of 2026-12-29: mood Thriving, food Well fed, growth Veteran, current streak 78 days, 112 contributions in the last 7 days. A playful snapshot of GitHub contributions. Activity rhythm, 2025-12-31 to 2026-12-31: contributions by weekday: Monday 365 (18%), Tuesday 302 (15%), Wednesday 241 (12%), Thursday 286 (14%), Friday 283 (14%), Saturday 247 (12%), Sunday 251 (13%). GitHub contribution calendar: all activity, including repositories not featured here. Contributions by calendar weekday over the last 12 months." src="assets/generated/overview-narrow.light.svg" width="880">
 </picture>
 
 </div>
+
+<sub>as of 2026-12-29</sub>
 <!-- PROFILEOS:END:SIGNAL -->
 
 <!-- PROFILEOS:START:PROJECT_MAP -->
