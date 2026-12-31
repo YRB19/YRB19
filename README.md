@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/identity/name.dark.svg">
-  <img src="assets/identity/name.light.svg" alt="Rishit Babbar" width="880">
+  <img src="assets/identity/name.light.svg" alt="Rishit Babbar" width="429">
 </picture>
 
 ### I build research agents, video pipelines, developer tools, and self-hosted systems.
