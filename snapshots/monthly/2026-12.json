@@ -1,17 +1,15 @@
 {
   "coverage": {
-    "closed_days_covered": 30,
-    "complete": false,
+    "closed_days_covered": 31,
+    "complete": true,
     "days_in_month": 31,
     "first_day": "2026-12-01",
-    "last_day": "2026-12-30",
-    "missing_days": [
-      "2026-12-31"
-    ]
+    "last_day": "2026-12-31",
+    "missing_days": []
   },
   "kind": "monthly",
   "languages": {
-    "as_of": "2026-12-31",
+    "as_of": "2027-01-01",
     "items": [
       {
         "language": "Python",
