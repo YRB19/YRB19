@@ -330,8 +330,8 @@
     },
     "YRB19/FREYA": {
       "commits": {
-        "d30": 95,
-        "d7": 9,
+        "d30": 91,
+        "d7": 8,
         "d90": 154
       },
       "merged_prs": [],
@@ -814,9 +814,9 @@
     },
     "YRB19/NetOS": {
       "commits": {
-        "d30": 76,
-        "d7": 11,
-        "d90": 261
+        "d30": 79,
+        "d7": 14,
+        "d90": 264
       },
       "merged_prs": [
         {
@@ -827,6 +827,33 @@
         }
       ],
       "recent_commits": [
+        {
+          "changed_files": 0,
+          "date": "2027-01-01T17:17:15Z",
+          "headline": "Integrate origin/main into main before push",
+          "is_bot": false,
+          "is_merge": true,
+          "sha": "747d504973f384d4c1a2034c979f2a6c9cf14d1d",
+          "url": "https://github.com/YRB19/NetOS/commit/747d504973f384d4c1a2034c979f2a6c9cf14d1d"
+        },
+        {
+          "changed_files": 11,
+          "date": "2027-01-01T17:17:01Z",
+          "headline": "Merge trial-paper-candle-and-fee-fixes: data-driven round-trip cost, …",
+          "is_bot": false,
+          "is_merge": true,
+          "sha": "bc6a29ff67becd9b4f65dae754253bb58a44eff0",
+          "url": "https://github.com/YRB19/NetOS/commit/bc6a29ff67becd9b4f65dae754253bb58a44eff0"
+        },
+        {
+          "changed_files": 5,
+          "date": "2027-01-01T17:16:58Z",
+          "headline": "trial paper: data-driven round-trip cost, per-stock share cap, per-da…",
+          "is_bot": false,
+          "is_merge": false,
+          "sha": "629e722d88d8a1bad299493ccf3579a991c07b9c",
+          "url": "https://github.com/YRB19/NetOS/commit/629e722d88d8a1bad299493ccf3579a991c07b9c"
+        },
         {
           "changed_files": 8,
           "date": "2026-12-30T14:58:31Z",
@@ -871,33 +898,6 @@
           "is_merge": false,
           "sha": "96aaadabd6f3b3b784fd5687ea0dd7e570abff44",
           "url": "https://github.com/YRB19/NetOS/commit/96aaadabd6f3b3b784fd5687ea0dd7e570abff44"
-        },
-        {
-          "changed_files": 7,
-          "date": "2026-12-28T17:33:32Z",
-          "headline": "frontend: paper session page, charts, styles, nav",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "94fc53fc4e05fd78ebf08ff5bd56b100849e65f3",
-          "url": "https://github.com/YRB19/NetOS/commit/94fc53fc4e05fd78ebf08ff5bd56b100849e65f3"
-        },
-        {
-          "changed_files": 2,
-          "date": "2026-12-28T17:33:25Z",
-          "headline": "console api: read-only trial session endpoint",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "214c1ac9de6d6d1a60917e98763d7f4d30a480b6",
-          "url": "https://github.com/YRB19/NetOS/commit/214c1ac9de6d6d1a60917e98763d7f4d30a480b6"
-        },
-        {
-          "changed_files": 6,
-          "date": "2026-12-28T17:33:22Z",
-          "headline": "tools: trial paper runner, advisor, candles, research, keychain token",
-          "is_bot": false,
-          "is_merge": false,
-          "sha": "bc1e2f2670018727647a17826c087a0f753e3174",
-          "url": "https://github.com/YRB19/NetOS/commit/bc1e2f2670018727647a17826c087a0f753e3174"
         }
       ]
     },
@@ -1040,8 +1040,8 @@
     },
     "YRB19/UsageOS": {
       "commits": {
-        "d30": 21,
-        "d7": 2,
+        "d30": 20,
+        "d7": 0,
         "d90": 35
       },
       "merged_prs": [
@@ -1663,7 +1663,7 @@
       ]
     }
   },
-  "generated_at": "2027-01-01T07:09:35Z",
+  "generated_at": "2027-01-01T19:58:33Z",
   "ok": true,
   "schema": 1,
   "source": "github-graphql"
