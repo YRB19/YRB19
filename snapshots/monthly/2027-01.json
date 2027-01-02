@@ -1,0 +1,121 @@
+{
+  "coverage": {
+    "closed_days_covered": 1,
+    "complete": false,
+    "days_in_month": 31,
+    "first_day": "2027-01-01",
+    "last_day": "2027-01-01",
+    "missing_days": [
+      "2027-01-02",
+      "2027-01-03",
+      "2027-01-04",
+      "2027-01-05",
+      "2027-01-06",
+      "2027-01-07",
+      "2027-01-08",
+      "2027-01-09",
+      "2027-01-10",
+      "2027-01-11",
+      "2027-01-12",
+      "2027-01-13",
+      "2027-01-14",
+      "2027-01-15",
+      "2027-01-16",
+      "2027-01-17",
+      "2027-01-18",
+      "2027-01-19",
+      "2027-01-20",
+      "2027-01-21",
+      "2027-01-22",
+      "2027-01-23",
+      "2027-01-24",
+      "2027-01-25",
+      "2027-01-26",
+      "2027-01-27",
+      "2027-01-28",
+      "2027-01-29",
+      "2027-01-30",
+      "2027-01-31"
+    ]
+  },
+  "kind": "monthly",
+  "languages": {
+    "as_of": "2027-01-02",
+    "items": [
+      {
+        "language": "Python",
+        "pct": 41.7
+      },
+      {
+        "language": "Swift",
+        "pct": 37.2
+      },
+      {
+        "language": "JavaScript",
+        "pct": 9.1
+      },
+      {
+        "language": "TypeScript",
+        "pct": 8.4
+      },
+      {
+        "language": "Other",
+        "pct": 3.7
+      }
+    ],
+    "statistic": "month-end reading: the last daily snapshot whose closed day is in the month"
+  },
+  "metrics": {
+    "active_repos": {
+      "statistic": "unique repositories with at least one commit on a covered day",
+      "value": 1
+    },
+    "commits": {
+      "statistic": "sum of closed-day counts over the covered days",
+      "value": 3
+    },
+    "merged_prs": {
+      "lower_bound": false,
+      "statistic": "sum of closed-day counts over the covered days",
+      "value": 0
+    },
+    "releases": {
+      "lower_bound": false,
+      "statistic": "sum of closed-day counts over the covered days",
+      "value": 0
+    }
+  },
+  "month": "2027-01",
+  "per_project": {
+    "ClipOS": {
+      "commits": 0
+    },
+    "CompanionOS": {
+      "commits": 0
+    },
+    "CosmicExplorer": {
+      "commits": 0
+    },
+    "FREYA": {
+      "commits": 0
+    },
+    "Finwise": {
+      "commits": 0
+    },
+    "N8N-YT": {
+      "commits": 0
+    },
+    "NetOS": {
+      "commits": 3
+    },
+    "RepoHealth": {
+      "commits": 0
+    },
+    "UsageOS": {
+      "commits": 0
+    }
+  },
+  "repos_included_at_month_end": 17,
+  "schema": 1,
+  "timezone": "UTC"
+}
